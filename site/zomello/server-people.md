@@ -15,17 +15,27 @@ Everyone has their own boards. Nobody else sees them unless you share them.
 
 ## Sharing a board
 
-1. Open the board > **⋯ > Share…**
-2. Type a person's **username** and invite them.
+1. Open the board > **Share** (at the top of the board, or **⋯ > Share…**).
+2. Type a person's **username**, pick what they can do, and invite them.
 3. They see the invitation on their **Home** page and accept it.
 
-Everyone on a board can add, change and complete cards, and changes show up live for everyone.
+What each person can do:
+
+| Level | What they can do |
+|---|---|
+| **Can edit** | Add, change, move and complete anything on the board |
+| **Check off** | Comment on any card. On cards assigned to them, set the status and tick checklist items |
+| **View only** | See the board and its cards, change nothing |
+
+The owner can change someone's level any time in **Share**. Someone with **Check off** or **View only** sees a small lock chip next to the board's name; if they change something they can't, it goes back and Zomello tells them why. These are the same levels as [People on this board](./people-at-home) at home. New in version 0.6.2.
+
+Changes show up live for everyone. The faces of everyone on a board show at the top of it (on a wide enough screen); click them to see who's on it. A card's **Activity** says who made each change.
 
 | The board's owner can | Others on the board can |
 |---|---|
-| Invite and remove people | See who's on it (**People on this board…**) |
+| Invite and remove people, and change what they can do | See who's on it (**People on this board…**) |
 | Make someone else the owner | **Leave board** |
-| Archive or delete the board | Add, edit and complete cards |
+| Archive or delete the board | Whatever their level allows |
 
 A small people icon in the menu marks boards that are shared.
 

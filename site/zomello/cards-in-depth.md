@@ -97,7 +97,7 @@ Comments are a running log on the card: type, then **Add comment** (or **Ctrl En
 
 ## Activity
 
-**Activity** at the bottom of the card lists every change: moves, progress, dates, priority, people, renames and archiving, with when they happened. Changes made by a [bucket rule](./buckets#bucket-rules) say so, and name the bucket.
+**Activity** at the bottom of the card lists every change: moves, progress, dates, priority, people, renames and archiving, with when they happened. Changes made by a [bucket rule](./buckets#bucket-rules) say so, and name the bucket. On a board more than one person works on (a [shared server board](./server-people) or a board [shared with people at home](./people-at-home)), each change also says who made it. New in version 0.6.2.
 
 ## Hide what you don't use
 
