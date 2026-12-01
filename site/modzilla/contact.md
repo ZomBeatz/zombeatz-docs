@@ -18,6 +18,6 @@ A problem with a mod itself (it crashes on Windows too, it needs an update) belo
 
 ## Everything else
 
-Made by **ZomBeatz Media** · [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com) · Reddit: [u/ZomBeatzMedia_Dev](https://www.reddit.com/user/ZomBeatzMedia_Dev/)
+Made by **ZomBeatz Media** · [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com)
 
 Zom's Modzilla isn't made by or connected with Nexus Mods or Thunderstore.
