@@ -4,6 +4,19 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.6.2
+
+**Languages**
+- **Zomello in Italian**, translated by DePealu. Zomello follows your device's language, or pick one in **Settings > Appearance**.
+- **Translate it yourself:** save a language file, fill it in, and add it to see it in Zomello. See [Languages](./languages).
+
+**Zomello Server**
+- **Choose what people can do on a shared board:** edit, check off their own cards, or only view. See [People on a server](./server-people).
+- **Faces and Share at the top of a shared board.**
+
+**Cards**
+- **Activity says who did it** on boards more than one person works on.
+
 ## 0.6.1
 
 **Getting started**

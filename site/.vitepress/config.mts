@@ -100,6 +100,7 @@ export default defineConfig({
             { text: "AI tools (optional)", link: "/zomello/ai-tools" },
             { text: "Settings", link: "/zomello/settings" },
             { text: "Accessibility", link: "/zomello/accessibility" },
+            { text: "Languages", link: "/zomello/languages" },
             { text: "The desktop app", link: "/zomello/desktop-app" },
             { text: "Phones and tablets", link: "/zomello/phones-and-tablets" },
             { text: "iPhone and iPad", link: "/zomello/iphone-ipad" },
