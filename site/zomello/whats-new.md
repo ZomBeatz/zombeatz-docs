@@ -7,7 +7,7 @@ description: What changed in each version of Zomello.
 ## 0.6.2
 
 **Languages**
-- **Zomello in Italian**, translated by DePealu. Zomello follows your device's language, or pick one in **Settings > Appearance**.
+- **Zomello in Italian**, translated by DePealu. Zomello follows your device's language, or pick one with the globe, on the welcome screen and at the top of **Settings**.
 - **Translate it yourself:** save a language file, fill it in, and add it to see it in Zomello. See [Languages](./languages).
 
 **Zomello Server**

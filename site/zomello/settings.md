@@ -11,7 +11,7 @@ Everything in **Settings** (bottom of the menu), section by section. The buttons
 
 | Setting | Choices |
 |---|---|
-| **Language** | Same as this device, or one you pick. **Add or translate…** adds a [language file](./languages). New in version 0.6.2 |
+| **Language** | Same as this device, or one you pick. The globe at the top of Settings brings you here. **Add or translate…** adds a [language file](./languages). New in version 0.6.2 |
 | **Theme** | System (follows your device), Light, Dark |
 | **Accent** | The color of buttons and highlights: Zomello blue or any other color |
 | **Density** | Compact, Normal, Comfortable |

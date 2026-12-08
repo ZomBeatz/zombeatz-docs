@@ -28,10 +28,11 @@ There's no account to make and nothing to sign up for. Your boards are saved on 
 
 The first time Zomello opens, a short welcome guide asks:
 
+- **Your language**, next to the globe. It starts in your device's language if Zomello has it, otherwise in English.
 - **Your name.** Tasks assigned to you then show up on **Home** and in **My Tasks**.
 - **Light, dark, or match your device.**
 
-You can change both later in **Settings > People** and **Settings > Appearance**. A **Getting started** board is waiting with one feature per card: open them in order, then delete the board (right-click it in the menu > **Delete**).
+You can change these later in **Settings > People** and **Settings > Appearance**. A **Getting started** board is waiting with one feature per card: open them in order, then delete the board (right-click it in the menu > **Delete**).
 
 ## 3. Find your way around
 

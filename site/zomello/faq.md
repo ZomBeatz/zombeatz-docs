@@ -7,6 +7,10 @@ description: "Quick answers: is Zomello free, does it need an account or the int
 
 Yes: the apps and Zomello Server are free, with no ads. Zomello is also open source under the [MIT license](https://github.com/ZomBeatz/Zomello/blob/main/LICENSE): anyone can read, use and change the code.
 
+## Is Zomello in my language?
+
+It comes in English and Italian, and anyone can add another: [Languages](./languages).
+
 ## Do I need an account or the internet?
 
 No. Zomello works offline with no account. Your boards are saved on your device. You only need a network to connect your phone and computer, or to use a Zomello Server.

@@ -7,11 +7,24 @@ Zomello comes in **English** and **Italian**, and anyone can add another languag
 
 ## Pick a language
 
-Zomello follows your device's language. To choose one yourself, go to **Settings > Appearance > Language**.
+Zomello follows your device's language. To choose one yourself, look for the **globe**: it's on the first screen of the welcome guide and at the top of **Settings**.
+
+Is Zomello in a language you can't read? The globe always has the English word **Language** next to it, and **Same as this device** in the list is written in your device's language when Zomello has it, otherwise in English.
 
 - Each phone, tablet and computer has its own language, so two people can share a board in different ones.
 - What you type (boards, buckets, cards) stays as you typed it.
 - Typing dates in words ("next friday") works in English only.
+
+## Get a new language
+
+Every language comes with the app, so [update Zomello](./installing) to get the newest ones.
+
+Is it on GitHub but not in your Zomello yet?
+
+1. Open its file in the [languages folder](https://github.com/ZomBeatz/Zomello/tree/main/src/locales) (`it.json` is Italian) and press **Download raw file**.
+2. In Zomello, go to **Settings > Appearance**, press **Add or translate…**, then **Add a language file**, and pick it.
+
+Once an update includes the language, press **Remove** in the same place to use the built-in one.
 
 ## Translate Zomello
 
