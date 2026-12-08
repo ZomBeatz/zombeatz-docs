@@ -17,6 +17,8 @@ Zomello follows your device's language. To choose one yourself, go to **Settings
 
 A language is one file with Zomello's texts in it. You don't need to know how to code.
 
+You can do it all in the [online demo](https://zombeatz.github.io/Zomello/) too, without installing anything.
+
 1. Go to **Settings > Appearance** and press **Add or translate…** next to Language.
 2. Press **Save a file to translate**. You get a file with every text in Zomello.
 3. Open it in a text editor and fill in the top: the language's name, its short code, and your name if you want credit.
