@@ -17,6 +17,16 @@ Forgot your password? Ask an admin for a new sign-in link.
 
 The first time, you agree to the server's house rules. Change your password and display name in **Settings > Account**. Names are unique on a server (cards are assigned by name), so if yours is taken, add a last name or an initial.
 
+### Your profile
+
+In **Settings > Account** you can also:
+
+- **Add a picture.** Pick a photo, then drag it and zoom until the part you want is in the circle, and choose **Use this picture**. It's saved small (256 pixels square), so it takes almost no room. **Remove** takes it away again.
+- **Pick a color** for your initials, if you'd rather not have a picture. The first choice (no color) is the one Zomello picks from your name.
+- **Write a line about you**, up to 160 letters, like what you do here.
+
+Your picture shows wherever your initials did: on cards, in the chat and on the board. Click someone's picture or name in the chat, in a comment, in **Share** or in **Teams** to open their **profile card** with their picture, username and line. New in version 0.7.1.
+
 ### Where you're signed in
 
 **Settings > Account > Where you're signed in** lists your devices (for example "Zomello app · Android" or "Chrome · Windows") and when each was last used. Sign out one you don't recognise with its **×**, or **Sign out everywhere else**, then change your password. Changing your password also signs out your other devices. New in version 0.7.1.
