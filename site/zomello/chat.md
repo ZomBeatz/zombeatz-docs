@@ -37,6 +37,8 @@ The menu at the top of the chat changes how it looks for you: **Roomy**, **Bubbl
 - cards assigned to you
 - comments, moves, new due dates and completion on cards you **Follow**
 - requests from your boards' [request forms](./server-people#request-form)
+- invitations to boards, with **Accept** and **Decline** right there (new in version 0.7.1)
+- being added to a [team](./server-people#teams), and boards shared with your teams (new in version 0.7.1)
 
 To follow a card, open it and click **Follow**.
 

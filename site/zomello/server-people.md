@@ -29,7 +29,9 @@ Everyone has their own boards. Nobody else sees them unless you share them.
 
 1. Open the board > **Share** (at the top of the board, or **⋯ > Share…**).
 2. Type a person's **username**, pick what they can do, and invite them.
-3. They see the invitation on their **Home** page and accept it.
+3. The invitation shows up in their **inbox** and on their **Home** page, with **Accept** and **Decline**. It leaves the inbox once they answer, or when you cancel it.
+
+Someone who blocked you can't get your invitations. The owner can give the board to someone already on it (**Make owner** next to their name).
 
 What each person can do:
 
@@ -51,6 +53,27 @@ The owner picks a style for each board in **Share > Permissions**:
 It starts with **Editor**, **Helper** and **Viewer**, which match the simple levels, so nobody's access changes when you switch. Roles higher in the list outrank the ones below: someone who can invite people can only give out lower roles. Going back to Simple isn't possible while someone has a role that hides a bucket; give them another role first.
 
 New in version 0.7.0.
+
+### Teams
+
+A team is a group of people on the server. Share a board with a team and everyone in it is on the board. New in version 0.7.1.
+
+1. Go to **Settings > Teams**, give the team a name and **Make a team**. You're its manager.
+2. Add people by their username. They hear about it in their inbox.
+3. Open a board > **Share**. Under **Teams**, pick the team and what its people can do, and **Share**.
+
+- People who join the team get its boards; people who leave the team (or are taken off it) lose them.
+- In **Share**, people who are there through a team say **through** and the team's name. To take one of them off the board, take them off the team, or take the team off the board. Picking a level for one of them gives them that level on their own, and then they stay even if they leave the team.
+- Someone in two teams on the same board gets the better of the two levels. Someone you invited yourself keeps the level you gave them.
+- A team's **managers** add and remove people, rename the team or delete it. A team always has at least one manager. Anyone can make a team, and the server's admins see every team.
+- You can share a board with the teams you're in. Someone who blocked you can't be added to your teams.
+- To leave a board you're on through a team, leave the team.
+
+### Open to everyone on the server
+
+The board's owner can open it to everyone on the server: **Share > Everyone on this server**, then pick what people who join can do. New in version 0.7.1.
+
+Open boards are listed on everyone's **Home** page, under **Boards on this server**, each with a **Join** button. Turning it off again keeps the people already on the board. Nothing is open to the internet: people still need an account on the server. For people without an account, there's the [request form](#request-form).
 
 ## Request form
 
