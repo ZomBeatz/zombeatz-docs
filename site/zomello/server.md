@@ -27,7 +27,7 @@ Two ways to run it: **Docker** (recommended for servers and NAS boxes) or **a si
 
 The image works on normal PCs and on Raspberry Pi 4/5 (64-bit), is about 46 MB, and runs without administrator rights inside the container.
 
-**Updating** to a new version (admins can have Zomello tell them when there is one: **Settings > About > Tell me when there's a new version of Zomello Server**):
+**Updating** to a new version (Zomello tells admins when there is one; turn that off in **Settings > About**):
 
 ```bash
 cd ~/zomello && docker compose pull && docker compose up -d

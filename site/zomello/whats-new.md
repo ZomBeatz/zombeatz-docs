@@ -19,7 +19,7 @@ The community and collaboration update. Everything extra is optional.
 - **Join links, house rules, reporting, blocking and a word filter.**
 
 **Staying up to date**
-- **Hear about new versions:** the Windows, Linux and Mac downloads (and a Zomello Server's admins) can tell you when a new version is out. Off until you turn it on in **Settings > About**. See [Settings](./settings#about-and-shortcuts).
+- **Hear about new versions:** the Windows, Linux and Mac downloads (and a Zomello Server's admins) tell you when a new version is out. Rather not? Untick it in the "New in Zomello" note or in **Settings > About**. See [Settings](./settings#about-and-shortcuts).
 
 **Planning**
 - **Sprints**, off until you turn them on. See [Sprints](./sprints).
