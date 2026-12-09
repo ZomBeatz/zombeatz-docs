@@ -97,3 +97,5 @@ See [Data and backups](./data-and-backups).
 ## About and Shortcuts
 
 The version you're running, and (on a computer) every keyboard shortcut.
+
+**Tell me when there's a new version** (the Windows, Linux and Mac downloads, and a Zomello Server's admins): Zomello checks GitHub once a day and tells you when a new version is out, with a link to it. **Skip this version** stops it mentioning that one. Nothing about you or your boards is sent; GitHub sees your internet address, like any website. It's off until you turn it on. Copies from an app store get their updates from the store instead. New in version 0.7.0.
