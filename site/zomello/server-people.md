@@ -7,7 +7,19 @@ How accounts, shared boards and the Admin page work once a [Zomello Server](./se
 
 ## Signing in
 
-Open the server's address in a browser (or add it in **Settings > Servers** in the Zomello app). Sign in with the username and password an admin gave you, or open the **join link** they sent and make your own account. The first time, you agree to the server's house rules. Change your password and display name in **Settings > Account**.
+Open the server's address in a browser (or add it in **Settings > Servers** in the Zomello app) and sign in. To get an account:
+
+- **A sign-in link from an admin:** open it, pick a password, and you're in. Your username is shown on that page; you'll use it with your password on your other devices. The link works once, for a week.
+- **A join link:** open it and make your own account (username, name and password).
+- **A username and password** an admin set for you: sign in, then change the password in **Settings > Account**.
+
+Forgot your password? Ask an admin for a new sign-in link.
+
+The first time, you agree to the server's house rules. Change your password and display name in **Settings > Account**. Names are unique on a server (cards are assigned by name), so if yours is taken, add a last name or an initial.
+
+### Where you're signed in
+
+**Settings > Account > Where you're signed in** lists your devices (for example "Zomello app · Android" or "Chrome · Windows") and when each was last used. Sign out one you don't recognise with its **×**, or **Sign out everywhere else**, then change your password. Changing your password also signs out your other devices. New in version 0.7.1.
 
 ## Your own boards
 
@@ -68,7 +80,7 @@ A small people icon in the menu marks boards that are shared.
 **Admin** in the menu:
 
 - **Server:** how many people, boards and cards, how much is stored, the version, and where the data lives. A database backup is kept every day (the last 14); **Download a backup now** gives you one.
-- **People:** **Add a person** (Zomello suggests a password and gives you sign-in details to send), rename, make admin or remove admin rights, set a new password, turn an account off (signs them out everywhere) or back on, delete an account (their boards are handed to you).
+- **People:** **Add a person**: type their name and a username, and you get a **sign-in link** to send them (by text, email or chat). They pick their own password with it, so nobody has to send one around. The key button next to someone makes a new link when they've forgotten their password (their old one works until they use it), or lets you **Set a password yourself**. Also: rename, make admin or remove admin rights, turn an account off (signs them out everywhere) or back on, delete an account (their boards are handed to you). Sign-in links are new in version 0.7.1.
 - **Join link** (under People): lets people make their own account. Choose how many can use it. It works for 7 days, and you can turn it off any time.
 - **Keeping it friendly:** open reports, the house rules everyone agrees to, and a word filter (English, plus your own words).
 - **Boards:** every board on the server. Change its owner, add or remove people, or delete it for everyone.

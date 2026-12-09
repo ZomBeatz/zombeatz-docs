@@ -19,6 +19,8 @@ You need the calendar's private iCal (ICS) address:
 These links let anyone who has them see the calendar. Zomello only keeps it on the board, and leaves it out of board files you send to others.
 :::
 
+On a Zomello Server, the server fetches the calendar, and only from the internet: an address on the server's own network (like a calendar on your NAS) needs `ZOMELLO_LOCAL_CALENDARS=on` in the [server settings](./server-settings).
+
 ## Add it to a board
 
 1. Open the board > **Customize** > **Calendars**.

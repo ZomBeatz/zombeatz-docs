@@ -47,9 +47,12 @@ With Docker, put `docker exec -it zomello` in front, e.g. `docker exec -it zomel
 ## Security
 
 - Passwords are stored as Argon2 hashes, never as plain text.
-- After 5 wrong passwords, signing in pauses for a minute. The answer never reveals whether a username exists.
-- Sign-ins end after 60 days without use. Changing a password or turning an account off signs that account out everywhere.
+- The first (admin) account needs the setup code the server prints when it starts, so nobody else can claim a new server.
+- Admins add people and reset passwords with sign-in links that work once, for a week, so passwords aren't sent around. Links and sign-ins are stored hashed.
+- After 5 wrong passwords, that account waits a minute before the next try, and longer (up to 15 minutes) if it keeps happening. The answer never reveals whether a username exists.
+- Sign-ins end after 60 days without use. Changing a password or turning an account off signs that account out everywhere. Everyone can see and sign out their devices in **Settings > Account**.
+- No two people can have the same name, so nobody can pose as someone else to get at cards assigned to them.
 - Requests from other websites are refused.
-- Attached files can only be opened by people on a board that uses them.
-- Calendar feeds are only fetched from addresses saved on a board.
+- Attached files can only be opened by people who can see them on a board. Knowing a file's address isn't enough: a board can't take in a file its editor can't open.
+- Calendar feeds are only fetched from addresses saved on a board, only from the internet (not the server's own network), and only when the answer really is a calendar.
 - Admins can see and manage every board on the server, so only make people admins you trust with everything.

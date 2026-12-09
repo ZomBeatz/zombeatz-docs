@@ -19,6 +19,8 @@ Settings are environment variables.
 | `ZOMELLO_PUBLIC_URL` | | The address people use, shown on the Admin page |
 | `ZOMELLO_NAME` | `Zomello on <computer name>` | The name the Zomello app shows when it finds this server on your network |
 | `ZOMELLO_DISCOVERY` | `on` (`off` in Docker) | Announce the server on your network so **Find servers on this network** lists it |
+| `ZOMELLO_MAX_UPLOAD_MB` | `512` | The largest file someone can attach, in MB. Lower it on a small cloud server with little disk space |
+| `ZOMELLO_LOCAL_CALENDARS` | `off` | `on` lets [calendar feeds](./calendar-feeds) use addresses on your home network (like a calendar on your NAS). Off, the server only fetches calendars from the internet |
 
 ## Finding the server on your network (Docker)
 

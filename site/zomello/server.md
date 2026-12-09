@@ -23,9 +23,13 @@ Two ways to run it: **Docker** (recommended for servers and NAS boxes) or **a si
    docker compose up -d
    ```
 
-3. **Open** `http://<server-address>:7311` in a browser and create the **admin account** (that's you).
+3. **Make the admin account** (that's you). The server prints a link with a **setup code** in its log: run `docker compose logs zomello` and look for the line that starts `First run`. Open that link (put your server's address in place of `localhost` if you're on another computer), or open `http://<server-address>:7311` and type the code.
 
 The image works on normal PCs and on Raspberry Pi 4/5 (64-bit), is about 46 MB, and runs without administrator rights inside the container.
+
+::: tip Why a setup code?
+Whoever makes the first account is the admin. A server on a cloud host or with a forwarded port can be reached by anyone, so the code (only shown where the server runs) makes sure that's you. New in version 0.7.1.
+:::
 
 **Updating** to a new version (Zomello tells admins when there is one; turn that off in **Settings > About**):
 
@@ -50,7 +54,7 @@ Zomello Server is also a single program, like Plex Media Server. Download the on
 1. **Run it.**
    - **Windows:** double-click it. If SmartScreen warns, choose **More info > Run anyway**.
    - **Linux and Mac:** open a terminal in its folder, run `chmod +x zomello-server-*`, then run the file (for example `./zomello-server-linux-x64`). A Mac may refuse an unsigned download the first time: right-click it > **Open**, or allow it in **System Settings > Privacy & Security**.
-2. **First run:** your browser opens so you can create the admin account. If it doesn't, go to `http://localhost:7311`.
+2. **First run:** your browser opens so you can create the admin account. If it doesn't, the program's window shows a line that starts `First run` with a link: open it, or go to `http://localhost:7311` and type the **setup code** from that line.
 3. **Start it with the computer** (optional): run it once more with `install`:
    - **Windows:** from an **administrator** Command Prompt: `zomello-server-windows-x64.exe install`. It adds a startup task that runs before anyone signs in, and a firewall rule for port 7311.
    - **Mac:** `./zomello-server-macos-apple-silicon install` adds a LaunchAgent that starts when you sign in.
