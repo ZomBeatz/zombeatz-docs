@@ -55,6 +55,10 @@ A card's **Activity** marks every change a rule made with the bucket it came fro
 
 **Example:** a "Doing" bucket that assigns you, adds the card to My Day and moves it to "Review" when its checklist is done; a "Done" bucket that completes cards and archives them after a week.
 
+### Who can move cards in
+
+On a [Zomello Server](./server-people), the board's owner can keep a bucket for certain people, like an **Approved** bucket. Open the bucket's rules and pick them under **Who can move cards in**. The bucket then shows a small lock. The owner always can. With no one picked, everyone who can edit can. New in version 0.7.0.
+
 ### Cards that skip the rules
 
 Turn on **Skip bucket rules** in a card's menu (or inside the card) and bucket rules leave that card alone: moving it doesn't change its progress, labels, dates or people, ticking its whole checklist doesn't complete or move it, and **Tidy up** never archives it. A small crossed-out lightning icon on the card shows it's on. To set it on several cards at once, select them and use **⋯ > Skip bucket rules** in the bar that appears.

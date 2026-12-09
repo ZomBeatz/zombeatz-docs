@@ -2,11 +2,11 @@
 next:
   text: Quick start
   link: /zomello/quick-start
-description: "Zomello is your planner, on your own computer: free kanban boards like Trello and Microsoft Planner, with calendar, timeline, charts, auto-assign and sharing built in. No account, no cloud."
+description: "Zomello is your planner, on your own computer: free, open source kanban boards with calendar, timeline, charts, auto-assign, sharing and chat built in. No account, no cloud."
 ---
 # Zomello
 
-**Your planner, on your own computer.** Zomello is a free kanban planner like Trello and Microsoft Planner, with much more built in: calendar, timeline, charts, auto-assign and sharing with the people at home. Boards hold buckets (columns) of cards you drag along as work moves, each with dates, checklists, files and comments. It runs on Windows, Linux, Android, iPhone and iPad, keeps your boards on your own devices, and has no ads, no tracking and no account.
+**Your planner, on your own computer.** Zomello is a free, open source kanban planner with a calendar, timeline, charts, auto-assign, and sharing with the people at home. Boards hold buckets (columns) of cards you drag along as work moves, each with dates, checklists, files and comments. It runs on Windows, Linux, Android, iPhone and iPad, keeps your boards on your own devices, and has no ads, no tracking and no account.
 
 ![A Zomello board](/img/zomello/board.png)
 
@@ -52,3 +52,5 @@ Zomello has no built-in AI and never sends your data anywhere. Its optional [AI 
 - **Try it without installing:** [the online demo](https://zombeatz.github.io/Zomello/)
 - **Zomello Server (Docker and others):** see [Setting up a Zomello Server](./server)
 - **Step by step for each system:** [Installing and updating](./installing)
+
+<small>Trello is a trademark of Atlassian. Microsoft, Microsoft Planner and Excel are trademarks of Microsoft. Zomello isn't connected to or endorsed by either.</small>

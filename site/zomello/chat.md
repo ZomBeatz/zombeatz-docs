@@ -1,0 +1,45 @@
+---
+description: "Board chat, mentions, the inbox and following cards on a Zomello Server."
+---
+# Chat and inbox
+
+For boards on a [Zomello Server](./server). New in version 0.7.0.
+
+## Turn on a board's chat
+
+The board's owner opens **Share** and ticks **This board has a chat**. A **Chat** tab then shows at the top of the board for everyone on it. On a computer the chat sits beside the board; on a phone it fills the screen.
+
+Rather not see chats? Turn off **Board chat** in **Settings > Features**.
+
+## Talk about cards
+
+| To | Do this |
+|---|---|
+| Name someone | Type `@` and pick them. They get it in their inbox |
+| Link a card or board | Type `#` and pick it, or drag a card from the board into the chat |
+| Start from a card | Open the card > **Discuss in chat** |
+| Make a card from a message | The message's **⋯ > Turn into a card** |
+| Save a message on a card | **⋯ > Add to a card…** (it becomes a comment) |
+
+Linked cards show under the message as they are right now, and you can tick them off there. Someone who can't open a card sees **Private card**.
+
+You can also reply, react, add files, and edit or delete your own messages. **Enter** sends and **Shift+Enter** starts a new line; on a phone, use the send button.
+
+## Pick a look
+
+The menu at the top of the chat changes how it looks for you: **Roomy**, **Bubbles** or **Compact**.
+
+## Inbox
+
+**Inbox** in the menu (at the top on a phone) shows:
+
+- mentions and replies to you
+- cards assigned to you
+- comments, moves, new due dates and completion on cards you **Follow**
+- requests from your boards' [request forms](./server-people#request-form)
+
+To follow a card, open it and click **Follow**.
+
+## If something isn't OK
+
+Use **⋯ > Report…** or **Block** on the message. See [Reporting and blocking](./server-people#reporting-and-blocking).

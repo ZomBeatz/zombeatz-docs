@@ -79,6 +79,7 @@ export default defineConfig({
           items: [
             { text: "Boards and sections", link: "/zomello/boards" },
             { text: "Buckets", link: "/zomello/buckets" },
+            { text: "Sprints", link: "/zomello/sprints" },
             { text: "Auto-assign", link: "/zomello/auto-assign" },
             { text: "Cards", link: "/zomello/cards" },
             { text: "Views", link: "/zomello/views" },
@@ -126,6 +127,7 @@ export default defineConfig({
             { text: "Setting up a server", link: "/zomello/server" },
             { text: "Turning on https", link: "/zomello/server-https" },
             { text: "People and sharing", link: "/zomello/server-people" },
+            { text: "Chat and inbox", link: "/zomello/chat" },
             { text: "Server settings", link: "/zomello/server-settings" },
             { text: "Backups, recovery and security", link: "/zomello/server-backups" },
           ],

@@ -79,6 +79,16 @@ When the last card it waits on is completed, it goes back to normal, and Zomello
 
 Comments are a running log on the card: type, then **Add comment** (or **Ctrl Enter**). Each one shows who wrote it (the name in **Settings > People**) and when. A comment you're typing is kept even if you close the card. Comments support the same formatting as the description, without styles or forms, and a picture from the web shows when you click it. Called Notes before version 0.6.1.
 
+### Mention people and link cards
+
+In a comment, type `@` to name a person, or `#` to link a card or board, and pick from the list. You can also paste a card's address from your browser.
+
+- A link always shows the card's current name. Click it to open the card.
+- Someone who can't open the card sees **Private card**, not its name.
+- On a [Zomello Server](./chat), the person you mention gets it in their inbox.
+
+New in version 0.7.0.
+
 ## Time tracking and focus
 
 | Feature | How |

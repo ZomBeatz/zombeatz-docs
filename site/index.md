@@ -31,7 +31,7 @@ features:
   - icon:
       src: /zomello-icon.svg
     title: Zomello
-    details: Your planner, on your own computer. Boards like Trello and Planner, with calendar and timeline on Windows, Linux, Android, iPhone and iPad, or your own server.
+    details: Your planner, on your own computer. A free, open source planner with boards, calendar and timeline on Windows, Linux, Android, iPhone and iPad, or your own server.
     link: /zomello/
     linkText: Open the guide
   - icon:

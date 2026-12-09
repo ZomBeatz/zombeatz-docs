@@ -40,6 +40,8 @@ Choose how much Zomello shows, so it can start simple and grow with you. Pick a 
 | **Time tracking** | The timer, focus countdowns, estimates and tracked time |
 | **Custom fields** | Your own fields on cards |
 | **Bucket automation** | [Bucket rules](./buckets#bucket-rules) and work-in-progress limits |
+| **Board chat** | The chat of boards that have one, on a Zomello Server. On in every preset. See [Chat and inbox](./chat) |
+| **Sprints** | Plan work a week or two at a time. Off until you turn it on. See [Sprints](./sprints) |
 | **AI tools** | Work orders and [AI tools](./ai-tools) |
 
 **Turning a group off never deletes anything.** It hides the buttons and menu items that start it. A card that already uses a hidden feature (a start date, tracked time, a custom field) still shows it, and turning the group back on brings everything back.

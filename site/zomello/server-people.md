@@ -7,7 +7,7 @@ How accounts, shared boards and the Admin page work once a [Zomello Server](./se
 
 ## Signing in
 
-Open the server's address in a browser (or add it in **Settings > Servers** in the Zomello app). Sign in with the username and password an admin gave you. Change your password and display name in **Settings > Account**.
+Open the server's address in a browser (or add it in **Settings > Servers** in the Zomello app). Sign in with the username and password an admin gave you, or open the **join link** they sent and make your own account. The first time, you agree to the server's house rules. Change your password and display name in **Settings > Account**.
 
 ## Your own boards
 
@@ -29,6 +29,30 @@ What each person can do:
 
 The owner can change someone's level any time in **Share**. Someone with **Check off** or **View only** sees a small lock chip next to the board's name; if they change something they can't, it goes back and Zomello tells them why. These are the same levels as [People on this board](./people-at-home) at home. New in version 0.6.2.
 
+### Simple or Roles
+
+The owner picks a style for each board in **Share > Permissions**:
+
+- **Simple:** the three levels above. Good for most boards.
+- **Roles:** make your own roles, each with a name and a color. Choose what each one can do, bucket by bucket: hide a bucket, only see it, work in it, or be in charge of it. A role can also let people invite others, delete chat messages, or only read the chat.
+
+It starts with **Editor**, **Helper** and **Viewer**, which match the simple levels, so nobody's access changes when you switch. Roles higher in the list outrank the ones below: someone who can invite people can only give out lower roles. Going back to Simple isn't possible while someone has a role that hides a bucket; give them another role first.
+
+New in version 0.7.0.
+
+## Request form
+
+**Share > Request form** gives the board a link where people without an account can ask for something. Each request becomes a card in the bucket you pick, and you get it in your inbox. They can't see the board. **New link** stops the old one from working. New in version 0.7.0.
+
+## Reporting and blocking
+
+- **Report** a message, comment or person from its menu (**⋯**, or the flag on a comment). It goes to the server's admins with your name. The person isn't told.
+- **Block** someone in the chat or in **Share**. You stop seeing their messages and comments, and they can't reach your inbox. Undo it in **Settings > Account**.
+
+A Zomello Server is run by its own admins, not by ZomBeatz Media.
+
+## Live changes
+
 Changes show up live for everyone. The faces of everyone on a board show at the top of it (on a wide enough screen); click them to see who's on it. A card's **Activity** says who made each change.
 
 | The board's owner can | Others on the board can |
@@ -45,6 +69,8 @@ A small people icon in the menu marks boards that are shared.
 
 - **Server:** how many people, boards and cards, how much is stored, the version, and where the data lives. A database backup is kept every day (the last 14); **Download a backup now** gives you one.
 - **People:** **Add a person** (Zomello suggests a password and gives you sign-in details to send), rename, make admin or remove admin rights, set a new password, turn an account off (signs them out everywhere) or back on, delete an account (their boards are handed to you).
+- **Join link** (under People): lets people make their own account. Choose how many can use it. It works for 7 days, and you can turn it off any time.
+- **Keeping it friendly:** open reports, the house rules everyone agrees to, and a word filter (English, plus your own words).
 - **Boards:** every board on the server. Change its owner, add or remove people, or delete it for everyone.
 
 ## Forgotten admin password

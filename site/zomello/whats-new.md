@@ -4,6 +4,26 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.0
+
+The community and collaboration update. Everything extra is optional.
+
+**Talking about work**
+- **Mention people and link cards** with `@` and `#` in comments and chat. See [Cards in depth](./cards-in-depth#mention-people-and-link-cards).
+- **Board chat, an inbox and following cards**, on a Zomello Server. See [Chat and inbox](./chat).
+
+**Zomello Server**
+- **Simple permissions or your own roles**, per board. See [People and sharing](./server-people#simple-or-roles).
+- **Request form:** people without an account can send in a request, which becomes a card.
+- **Buckets only some people can move cards into**, like Approved. See [Buckets](./buckets#who-can-move-cards-in).
+- **Join links, house rules, reporting, blocking and a word filter.**
+
+**Planning**
+- **Sprints**, off until you turn them on. See [Sprints](./sprints).
+
+**Fixed**
+- **Privacy, Zomello Server:** moving a card from a shared board to a private one could send that card to the shared board's people while they were online. If you run a server, please update.
+
 ## 0.6.2
 
 **Languages**
