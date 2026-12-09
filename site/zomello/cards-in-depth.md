@@ -87,6 +87,8 @@ In a comment, type `@` to name a person, or `#` to link a card or board, and pic
 - A link always shows the card's current name. Click it to open the card.
 - Someone who can't open the card sees **Private card**, not its name.
 - On a [Zomello Server](./chat), the person you mention gets it in their inbox.
+- Each name or link is one bubble, already while you type. **Backspace** or **Delete** next to one removes all of it, and the arrow keys step over it. **Ctrl+Z** brings it back. New in version 0.7.1.
+- In chat, a message that names you stands out, and your name in it is a brighter bubble. New in version 0.7.1.
 
 New in version 0.7.0.
 
