@@ -56,6 +56,17 @@ New in version 0.7.0.
 
 **Share > Request form** gives the board a link where people without an account can ask for something. Each request becomes a card in the bucket you pick, and you get it in your inbox. They can't see the board. **New link** stops the old one from working. New in version 0.7.0.
 
+**Questions, look and new cards** (the button under the link) shapes the form. New in version 0.7.1.
+
+- **Questions:** the request itself (it becomes the card's title) is always asked. Choose whether to ask for a name (required, optional or not at all) and whether there's a box for details. Then add your own questions: a short answer, a paragraph, a choice list, checkboxes, a date, an email or a number. Each can be required, and the arrows change the order.
+- **Answers on the card:** every answer is written in the card's description, as plain text. An answer can also fill in one of the board's [custom fields](./custom-fields): pick it under **Fills in**. A question with the same name as a field fills it in by itself.
+- **Every new card gets:** labels, people it's assigned to (they hear about each new request too), a priority, and a due date (the same day, the next day, in a few days, a week, two weeks or a month).
+- **Look:** a color for the page, and a logo (a PNG, JPEG, GIF or WebP picture). Without a logo, the page shows the board's icon.
+- **Files:** let people attach up to 3 files, 10 MB each (less if the server takes less). They're kept on the card.
+- **Change the wording:** your own words for the boxes, the button and the thank-you message. The page is in the language Zomello was in when you set it up.
+
+If someone leaves out a required answer, the form comes back with what they typed still there. A form takes up to 30 requests an hour.
+
 ## Reporting and blocking
 
 - **Report** a message, comment or person from its menu (**⋯**, or the flag on a comment). It goes to the server's admins with your name. The person isn't told.
