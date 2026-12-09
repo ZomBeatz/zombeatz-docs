@@ -13,6 +13,8 @@ Buckets side by side, cards you drag between them.
 
 **Group by** (top right) shows the same cards in columns by **Progress**, **Priority**, **Assigned to**, **Label** or **Due date** instead of by bucket. Dragging a card between those columns changes that property: drag it to "Urgent" and the card becomes urgent. (This works for progress, priority, person and due date; grouped by label, cards stay where they are.)
 
+**Getting along a wide board on a computer:** drag the board's empty space (between or below the buckets) sideways, or turn the mouse wheel over a bucket's name, a short bucket or the space between them. A bucket with more cards than fit scrolls its own cards. The arrows at the left and right edges move a screenful at a time. Trackpads, and **Shift** with the mouse wheel, go sideways anywhere. New in version 0.7.1.
+
 ## List
 
 ![List view](/img/zomello/list.png)
