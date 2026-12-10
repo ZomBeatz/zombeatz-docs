@@ -57,6 +57,13 @@ If it's marked **Private: only on this device**, it stays where it was marked. O
 2. Your device allows notifications from Zomello (system settings).
 3. Zomello is running. On a computer, turn on **Settings > Desktop app > Keep running in the tray**. On a phone or tablet, open Zomello once after setting a reminder, so it can hand it to the phone; from version 0.5.4 it then arrives even when the app is closed. Also check that the phone allows notifications from Zomello (and, on Android, that battery saving doesn't stop it).
 
+### Messages from a server don't arrive while Zomello is closed
+
+1. **Settings > Notifications:** **Also while Zomello is closed** is ticked on this device. If it shows a reason instead, that's what's missing.
+2. **In a browser:** the server needs an https address, and the browser must allow notifications from it (the icon left of the address). On a computer, Chrome, Edge and Firefox get them only while they run (in the background is enough).
+3. **On a phone or tablet:** the phone allows notifications from Zomello, and the server's admin hasn't turned off the relay (**Admin > Notifications while Zomello is closed**).
+4. Try **Send a test notification**: it goes through the server, so if it doesn't arrive, it's one of the above.
+
 ## Servers
 
 ### The server opens in the browser instead of the app (phone)

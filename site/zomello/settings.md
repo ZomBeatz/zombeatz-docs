@@ -59,6 +59,7 @@ The people you can assign cards to. **Me** is you: it decides what's on Home and
 ## Notifications
 
 - **Notifications** on or off.
+- **Also while Zomello is closed** (on a [Zomello Server](./server-people)): get them on this device even when Zomello isn't open. See [below](#while-zomello-is-closed).
 - **Daily summary** of late and due-today tasks, at a time you choose.
 - **Send a test notification** to check they show up.
 
@@ -75,7 +76,19 @@ The people you can assign cards to. **Me** is you: it decides what's on Home and
 - **Chats:** each board's chat on its own: every message, mentions and replies, or nothing. The bell at the top of a chat does the same.
 - **Quiet hours:** no notifications between two times, for example 22:00 to 07:00. Card reminders and the daily summary still come; everything else waits in the inbox or the chat.
 
-Switching back to Basic keeps your Advanced choices for next time. While you're using Zomello, news from other people shows as a note at the bottom instead of a notification. On a server, it arrives while Zomello is open. New in version 0.7.1.
+Switching back to Basic keeps your Advanced choices for next time. While you're using Zomello, news from other people shows as a note at the bottom instead of a notification. New in version 0.7.1.
+
+### While Zomello is closed
+
+On a Zomello Server, messages, mentions, cards given to you and the rest can arrive even while Zomello is closed, on each device you turn it on for:
+
+- **Browsers** (Chrome, Edge, Firefox, Safari): a little after you open Zomello, it asks once whether you want them, with a **Turn on** button. Or tick **Also while Zomello is closed, in this browser**. The browser then asks to allow notifications. The server needs an https address for this.
+- **Android, iPhone and iPad apps:** on by themselves once you allow notifications. Untick **Also while Zomello is closed, on this device** to stop them.
+- **The desktop app** shows them while it runs. To keep it running with the window closed, turn on **Settings > Desktop app > Keep running in the tray**.
+
+They follow your choices above (Basic or Advanced, each chat's bell and quiet hours) and come in your language. Tap one to open the card or chat. **Send a test notification** goes through the server, so it also checks this part.
+
+Phones and tablets only take notifications signed by the app's maker, so theirs go through a small relay run by ZomBeatz Media. Each one is locked with that phone's own key: the relay can't read it, and keeps nothing. Browsers get them straight from the server. The server's admins can turn the relay off ([Admin page](./server-people#the-admin-page-admins-only)). New in version 0.7.1.
 
 ## Adding tasks
 

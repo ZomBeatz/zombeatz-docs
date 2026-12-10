@@ -28,7 +28,7 @@ Turn the iPad sideways for more room, for example in the Calendar view:
 |---|---|---|
 | **Local Network** | The first time you connect to your computer or look for servers | To reach the Zomello app on your computer, or a Zomello Server, on your Wi‑Fi |
 | **Camera** | The first time you tap **Scan the QR code on your computer** | Only to read the pairing code; nothing is saved |
-| **Notifications** | When you turn on reminders | To show the reminders you set |
+| **Notifications** | When you turn on reminders, or open a Zomello Server | To show the reminders you set, and news from a server while Zomello is closed |
 
 Changed your mind? **iPhone Settings > Zomello** (Camera, Local Network, Notifications), or **Settings > Privacy & Security > Local Network**.
 

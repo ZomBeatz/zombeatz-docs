@@ -129,6 +129,7 @@ A small people icon in the menu marks boards that are shared.
 - **Keeping it friendly:** open reports, the house rules everyone agrees to, and a word filter (English, plus your own words).
 - **Storage:** what takes how much room, files nothing uses any more (with **Remove them now**), the free room on the disk, and whether big photos are made smaller when they're attached. See [Saving room](./server-backups#saving-room). New in version 0.7.1.
 - **Boards:** every board on the server. Change its owner, add or remove people, or delete it for everyone.
+- **Notifications while Zomello is closed:** how many browsers and phones get them, and whether phones' notifications go through ZomBeatz Media's relay (it can't read them; see [Settings](./settings#while-zomello-is-closed)). Turning it off stops notifications to phones and tablets; browsers still get them. New in version 0.7.1.
 
 ## Forgotten admin password
 
