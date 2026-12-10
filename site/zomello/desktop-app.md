@@ -31,7 +31,9 @@ Extra things the computer version of Zomello can do.
 
 ## Notifications
 
-Reminders and the daily summary appear as your system's notifications. If none show, check **Settings > Notifications**, use **Send a test notification**, and make sure your system allows notifications from Zomello.
+Reminders and the daily summary appear as your system's notifications. Click one and Zomello comes to the front, also from the tray, with the card open (a reminder), My Tasks (the daily summary) or the download page (a new version). On Windows, this works while the notification is on screen, not once it's moved to the notification center. New in version 0.7.1.
+
+If none show, check **Settings > Notifications**, use **Send a test notification**, and make sure your system allows notifications from Zomello.
 
 ## Phones and tablets
 
