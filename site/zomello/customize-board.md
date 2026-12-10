@@ -58,7 +58,9 @@ Two choices per priority: **Color the card's edge** (a colored stripe on the car
 
 ## Card details window
 
-Untick parts of the card window you don't use on this board: Labels, Custom fields, Activity, Progress, Start date, Due date, Reminder, Repeat, Time & focus, Cover, Move to board. Nothing is deleted; tick it again to bring it back.
+Untick parts of the card window you don't use on this board: Assigned to, Labels, Custom fields, Description, Checklist, Linked tasks, Files & links, Comments, Activity, Progress, Priority, Start date, Due date, Reminder, Repeat, Time & focus, Cover, Move to board. Nothing is deleted; tick it again to bring it back. Parts of features that are off in [Settings > Features](./settings) aren't listed.
+
+You can also hide a part from a card: point at it in the card window and click the eye by its name. **Undo** shows right away. On a phone, **Show or hide parts of cards** (under Move to board) opens this list. Only people who can change the board see these. New in version 0.7.1.
 
 ## Card aging
 

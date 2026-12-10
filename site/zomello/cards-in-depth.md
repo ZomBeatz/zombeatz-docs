@@ -114,7 +114,9 @@ New in version 0.7.0.
 
 ## Hide what you don't use
 
-**Customize > Card details window** hides card sections you never use on a board (for example time tracking on a shopping list). Nothing is deleted; tick it again to bring it back.
+Point at a part of the card window you never use on this board (for example Time & focus on a shopping list) and click the eye by its name: it's hidden on every card of the board. **Undo** shows right away, and **Customize > Card details window** brings it back (**Show or hide parts of cards**, under Move to board, opens that list; it's the way on phones). Nothing is deleted. New in version 0.7.1.
+
+To hide time tracking everywhere, turn **Time tracking** off in [Settings > Features](./settings). Tracked time is kept and comes back when you turn it on.
 
 ## Related
 
