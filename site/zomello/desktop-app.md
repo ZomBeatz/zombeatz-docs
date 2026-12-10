@@ -31,7 +31,7 @@ Extra things the computer version of Zomello can do.
 
 ## Notifications
 
-Reminders and the daily summary appear as your system's notifications. If none show, check **Settings > Reminders**, use **Send a test notification**, and make sure your system allows notifications from Zomello.
+Reminders and the daily summary appear as your system's notifications. If none show, check **Settings > Notifications**, use **Send a test notification**, and make sure your system allows notifications from Zomello.
 
 ## Phones and tablets
 

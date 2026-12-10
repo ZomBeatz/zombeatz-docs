@@ -10,7 +10,7 @@ A chores board that refills itself, assigns jobs, and reminds people. Works on o
 3. **Add the chores as cards:** "Take out the trash", "Vacuum", "Laundry"…
 4. **Make them repeat:** open each card > **Repeat**: Weekly (pick the day), Every 2 weeks, Monthly. When someone completes it, the next one appears with the next date.
 5. **Assign them:** open a card > **Assign**.
-6. **Reminders:** a **Reminder** on the cards that need one ("Bins out" Tuesday 7 pm), plus **Settings > Reminders > Daily summary** in the morning.
+6. **Reminders:** a **Reminder** on the cards that need one ("Bins out" Tuesday 7 pm), plus **Settings > Notifications > Daily summary** in the morning.
 7. **Everyone checks My Tasks** to see just their chores.
 
 ## Nice touches

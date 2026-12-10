@@ -56,11 +56,26 @@ See [Accessibility](./accessibility): zoom, high contrast, reduce motion, strong
 
 The people you can assign cards to. **Me** is you: it decides what's on Home and in My Tasks, and which reminders are yours. Click a name to rename it everywhere; the × removes it; **Add a person…** adds one.
 
-## Reminders
+## Notifications
 
 - **Notifications** on or off.
 - **Daily summary** of late and due-today tasks, at a time you choose.
 - **Send a test notification** to check they show up.
+
+**Basic** (the usual) is one choice of what notifies you, on a [Zomello Server](./server-people):
+
+| Choice | What notifies you |
+|---|---|
+| **Everything** | All of it, every chat message too |
+| **What's for you** | Cards given to you, mentions and replies, comments on cards you follow, requests and invitations. Moves and new due dates on cards you follow wait in the inbox |
+| **Only reminders** | Card reminders, the daily summary and focus countdowns. The rest waits in the [inbox](./chat#inbox) |
+
+**Advanced** gives each kind its own choice: **Notify**, **Inbox only** (no notification) or **Off** (not even in the inbox). Card reminders, the daily summary, focus countdowns and new versions of the desktop app are there too, so you can turn just one off. Advanced also has:
+
+- **Chats:** each board's chat on its own: every message, mentions and replies, or nothing. The bell at the top of a chat does the same.
+- **Quiet hours:** no notifications between two times, for example 22:00 to 07:00. Card reminders and the daily summary still come; everything else waits in the inbox or the chat.
+
+Switching back to Basic keeps your Advanced choices for next time. While you're using Zomello, news from other people shows as a note at the bottom instead of a notification. On a server, it arrives while Zomello is open. New in version 0.7.1.
 
 ## Adding tasks
 

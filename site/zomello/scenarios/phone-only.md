@@ -9,7 +9,7 @@ Zomello works fully on its own on an Android phone, iPhone or iPad. No computer,
 2. In the welcome guide, enter your name and pick a look.
 3. Open the menu (three lines, top left) > **+ Board**. Group boards with **+ Section**.
 4. **Press and hold** cards and boards for their options; **swipe sideways** between buckets.
-5. **Settings > Reminders:** allow notifications so card reminders and the daily summary can reach you (on phones they currently arrive while Zomello is open).
+5. **Settings > Notifications:** allow notifications so card reminders and the daily summary can reach you (on phones they currently arrive while Zomello is open).
 
 **Keep a copy:** everything lives inside the app and is deleted if you uninstall it. Now and then, use a board's **⋯ > Save as board file…** to keep a copy in Google Drive, iCloud or your Downloads.
 

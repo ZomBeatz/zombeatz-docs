@@ -27,7 +27,7 @@ You can also reply, react, add files, and edit or delete your own messages. **En
 
 ## Pick a look
 
-The menu at the top of the chat changes how it looks for you: **Roomy**, **Bubbles** or **Compact**.
+The menu at the top of the chat changes how it looks for you: **Roomy**, **Bubbles** or **Compact**. The bell next to it picks what this chat tells you: **Every message**, **Mentions and replies** or **Nothing** (mentions still wait in the inbox). New in version 0.7.1.
 
 ## Inbox
 
@@ -41,6 +41,8 @@ The menu at the top of the chat changes how it looks for you: **Roomy**, **Bubbl
 - being added to a [team](./server-people#teams), and boards shared with your teams (new in version 0.7.1)
 
 To follow a card, open it and click **Follow**.
+
+What pops up as a notification, and what just waits here, is up to you: the gear at the top of the inbox opens [Settings > Notifications](./settings#notifications).
 
 ## If something isn't OK
 
