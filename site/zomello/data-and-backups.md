@@ -22,6 +22,7 @@ The Zomello apps (computer, phone and tablet) save a backup copy every 30 minute
 - **Export JSON**: all boards and settings in one file.
 - **Restore from Zomello JSON**: replace everything with an export. It asks first, and **Ctrl Z** undoes it.
 - **Clean up unused files**: deletes attached files no card uses anymore.
+- **Make big photos smaller when they're attached** (on unless you turn it off): photos bigger than 2560 pixels are saved at that size, still sharp on any screen and a fraction of the room. Other files are never changed. On a Zomello Server, its admin decides this for everyone. New in version 0.7.1.
 
 ## Zomello Server
 

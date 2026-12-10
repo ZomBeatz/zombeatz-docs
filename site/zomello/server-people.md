@@ -127,6 +127,7 @@ A small people icon in the menu marks boards that are shared.
 - **People:** **Add a person**: type their name and a username, and you get a **sign-in link** to send them (by text, email or chat). They pick their own password with it, so nobody has to send one around. The key button next to someone makes a new link when they've forgotten their password (their old one works until they use it), or lets you **Set a password yourself**. Also: rename, make admin or remove admin rights, turn an account off (signs them out everywhere) or back on, delete an account (their boards are handed to you). Sign-in links are new in version 0.7.1.
 - **Join link** (under People): lets people make their own account. Choose how many can use it. It works for 7 days, and you can turn it off any time.
 - **Keeping it friendly:** open reports, the house rules everyone agrees to, and a word filter (English, plus your own words).
+- **Storage:** what takes how much room, files nothing uses any more (with **Remove them now**), the free room on the disk, and whether big photos are made smaller when they're attached. See [Saving room](./server-backups#saving-room). New in version 0.7.1.
 - **Boards:** every board on the server. Change its owner, add or remove people, or delete it for everyone.
 
 ## Forgotten admin password

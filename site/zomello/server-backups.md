@@ -11,13 +11,13 @@ Everything is in the data folder (the `zomello-data` volume in Docker, `/data` i
 |---|---|
 | `zomello.db` | Accounts, boards and cards (a SQLite database) |
 | `attachments/` | Files attached to cards |
-| `backups/` | A copy of the database every day; the last 14 are kept |
+| `backups/` | A copy of the database every day; the last 14 are kept, all but the newest packed (`.db.gz`) to take less room |
 | `tls/` | The server's own certificate, if `ZOMELLO_TLS` is `self` |
 | `settings.env` | Settings (without Docker) |
 
 ## Backups
 
-- **Daily, automatic:** a copy of the database lands in `backups/` every day.
+- **Daily, automatic:** a copy of the database lands in `backups/` every day. All but the newest are packed (`.db.gz`), which takes a fraction of the room.
 - **Any time:** **Admin > Download a backup now**.
 - **Everything, files included:** back up the whole data folder or volume. With Docker:
 
@@ -30,8 +30,26 @@ Keep a copy somewhere other than the server (another computer, a USB drive, a cl
 ## Restoring
 
 1. Stop Zomello (`docker compose stop`, or stop the program).
-2. Put the backup file in the data folder as `zomello.db` (replace the old one).
-3. Start Zomello again.
+2. Put the backup back:
+
+   ```bash
+   docker compose run --rm zomello restore zomello-2026-12-01.db.gz
+   ```
+
+   Without Docker: `zomello-server restore zomello-2026-12-01.db.gz`. Give a daily backup's name (run it without one to see the list) or the path of any backup, packed (`.db.gz`) or not. The database it replaces is kept in `backups/` as `zomello-before-restore-<date>.db`, so you can go back. It won't run while the server does.
+3. Start Zomello again (`docker compose start`).
+
+By hand works too: unpack a `.db.gz` (double-click it on a Mac, 7-Zip on Windows, `gunzip` on Linux), put it in the data folder as `zomello.db`, and remove `zomello.db-wal` and `zomello.db-shm` if they're there.
+
+## Saving room
+
+- **Big photos** are made smaller when they're attached: photos (JPEG and WebP) bigger than 2560 pixels are saved at that size, still sharp on any screen and often a quarter of the size or less. Other files are never changed. To keep photos exactly as they're sent (for printing, say), turn off **Admin > Storage > Make big photos smaller when they're attached**.
+- **Files nothing uses** (from deleted cards, replaced profile pictures and the like) are removed 15 days after their last use, so any daily backup can still bring them back. **Admin > Storage** shows how many there are; **Remove them now** removes them right away (except ones sent in the last day, which may be about to be used).
+- **The same file sent twice** is kept once.
+- **Backups:** all but the newest are packed.
+- **The database** gives back the room deleted things left, by itself.
+
+**Admin > Storage** shows what takes how much room: pictures, videos, other files, the database, the backups, and how much room is left on the disk (not shown on Windows). New in version 0.7.1.
 
 ## Forgotten password or locked out
 
