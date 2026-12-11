@@ -83,7 +83,7 @@ Switching back to Basic keeps your Advanced choices for next time. While you're 
 On a Zomello Server, messages, mentions, cards given to you and the rest can arrive even while Zomello is closed, on each device you turn it on for:
 
 - **Browsers** (Chrome, Edge, Firefox, Safari): a little after you open Zomello, it asks once whether you want them, with a **Turn on** button. Or tick **Also while Zomello is closed, in this browser**. The browser then asks to allow notifications. The server needs an https address for this.
-- **Android, iPhone and iPad apps:** on by themselves once you allow notifications. Untick **Also while Zomello is closed, on this device** to stop them.
+- **Android, iPhone and iPad apps:** coming in an update after 0.7.1; until then they say they can't get them yet. Once they can, it's on by itself once you allow notifications. Untick **Also while Zomello is closed, on this device** to stop them.
 - **The desktop app** shows them while it runs. To keep it running with the window closed, turn on **Settings > Desktop app > Keep running in the tray**.
 
 They follow your choices above (Basic or Advanced, each chat's bell and quiet hours) and come in your language. Tap one to open the card or chat. **Send a test notification** goes through the server, so it also checks this part.

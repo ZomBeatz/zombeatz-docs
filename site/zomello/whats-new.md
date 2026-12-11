@@ -4,6 +4,39 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.1
+
+Teams, profiles, and files you can read in place. Also security fixes for Zomello Server: if you run one, please update.
+
+**Working together** (Zomello Server)
+- **Teams:** share a board with a whole team at once. See [People and sharing](./server-people#teams).
+- **Boards open to everyone on the server**, listed on Home with a **Join** button.
+- **Invitations in the inbox**, with **Accept** and **Decline**. See [Chat and inbox](./chat).
+- **Profiles:** a picture (or the color of your initials) and a line about you. Click someone's picture or name to see their profile card. See [People and sharing](./server-people).
+- **Request forms your way:** your own questions, look and words, files people can attach, and what every new card gets.
+- **Safer sign-ins:** sign-in links instead of passwords, **Where you're signed in**, and a setup code for a new server's first account.
+
+**Cards and boards**
+- **Read files without downloading them:** PDFs, Office and OpenDocument files, text, zip files, pictures, music and video open right in Zomello. **Download** works everywhere. See [Cards in depth](./cards-in-depth).
+- **Mentions as bubbles** in chat and comments, already while you type.
+- **Hide a part from the card itself** with the eye by its name. See [Customize a board](./customize-board).
+- **Wide boards on a computer:** drag the empty space sideways, or use the mouse wheel over a bucket's name. See [Views](./views).
+
+**Notifications**
+- **Settings > Notifications** (it was Reminders), with **Basic** and **Advanced**, a bell for each chat, and quiet hours. See [Settings](./settings#notifications).
+- **While Zomello is closed:** on a Zomello Server, browsers now get notifications even when Zomello isn't open. The phone and tablet apps follow in a coming update.
+- **Desktop app:** clicking a notification opens what it's about.
+
+**Saving room**
+- Big photos are saved smaller, files nothing uses are cleared away, the same file is kept once, and backups are packed (Zomello Server). See [Server backups](./server-backups).
+
+**Faster**
+- Zomello loads about a quarter less before it shows your boards, and a Zomello Server stays quick while it checks its files or sends a big calendar.
+
+**Fixed**
+- **Security, Zomello Server:** a calendar feed could make the server fetch pages from its own network; someone could take another person's name; someone taken off a board could still open its files by their address. All fixed. If you run a server, please update.
+- Mentions that lost their notification, a full disk that didn't say so, the daily summary partly in English, and a card that could end up in another board's bucket.
+
 ## 0.7.0
 
 The community and collaboration update. Everything extra is optional.
