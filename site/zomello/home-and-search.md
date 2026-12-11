@@ -57,7 +57,9 @@ Everything assigned to you, across all boards, whatever the date. For just what 
 
 Add a task to any board without leaving what you're doing: **N** on a computer, **Quick add** at the top of the menu, or **+** at the top on a phone.
 
-Pick the **board** and **bucket**, optionally a **due date** and **priority**, and whether to **assign it to you**. **Add task** saves it; **Add & open** opens it right away. Your templates are offered here too.
+Pick the **board** and **bucket**, optionally a **due date** and **priority**, and whether to **assign it to you**. **Add task** saves it; **Add & open** opens it right away. Your templates are offered here too. **Cancel**, the **×** at the top or **Esc** close it without adding anything.
+
+Don't use it? **Settings > Appearance > Side menu** can hide the Quick add button (in the menu and on a phone's top bar). **N** still opens it.
 
 **Type the date in the title.** End it with a day or time and Zomello sets it for you: "Dentist tomorrow 3pm", "Call Sam friday at 2:30", "Report due Oct 28", "Pay rent on the 1st", "Taxes in 3 days". It shows what it found under the title; the × keeps those words in the title instead. Only the end of the title is read, so "Plan Friday party" stays as it is. This works wherever you add a task: Quick add, **Add card** in a bucket, List, My Day and My Tasks. New in version 0.5.4.
 

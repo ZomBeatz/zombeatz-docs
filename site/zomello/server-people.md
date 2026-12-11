@@ -85,6 +85,10 @@ The board's owner can open it to everyone on the server: **Share > Everyone on t
 
 Open boards are listed on everyone's **Home** page, under **Boards on this server**, each with a **Join** button. Turning it off again keeps the people already on the board. Nothing is open to the internet: people still need an account on the server. For people without an account, there's the [request form](#request-form).
 
+## Public link
+
+**Share > Public link** gives the board a read-only page anyone can open, no account needed. It shows the buckets and open cards, with their labels, dates, status and checklists. People, comments, files and the card history are never shown, and search engines are asked not to list it. Only the board's owner (or an admin) can turn it on. Turning it off stops the link; turning it on again makes a new one, so an old link that went too far stops working. New in version 0.7.2.
+
 ## Request form
 
 **Share > Request form** gives the board a link where people without an account can ask for something. Each request becomes a card in the bucket you pick, and you get it in your inbox. They can't see the board. **New link** stops the old one from working. New in version 0.7.0.

@@ -40,7 +40,7 @@ The menu at the top of the chat changes how it looks for you: **Roomy**, **Bubbl
 - invitations to boards, with **Accept** and **Decline** right there (new in version 0.7.1)
 - being added to a [team](./server-people#teams), and boards shared with your teams (new in version 0.7.1)
 
-To follow a card, open it and click **Follow**.
+To follow a card, open it and click **Follow**. Cards you make are followed for you, so you hear when someone comments on them or changes them; click **Follow** again to stop. Opening a card marks its news in the inbox as read. Both new in version 0.7.2.
 
 What pops up as a notification, and what just waits here, is up to you: the gear at the top of the inbox opens [Settings > Notifications](./settings#notifications).
 

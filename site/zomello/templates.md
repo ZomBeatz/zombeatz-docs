@@ -24,4 +24,4 @@ The new card gets everything from the template. A repeating template keeps its r
 
 ## Board templates
 
-For a whole board layout (buckets, labels, fields, look), use **New board with this layout** on an existing board. It copies everything except the cards.
+For a whole board layout (buckets, labels, fields, look), use **New board with this layout** on an existing board. It copies everything except the cards. To reuse a board as a starting point again and again, choose **Save as template…** in its menu and pick what to include: cards, bucket rules, look. See [Make a board](./boards#make-a-board).

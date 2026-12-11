@@ -12,7 +12,7 @@ A **board** is one project, area or list: "Website Launch", "Home Projects", "We
 - Or **⋯ > New board with this layout** on an existing board to reuse its buckets, labels and settings without the cards.
 - **A new board starts blank,** with one **To do** bucket. To start another way, use **Start with** in Home's new board box: **To do, In progress, Done**, or a template. Templates also set what cards show, so a trip or a shopping list shows its checklists right on the cards. New in version 0.6.1.
 - Or start from a **template**: pick one under **Start with**, or browse them all with **All templates** on Home (or **Or start from a template…** under **+ Board**). There are ready-made boards for a shopping list, a weekly plan, moving house, a school term, a trip, a project, household chores, an event and a job search, each with buckets, labels and a few starter cards. Change anything afterwards. New in version 0.5.4; the shopping list is new in 0.6.1.
-- **Your own templates:** in any board's menu, **Save as template** keeps its buckets, labels and open cards (titles, descriptions, labels, priority and checklist items). Dates, people, comments, files and finished cards aren't in it. Your templates show under **Start with** and first under **All templates**, where you can rename or delete them. New in version 0.5.4.
+- **Your own templates:** in any board's menu, **Save as template…** asks for a name and what to include besides the buckets and labels: the **cards** (open ones: titles, descriptions, labels, priority and checklist items), the **bucket rules** (automations, except who cards are assigned to) and the **look** (background color, what cards show, hidden card sections, priorities). Dates, people, comments, files and finished cards are never in it. Choosing what to include is new in version 0.7.2. Your templates show under **Start with** and first under **All templates**, where you can rename or delete them. New in version 0.5.4.
 
 New boards start with **To do**, **In progress** and **Done**, and open in the view chosen in **Settings > Appearance > New boards open in**.
 
@@ -34,7 +34,7 @@ Right-click a board in the menu (press and hold on a phone), or use **⋯** at t
 | **Move to… / Copy to…** | Another device or server (phone and tablet apps) |
 | **Private: only on this device** | Never shown on your other devices ([Sharing between your devices](./sharing-between-devices)) |
 | **Save as board file…** | A `.zomello` file to send anyone ([Board files](./board-files)) |
-| **Save as template** | Keeps its buckets, labels and open cards for new boards ([above](#make-a-board)) |
+| **Save as template…** | Keeps its buckets and labels, and if you like its cards, bucket rules and look, for new boards ([above](#make-a-board)) |
 | **Save dates as a calendar file…** | Its dated cards as an `.ics` file for your calendar app ([Calendars](./calendar-feeds)) |
 | **Archive** / **Delete** | Archive hides it (find it under **Archive**); Delete removes it, with **Undo** right after |
 

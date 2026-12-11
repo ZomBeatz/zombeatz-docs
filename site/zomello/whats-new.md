@@ -4,6 +4,17 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.2
+
+- **Public link for a board** (Zomello Server): a read-only page for anyone, no account. See [People and sharing](./server-people#public-link).
+- **Import a public Trello board from its link.** See [Coming from Trello or Planner](./import).
+- **Save as template…** lets you choose the cards, bucket rules and look. See [Make a board](./boards#make-a-board).
+- **Bucket rule: when a card here is marked complete, move it**, completed or still open. See [Buckets](./buckets).
+- **Show on cards: Created by.** See [Customize a board](./customize-board).
+- **Cards you make are followed for you** (Zomello Server), and opening a card marks its inbox news as read. See [Chat and inbox](./chat).
+- **Quick add** has Cancel and a close button, and its button can be hidden. See [Quick add](./home-and-search#quick-add).
+- Phones: **Share** stays in the board's header; Back closes the chat; the Android keyboard no longer covers what you type; typing is smoother; the QR scanner works without Google.
+
 ## 0.7.1
 
 Teams, profiles, and files you can read in place. Also security fixes for Zomello Server: if you run one, please update.

@@ -43,6 +43,7 @@ Buckets are the columns on a board: steps in a process ("To do, Doing, Done"), c
 | **When a card is moved or made here: My Day** | Cards go on today's [My Day](./home-and-search) |
 | **When every checklist item is ticked: Complete it** | Ticking the last item completes the card. Sub-tasks count: completing the last one does it too |
 | **When every checklist item is ticked: Move it to** | Ticking the last item moves the card to another bucket on the board, for example from Doing to Review. That bucket's own rules then apply |
+| **When a card here is marked complete: Move it to** | Completing a card moves it to another bucket on the board, for example to Done. With **Instead of completing**, it moves but stays open, for example to wait in a Review bucket. New in version 0.7.2 |
 | **When a card here is past its due date: Move it to** | Open cards that go past their due date move to another bucket on the board, for example a "Late" bucket. Checked when Zomello opens and then every hour |
 | **When a card here is past its due date: Set priority** | Late cards get this priority, for example Urgent. Completed cards are left alone |
 | **Tidy up: Archive** | Completed cards in this bucket are archived a day, 3, 7, 14 or 30 days after they were completed. Archived cards stay in the board's Archive, where you can restore them |
