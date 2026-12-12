@@ -4,6 +4,10 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.3
+
+- **Zomello without Google, for F-Droid:** each release now includes `Zomello-fdroid-arm64.apk`, the Android app without Google's Firebase. It can't show notifications from a Zomello Server while Zomello is closed; everything else is the same. See [Installing](./installing#android). Nothing else changed in this update.
+
 ## 0.7.2
 
 - **Public link for a board** (Zomello Server): a read-only page for anyone, no account. See [People and sharing](./server-people#public-link).

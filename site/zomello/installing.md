@@ -42,6 +42,8 @@ Pick one from the [latest release](https://github.com/ZomBeatz/Zomello/releases/
 
 **From Google Play:** coming soon.
 
+**Without Google (for F-Droid users):** the same release has `Zomello-fdroid-arm64.apk`, built without Google's Firebase. It can't show notifications from a Zomello Server while Zomello is closed; everything else is the same. It's for 64-bit phones, which is nearly every phone from the last several years. A listing in F-Droid (through the IzzyOnDroid repository) is on its way. New in version 0.7.3.
+
 **Update:** install the newer APK over the old one; your boards stay. (A copy from Google Play can't be updated with an APK, or the other way around; move your boards to your computer before switching.)
 
 ## iPhone and iPad
