@@ -4,6 +4,10 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.4
+
+- **Getting ready for F-Droid:** `Zomello-fdroid-arm64.apk` is now built exactly the way F-Droid builds it, so the copy F-Droid will offer and the one from GitHub are the same app with the same signature. Nothing else changed in this update.
+
 ## 0.7.3
 
 - **Zomello without Google, for F-Droid:** each release now includes `Zomello-fdroid-arm64.apk`, the Android app without Google's Firebase. It can't show notifications from a Zomello Server while Zomello is closed; everything else is the same. See [Installing](./installing#android). Nothing else changed in this update.
