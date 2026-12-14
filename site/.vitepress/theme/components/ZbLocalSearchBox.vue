@@ -148,7 +148,6 @@ const cache = new LRUCache<string, Map<string, string>>(16) // 16 files
 const GUIDES = [
   { path: 'zomello/', name: 'Zomello' },
   { path: 'harm/', name: "Zom's HaRM" },
-  { path: 'mrp/', name: "Zom's MRP" },
   { path: 'modzilla/', name: "Zom's Modzilla" },
   { path: 'design/', name: 'Design' }
 ]
