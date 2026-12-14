@@ -1,7 +1,7 @@
 ---
 layout: home
 
-description: "Guides for every ZomBeatz Media tool: Zomello, the planner that stays on your own computer; Zom's HaRM, the hardware and rack manager; and Zom's Modzilla, the mod manager for Linux. Step by step, with pictures."
+description: "Guides for every ZomBeatz Media tool: Zomello, the planner that stays on your own computer; Zom's Modzilla, the mod manager for Linux; and Zom's HaRM, the hardware and rack manager. Step by step, with pictures."
 
 hero:
   name: ZomBeatz Docs
@@ -15,11 +15,11 @@ hero:
       text: Zomello guide
       link: /zomello/
     - theme: alt
-      text: Zom's HaRM guide
-      link: /harm/
-    - theme: alt
       text: Zom's Modzilla guide
       link: /modzilla/
+    - theme: alt
+      text: Zom's HaRM guide
+      link: /harm/
     - theme: alt
       text: Join the Zomello beta
       link: /zomello/help-test
@@ -32,16 +32,16 @@ features:
     link: /zomello/
     linkText: Open the guide
   - icon:
-      src: /harm-icon.svg
-    title: Zom's HaRM
-    details: A hardware and rack manager for your home lab. Locations, racks, devices, parts, cables and logins in one place.
-    link: /harm/
-    linkText: Open the guide
-  - icon:
       src: /modzilla-icon.svg
     title: Zom's Modzilla
     details: A mod manager for Linux and the Steam Deck. Nexus Mods and Thunderstore, collections, profiles with a conflict check, and help when a game won't start.
     link: /modzilla/
+    linkText: Open the guide
+  - icon:
+      src: /harm-icon.svg
+    title: Zom's HaRM
+    details: A hardware and rack manager for your home lab. Locations, racks, devices, parts, cables and logins in one place.
+    link: /harm/
     linkText: Open the guide
   - icon:
       src: /zombeatz-icon.svg
@@ -67,11 +67,13 @@ ZomBeatz Media makes practical tools that run on your own computers, phones and 
 | | What it's for | Runs on | |
 |---|---|---|---|
 | **Zomello** | Boards, cards, checklists, calendar and timeline, for projects, chores, school and teams | Windows, Linux, Android, [iPhone and iPad](https://apps.apple.com/app/zomello/id6826080954), your own server | [Guide](./zomello/) · [Download](https://github.com/ZomBeatz/Zomello/releases/latest) · [Try online](https://zombeatz.github.io/Zomello/) · [Zomello beta](./zomello/help-test) · [GitHub](https://github.com/ZomBeatz/Zomello) |
+| **Zom's Modzilla** | Downloading mods from Nexus Mods and Thunderstore, profiles, load order and a conflict check | Linux and the Steam Deck | [Guide](./modzilla/) · [Download](https://github.com/ZomBeatz/zoms-modzilla/releases/latest) · [Try online](https://zombeatz.github.io/zoms-modzilla/) · [GitHub](https://github.com/ZomBeatz/zoms-modzilla) |
 | **Zom's HaRM** | Tracking hardware, racks, spare parts, networks, cables and logins in a home lab | Windows, Linux, Docker; phones over your Wi‑Fi | [Guide](./harm/) · [Download](https://github.com/ZomBeatz/Zoms-HaRM/releases/latest) · [GitHub](https://github.com/ZomBeatz/Zoms-HaRM) |
 
 ## Not sure where to start?
 
 - **Planning anything:** [Zomello's quick start](./zomello/quick-start), or pick your situation in [set-up scenarios](./zomello/scenarios/).
+- **Modding games on Linux or a Steam Deck:** [Modzilla's quick start](./modzilla/quick-start), or [the Steam Deck guide](./modzilla/steam-deck).
 - **Running a home lab:** [HaRM's quick start](./harm/quick-start), or pick your situation in [set-up scenarios](./harm/scenarios/).
 - **Questions or ideas:** [Contact and feedback](./zomello/contact), or email [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com).
 

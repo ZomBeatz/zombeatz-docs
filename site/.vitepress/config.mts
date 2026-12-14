@@ -77,8 +77,8 @@ export default defineConfig({
     nav: [
       { text: "Zomello", link: "/zomello/", activeMatch: "/zomello/" },
       { text: "Zomello beta", link: "/zomello/help-test" },
-      { text: "Zom's HaRM", link: "/harm/", activeMatch: "/harm/" },
       { text: "Zom's Modzilla", link: "/modzilla/", activeMatch: "/modzilla/" },
+      { text: "Zom's HaRM", link: "/harm/", activeMatch: "/harm/" },
       { text: "Design", link: "/design/", activeMatch: "/design/" },
     ],
     sidebar: {
