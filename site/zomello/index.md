@@ -1,4 +1,5 @@
 ---
+title: "Zomello: free, open source kanban planner"
 next:
   text: Quick start
   link: /zomello/quick-start

@@ -41,6 +41,7 @@ jobs:
           if [ -n "$DOCS_DOMAIN" ]; then
             export DOCS_BASE=/
             echo "$DOCS_DOMAIN" > site/public/CNAME
+            printf 'User-agent: *\nAllow: /\nSitemap: https://%s/sitemap.xml\n' "$DOCS_DOMAIN" > site/public/robots.txt
           else
             export DOCS_BASE=/${{ github.event.repository.name }}/
           fi

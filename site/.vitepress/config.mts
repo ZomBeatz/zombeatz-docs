@@ -4,6 +4,8 @@ import { fileURLToPath, URL } from "node:url";
 // Served from https://zombeatz.github.io/zombeatz-docs/ until a custom domain is set up; then the
 // deploy workflow builds with DOCS_BASE=/ (see .github/workflows/deploy.yml).
 const base = process.env.DOCS_BASE ?? "/zombeatz-docs/";
+// The site's full address, for the sitemap, canonical links and link previews.
+const siteUrl = process.env.DOCS_DOMAIN ? `https://${process.env.DOCS_DOMAIN}/` : `https://zombeatz.github.io${base}`;
 
 export default defineConfig({
   base,
@@ -23,6 +25,23 @@ export default defineConfig({
   title: "ZomBeatz Docs",
   description: "Guides for Zomello, Zom's HaRM, Zom's MRP, Zom's Modzilla and every ZomBeatz Media tool.",
   cleanUrls: true,
+  sitemap: { hostname: siteUrl },
+  // Tell search engines which address is the real one, and give link previews a title, text and picture.
+  transformHead({ pageData, title, description }) {
+    const path = pageData.relativePath.replace(/(^|\/)index\.md$/, "$1").replace(/\.md$/, "");
+    const url = siteUrl + path;
+    const image = siteUrl + "img/zomello/board.png";
+    return [
+      ["link", { rel: "canonical", href: url }],
+      ["meta", { property: "og:type", content: "website" }],
+      ["meta", { property: "og:site_name", content: "ZomBeatz Docs" }],
+      ["meta", { property: "og:title", content: title }],
+      ["meta", { property: "og:description", content: description }],
+      ["meta", { property: "og:url", content: url }],
+      ["meta", { property: "og:image", content: image }],
+      ["meta", { name: "twitter:card", content: "summary_large_image" }],
+    ];
+  },
   lastUpdated: true,
   head: [
     ["link", { rel: "icon", type: "image/svg+xml", href: `${base}zombeatz-icon.svg` }],
