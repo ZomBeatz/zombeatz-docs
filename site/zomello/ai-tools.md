@@ -21,7 +21,7 @@ Zomello doesn't contain, connect to or send anything to any AI service, and noth
 - On a bucket: **⋯ > Ask AI about this bucket…**
 - In an open card: the **Ask AI** button next to **Mark complete**.
 - On a card, or several selected cards: right-click (press and hold) > **Ask AI about this…**
-- On Home: **Plan a new board with AI**.
+- For a new board: on Home, **Make it with AI** (or **Start with > Plan it with AI…**), or **All templates > Plan it with AI**.
 
 The AI tools are part of the optional **AI tools** feature: turn it on in **Settings > Features**.
 
@@ -61,6 +61,18 @@ The text Zomello writes tells the assistant how to answer. It can:
 - change how the board looks: its color, icon, background, bucket width, compact cards, how labels show, what cards show and fading of untouched cards;
 - turn on feature groups the board needs in **Settings > Features**, such as **Board looks** or **More views**. It can't turn anything off.
 - make a whole new board, with its buckets, labels, cards and **About this board** text.
+
+## Plan a new board
+
+You don't need to know how to write for an AI. Pick **Plan a new board**, say what it's for in a few words (or tap one of the ideas, like **Move to a new home**), then answer the questions under it if you like:
+
+- **Buckets:** stages (To do, Doing, Done), phases or weeks in order, areas or topics, or one per person.
+- **How much detail:** a short list, cards with checklists, or lots (notes, checklists and estimates).
+- **Who it's for:** just you, a team, or family or friends.
+- **When:** a timeframe like "by March". With **Never let the AI set dates** on, the AI uses it only to put the work in order.
+- **Add labels**, or not.
+
+Zomello turns your answers into the text for the AI. Copy it, paste the AI's answer back, and you'll see the board it planned before it's made.
 
 Each card has a short id in the text so the answer can point at it. If the id is missing or wrong, Zomello finds the card by its title.
 
