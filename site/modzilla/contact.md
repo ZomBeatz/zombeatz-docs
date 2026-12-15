@@ -19,7 +19,7 @@ Bugs, ideas and game requests go in the **#modzilla-feedback** forum on the [Zom
 - what happened and what you expected,
 - a screenshot, and any error message word for word.
 
-The log helps a lot: **Settings › Logs › Show the log**, then **Copy**. It's also the file `zoms-modzilla.log` in `~/.local/share/com.zombeatz.zoms-modzilla/` (from Flathub: `~/.var/app/com.zombeatz.zoms-modzilla/data/com.zombeatz.zoms-modzilla/`). Keys and private links are blanked out of it. For a harder problem, **Settings › This computer › Save a report for getting help…** saves one file with more (never your API key).
+The log helps a lot: **Settings › Logs › Show the log**, then **Copy**. It's also the file `zoms-modzilla.log` in `~/.local/share/com.zombeatz.zoms-modzilla/`. Keys and private links are blanked out of it. For a harder problem, **Settings › This computer › Save a report for getting help…** saves one file with more (never your API key).
 
 No Discord? Open an issue on [GitHub](https://github.com/ZomBeatz/zoms-modzilla/issues) (**Settings › About › Report on GitHub** fills in the version), or email [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com).
 
