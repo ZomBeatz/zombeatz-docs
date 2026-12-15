@@ -19,9 +19,9 @@ The more of these you include, the faster it can be fixed:
 Send it one of these ways:
 
 - **Discord:** post it in the **#zomello-feedback** forum on the [ZomBeatz Media Discord](https://discord.gg/7gpsQyM7T7). Others can add a thumbs up to ideas they want too, and you'll see when something is planned or fixed.
-- **From Zomello:** **Help > Report on Discord** copies your Zomello version and device and opens the Discord, ready to paste. In the server you can also type **/bug** or **/idea** for a short form.
-- **Email from Zomello:** **Help > Send feedback** (or **Settings > About**). It starts an email with your Zomello version and device already filled in, plus the last few problems from the device's problem log, if there are any.
-- **GitHub:** **Help > Report on GitHub**, or [open an issue](https://github.com/ZomBeatz/Zomello/issues/new). Your version and device are filled in. You can see what others reported and follow the fix.
+- **From Zomello:** in **Help** (or **Settings > About**), **Report a bug** or **Request a feature** copies your Zomello version and device and opens the Discord, ready to paste. In the server you can also type **/bug** or **/idea** for a short form.
+- **Email from Zomello:** **Help > Send us an email** (or **Settings > About**). It starts an email with your Zomello version and device already filled in, plus the last few problems from the device's problem log, if there are any.
+- **GitHub:** **Help > report it on GitHub**, or [open an issue](https://github.com/ZomBeatz/Zomello/issues/new). Your version and device are filled in. You can see what others reported and follow the fix.
 - **Email:** [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com)
 
 ## Suggest a feature
