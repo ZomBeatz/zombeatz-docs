@@ -53,7 +53,7 @@ await cdp("Page.navigate", { url: `${APP}/#/home` });
 await sleep(2500);
 await ev(`localStorage.clear(); location.reload();`).catch(() => {});
 await sleep(2500);
-const data = await ev(`const d = JSON.parse(localStorage.getItem("zomello-data")); d.settings.onboarded = true; return d;`);
+const data = await ev(`const d = JSON.parse(localStorage.getItem("zomello-data")); d.settings.onboarded = true; d.settings.seenWhatsNew = "0.7"; return d;`);
 const boardId = (title) => Object.values(data.boards).find((b) => b.title === title).id;
 const cardId = (title) => Object.values(data.cards).find((c) => c.title === title).id;
 const WEB = boardId("Website Launch");
@@ -62,7 +62,7 @@ const store = `const { useStore } = await import("/src/store.ts"); const st = us
 const click = (sel, text) =>
   `[...document.querySelectorAll(${JSON.stringify(sel)})].find((b) => b.textContent.trim() === ${JSON.stringify(text)})?.click();`;
 
-async function shot(name, hash, prep = "", { wait = 900 } = {}) {
+async function shot(name, hash, prep = "", { wait = 1800 } = {}) {
   await cdp("Page.navigate", { url: `${APP}/${hash}` });
   await sleep(600);
   await ev(`localStorage.setItem("zomello-data", ${JSON.stringify(JSON.stringify(data))}); location.reload();`).catch(() => {});
