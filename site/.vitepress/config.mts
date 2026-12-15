@@ -363,7 +363,10 @@ export default defineConfig({
     },
     search: { provider: "local" },
     outline: { level: [2, 3], label: "On this page" },
-    socialLinks: [{ icon: "github", link: "https://github.com/ZomBeatz" }],
+    socialLinks: [
+      { icon: "github", link: "https://github.com/ZomBeatz" },
+      { icon: "discord", link: "https://discord.gg/7gpsQyM7T7" },
+    ],
     editLink: {
       // The design pages only include files from design/, so suggest changes to those.
       pattern: ({ filePath }) =>
@@ -372,7 +375,7 @@ export default defineConfig({
     },
     footer: {
       message:
-        'Made by <a href="https://zombeatzmedia.com/">ZomBeatz Media</a> · <a href="mailto:info@zombeatzmedia.com">info@zombeatzmedia.com</a> · <a href="https://zombeatz.github.io/Zomello/privacy.html">Privacy policy</a> · Text and pictures <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>',
+        'Made by <a href="https://zombeatzmedia.com/">ZomBeatz Media</a> · <a href="https://discord.gg/7gpsQyM7T7">Discord</a> · <a href="mailto:info@zombeatzmedia.com">info@zombeatzmedia.com</a> · <a href="https://zombeatz.github.io/Zomello/privacy.html">Privacy policy</a> · Text and pictures <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>',
     },
     docFooter: { prev: "Previous", next: "Next" },
   },

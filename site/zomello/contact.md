@@ -18,13 +18,14 @@ The more of these you include, the faster it can be fixed:
 
 Send it one of these ways:
 
+- **Discord:** post it in the **#zomello-feedback** forum on the [ZomBeatz Media Discord](https://discord.gg/7gpsQyM7T7). Others can add a thumbs up to ideas they want too, and you'll see when something is planned or fixed.
 - **In Zomello:** **Help > Send feedback** (or **Settings > About**). It starts an email with your Zomello version and device already filled in, plus the last few problems from the device's problem log, if there are any.
 - **GitHub:** [open an issue](https://github.com/ZomBeatz/Zomello/issues/new). You can see what others reported and follow the fix.
 - **Email:** [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com)
 
 ## Suggest a feature
 
-Same places. Say what you're trying to do, not just the feature: "I want to see two boards at once" helps more than "add split view", because there may be a better way to solve it.
+Same places. The Discord forum works best for ideas, because others can add a thumbs up and popular ideas stand out. Say what you're trying to do, not just the feature: "I want to see two boards at once" helps more than "add split view", because there may be a better way to solve it.
 
 ## Before you write
 
