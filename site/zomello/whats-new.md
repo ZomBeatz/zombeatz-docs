@@ -4,6 +4,16 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.6
+
+- **Plan it with AI** in **All templates** and **Start with** on Home: say what the board is for, answer a few simple questions, and any AI drafts it. See [AI tools](./ai-tools#plan-a-new-board).
+- **The ZomBeatz Discord in Help** and **Settings > About**: Report a bug, Request a feature and see what's planned. See [Contact and feedback](./contact).
+- **Request form…** in the board's ⋯ menu opens Share right at the form. See [People and sharing](./server-people#request-form).
+- **Server boards update live** behind proxies like Railway: Zomello notices a quiet connection and catches up.
+- **Opening the inbox clears its badge.** Invitations waiting for an answer stay marked.
+- **Mouse wheel scrolls boards sideways** can be turned off in **Settings > Accessibility**.
+- Fixes: dragging a board no longer jumps when the mouse leaves it, **Show completed** makes room in tall buckets, and someone else's chat never switches your style.
+
 ## 0.7.5
 
 - **Ask AI, rebuilt:** one window in three steps, a button on every board and in the card window, and a list of every change that you can untick before applying. The AI can add cards, tidy up, move cards between boards, and change the board itself: buckets, labels, how it looks and the feature groups it needs. **Never let the AI set dates** keeps dates out. See [AI tools](./ai-tools).

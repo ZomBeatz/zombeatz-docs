@@ -50,7 +50,7 @@ New installs ask in the welcome guide: Standard on computers, Simple on phones a
 
 ## Accessibility
 
-See [Accessibility](./accessibility): zoom, high contrast, reduce motion, strong focus outline, larger click targets, readable spacing, underline links.
+See [Accessibility](./accessibility): zoom, high contrast, reduce motion, strong focus outline, larger click targets, readable spacing, underline links, and **Mouse wheel scrolls boards sideways** (turn it off and the wheel only scrolls up and down; Shift and the wheel still go sideways). The wheel setting is new in version 0.7.6.
 
 ## People
 

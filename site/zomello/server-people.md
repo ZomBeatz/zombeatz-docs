@@ -91,7 +91,7 @@ Open boards are listed on everyone's **Home** page, under **Boards on this serve
 
 ## Request form
 
-**Share > Request form** gives the board a link where people without an account can ask for something. Each request becomes a card in the bucket you pick, and you get it in your inbox. They can't see the board. **New link** stops the old one from working. New in version 0.7.0.
+**Share > Request form** (or **Request form…** in the board's ⋯ menu, new in version 0.7.6) gives the board a link where people without an account can ask for something. Each request becomes a card in the bucket you pick, and you get it in your inbox. They can't see the board. **New link** stops the old one from working. New in version 0.7.0.
 
 **Questions, look and new cards** (the button under the link) shapes the form. New in version 0.7.1.
 

@@ -70,7 +70,7 @@ A bucket's **Start from** template still applies, since that happens when a card
 
 ## Show completed
 
-Completed cards fold away under **Show completed** at the bottom of each bucket, with a count. Click it to see them, or to bring one back by un-ticking it.
+Completed cards fold away under **Show completed** at the bottom of each bucket, with a count. Click it to see them, or to bring one back by un-ticking it. In a full bucket they get their own part of the bucket, which scrolls.
 
 ## Add cards from a template
 
