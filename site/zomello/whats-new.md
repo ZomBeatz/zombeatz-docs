@@ -4,6 +4,11 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.5
+
+- **Ask AI, rebuilt:** one window in three steps, a button on every board and in the card window, and a list of every change that you can untick before applying. The AI can add cards, tidy up, move cards between boards, and change the board itself: buckets, labels, how it looks and the feature groups it needs. **Never let the AI set dates** keeps dates out. See [AI tools](./ai-tools).
+- **Move to board** works on all selected cards, and **Copy to board** is new. On a computer, **Ctrl C**, **Ctrl X** and **Ctrl V** copy, cut and paste cards between boards. See [Copying and pasting cards](./copy-paste-cards).
+
 ## 0.7.4
 
 - **Getting ready for F-Droid:** `Zomello-fdroid-arm64.apk` is now built exactly the way F-Droid builds it, so the copy F-Droid will offer and the one from GitHub are the same app with the same signature. Nothing else changed in this update.

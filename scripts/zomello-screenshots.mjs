@@ -53,7 +53,7 @@ await cdp("Page.navigate", { url: `${APP}/#/home` });
 await sleep(2500);
 await ev(`localStorage.clear(); location.reload();`).catch(() => {});
 await sleep(2500);
-const data = await ev(`const d = JSON.parse(localStorage.getItem("zomello-data")); d.settings.onboarded = true; d.settings.seenWhatsNew = "0.7"; return d;`);
+const data = await ev(`const d = JSON.parse(localStorage.getItem("zomello-data")); d.settings.onboarded = true; d.settings.seenWhatsNew = (await import("/src/whatsNewVersion.ts")).WHATS_NEW_VERSION; return d;`);
 const boardId = (title) => Object.values(data.boards).find((b) => b.title === title).id;
 const cardId = (title) => Object.values(data.cards).find((c) => c.title === title).id;
 const WEB = boardId("Website Launch");
