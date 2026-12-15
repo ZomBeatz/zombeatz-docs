@@ -4,6 +4,13 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.7
+
+- **Two-step sign-in** for Zomello Server: codes from an authenticator app after your password, with backup codes. See [Two-step sign-in](./server-people#two-step-sign-in).
+- **Ready for two screens:** on a dual-screen phone like the iPhone Duo, or a foldable held open, the board stays on one screen while a card, other windows or the chat open on the other. It follows folding, unfolding and resizing while Zomello is open.
+- **Go to bucket** at the bottom of a wide board lists every bucket by name, one click away.
+- **Settings > Appearance > Board chats:** the chat look and a link to chat notifications, in one place.
+
 ## 0.7.6
 
 - **Plan it with AI** in **All templates** and **Start with** on Home: say what the board is for, answer a few simple questions, and any AI drafts it. See [AI tools](./ai-tools#plan-a-new-board).
