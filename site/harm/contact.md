@@ -4,13 +4,18 @@ description: "How to reach ZomBeatz Media about Zom's HaRM: questions, bug repor
 
 # Contact and feedback
 
-Questions, problems and ideas about HaRM all go to the same place, and every message is read.
+Questions, problems and ideas about HaRM go on the ZomBeatz Discord, and every message is read.
 
-## Send feedback from HaRM
+## Join the Discord
 
-**Settings > About > Send feedback** starts an email to ZomBeatz Media with your HaRM version and device already filled in. Write what happened or what you'd like, and send it.
+**[Join the Discord](https://discord.gg/7gpsQyM7T7)** (the invite never expires).
 
-Or email **[info@zombeatzmedia.com](mailto:info@zombeatzmedia.com)** directly.
+- Bugs and ideas: the **#harm-feedback** forum. Type `/bug` anywhere in the server for a short form.
+- Questions and chat: **#harm-chat**.
+
+In HaRM, **Settings > About > Report a bug or get help** has **Join the Discord**, **Report a bug** and **Request a feature**, and shows your HaRM version and how it runs (Docker, Windows or Linux) with a **Copy** button to paste into your post. **Help & guide > Report a bug or get help** points there too.
+
+No Discord? **Report on GitHub** opens a new issue with your version filled in, and **Email us** starts an email to **[info@zombeatzmedia.com](mailto:info@zombeatzmedia.com)**.
 
 ## Reporting a bug
 
@@ -18,7 +23,7 @@ A good report gets a fix faster. Include:
 
 1. **What you did**, step by step ("Opened a device, pressed ⋯ > Import specs…, chose Over SSH").
 2. **What happened**, and what you expected instead. Copy any error message word for word.
-3. **Your HaRM version** (Settings > About) and where it runs: Windows, Linux, Docker, or a phone (which one).
+3. **Your HaRM version and how you run it** (Docker, Windows or Linux). Both are shown in **Settings > About** under **Report a bug or get help**; press **Copy** and paste them. On a phone, also say which one.
 4. **A screenshot**, if it shows the problem. Check it doesn't show passwords or addresses you'd rather keep private.
 5. If HaRM won't start: the **Server log** from the control panel (or `docker logs zoms-harm` on a server).
 
@@ -26,7 +31,7 @@ Never send your master password, recovery code or the `data` folder. Nobody at Z
 
 ## On GitHub
 
-HaRM is open source. On [GitHub](https://github.com/ZomBeatz/Zoms-HaRM) you can report a problem or suggest a feature under **Issues**, see what's being worked on, and read the code.
+HaRM is open source. If you have a GitHub account, on [GitHub](https://github.com/ZomBeatz/Zoms-HaRM) you can also report a problem or suggest a feature under **Issues**, see what's being worked on, and read the code.
 
 ## Helping to test
 

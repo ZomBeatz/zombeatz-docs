@@ -102,11 +102,11 @@ The keyboard shortcuts, the same as on [Keyboard shortcuts](./keyboard). Phones 
 
 ## About
 
-![Settings > About, with Send feedback](/img/harm/settings-about.png)
+![Settings > About](/img/harm/settings-about.png)
 
 - The version of HaRM, and its license (MIT, free and open source).
 - **See the code** and **What's new** open the project on GitHub.
-- **Send feedback** starts an email to ZomBeatz Media with your version and device filled in. See [Contact and feedback](./contact).
+- **Report a bug or get help**: **Join the Discord**, **Report a bug** and **Request a feature** open the ZomBeatz Discord (bugs and ideas in #harm-feedback, chat in #harm-chat). **Report on GitHub** opens a new issue with your version filled in, and **Email us** starts an email. The card shows your HaRM version and how it runs (Docker, Windows or Linux), with **Copy**. Nothing personal is sent. See [Contact and feedback](./contact).
 - **Check for new versions**: off unless you tick it. HaRM then asks GitHub about twice a day, says here whether you have the newest version, and shows a note on **Home** when a newer one is out. Nothing else is sent. New in version 0.3.2.
 - **Read the guide** opens this guide, and **Setup guide** runs the first-time guide again.
 

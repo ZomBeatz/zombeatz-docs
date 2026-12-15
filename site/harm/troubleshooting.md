@@ -34,7 +34,7 @@ Another program uses port 8077. Change **Port** in the control panel and press *
 
 ### HaRM won't start
 
-Open **Server log** at the bottom of the control panel: the reason is there. If it isn't clear, send it with [Send feedback](./contact).
+Open **Server log** at the bottom of the control panel: the reason is there. If it isn't clear, post it in #harm-feedback on the [Discord](./contact).
 
 ### The computer's address changed, and phones show a warning
 
@@ -220,7 +220,7 @@ They're estimates. Turn on **Let it search the web for prices and specs**, and c
 
 ## Still stuck?
 
-Use **Settings > About > Send feedback**, or email [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com). Include what you tried, your HaRM version, what it runs on, and what the **Server log** or error says. See [Contact and feedback](./contact).
+Tell us in **#harm-feedback** on the [ZomBeatz Discord](https://discord.gg/7gpsQyM7T7) (**Settings > About > Report a bug** opens it), or email [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com). Include what you tried, your HaRM version and how you run it (both in Settings > About, with a Copy button), and what the **Server log** or error says. See [Contact and feedback](./contact).
 
 ## Related
 
