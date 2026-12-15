@@ -12,6 +12,9 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const APP = process.env.APP_URL ?? "http://localhost:1420";
+// ONLY=ai-tools,board takes just those pictures.
+const only = process.env.ONLY ? new Set(process.env.ONLY.split(",")) : null;
+const wanted = ([name]) => !only || only.has(name);
 const OUT = join(dirname(fileURLToPath(import.meta.url)), "../site/public/img/zomello");
 mkdirSync(OUT, { recursive: true });
 const profile = mkdtempSync(join(tmpdir(), "zomello-shots-"));
@@ -93,14 +96,14 @@ const desktop = [
   ["customize", `#/board/${WEB}`, `${store} st.setOverlay({ customizeBoardId: ${JSON.stringify(WEB)} });`],
   ["quick-add", `#/board/${WEB}`, `${store} st.setOverlay({ quickAddOpen: true });`],
   ["search", `#/board/${WEB}`, `${store} st.setSearchOpen(true); await new Promise((r) => setTimeout(r, 300)); const i = document.querySelector(".search-palette input, .modal input"); if (i) { const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set; set.call(i, "launch"); i.dispatchEvent(new Event("input", { bubbles: true })); }`],
-  ["ai-tools", `#/board/${WEB}`, `${store} st.setOverlay({ aiDialog: { tab: "ask", mode: "cards", boardId: ${JSON.stringify(WEB)} } });`],
+  ["ai-tools", `#/board/${WEB}`, `${store} st.setOverlay({ aiDialog: { task: "add", boardId: ${JSON.stringify(WEB)} } });`],
   ["paste-cards", `#/board/${HOME}`, `${store} st.setOverlay({ pasteCards: { boardId: ${JSON.stringify(HOME)}, text: "- Replace the porch light\\n- Fix the squeaky door\\n  - Hinges\\n  - Oil" } });`],
   ["card-menu", `#/board/${WEB}`, `const t = [...document.querySelectorAll(".card-tile")].find((c) => c.textContent.includes("Homepage redesign")); const r = t.getBoundingClientRect(); t.dispatchEvent(new MouseEvent("contextmenu", { bubbles: true, clientX: r.left + 120, clientY: r.top + 20 }));`],
   ["board-menu", `#/board/${WEB}`, `const b = [...document.querySelectorAll(".board-header button")].pop(); b.click();`],
   ["filter", `#/board/${WEB}`, click(".board-page button", "Filter")],
 ];
 await size(1440, 900, 2, false);
-for (const [name, hash, prep] of desktop) shrink(await shot(name, hash, prep), 1600);
+for (const [name, hash, prep] of desktop.filter(wanted)) shrink(await shot(name, hash, prep), 1600);
 
 // Light theme, for the Appearance pages.
 await size(1440, 900, 2, false, false);
@@ -119,7 +122,7 @@ const phone = [
   ["phone-card", `#/board/${HOME}`, `${store} st.openCard(${JSON.stringify(cardId("New shelves for the garage"))});`],
   ["phone-home", "#/home"],
 ];
-for (const [name, hash, prep] of phone) shrink(await shot(name, hash, prep), 585);
+for (const [name, hash, prep] of phone.filter(wanted)) shrink(await shot(name, hash, prep), 585);
 
 // ---- iPad pictures (iPad 10.2", 810 × 1080) ----
 await cdp("Emulation.setUserAgentOverride", {
@@ -130,7 +133,7 @@ const ipad = [
   ["ipad", `#/board/${WEB}`],
   ["ipad-card", `#/board/${WEB}`, `${store} st.openCard(${JSON.stringify(cardId("Homepage redesign"))});`],
 ];
-for (const [name, hash, prep] of ipad) shrink(await shot(name, hash, prep), 810);
+for (const [name, hash, prep] of ipad.filter(wanted)) shrink(await shot(name, hash, prep), 810);
 await size(1080, 810, 2, true);
 shrink(await shot("ipad-landscape", `#/board/${HOME}`, click(".view-tabs button", "Calendar")), 1080);
 

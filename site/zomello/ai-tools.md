@@ -15,38 +15,42 @@ Zomello doesn't contain, connect to or send anything to any AI service, and noth
 - Getting a status summary of a project.
 - Handing a list of bugs or tasks to a coding assistant as a numbered work order.
 
-## Open the AI tools
+## Open Ask AI
 
-- On a board: **⋯ > AI tools (prompts & export)…**
-- On a bucket: **⋯ > Ask AI for cards here…** or **Export bucket for AI…**
-- On a card: right-click > **Hand to AI…**
-- With several cards selected (**Ctrl click**): **Hand to AI…**
+- On any board: the **Ask AI** button at the top (next to **Customize**). With cards selected, it starts with those cards.
+- On a bucket: **⋯ > Ask AI about this bucket…**
+- On a card, or several selected cards: right-click (press and hold) > **Ask AI about this…**
+- On Home: **Plan a new board with AI**.
 
-![The AI tools window](/img/zomello/ai-tools.png)
+The AI tools are part of the optional **AI tools** feature: turn it on in **Settings > Features**.
 
-The window has three tabs.
+![The Ask AI window](/img/zomello/ai-tools.png)
 
-### 1. Ask AI for cards
+## Three steps, on one page
 
-Pick **Add cards to a bucket** or **Build a new board**, choose where, and describe what you need ("cards for setting up a home media server"). Zomello writes a prompt that explains your board (its buckets, labels, people, fields and the **About this board** text) and the reply format. **Copy** it (or **Save as file**) and paste it into your assistant.
+1. **What should the AI do?** Pick one, and say what you need in the box under it:
+   - **Add cards:** new cards for what you describe. Cards that are already there aren't repeated.
+   - **Update and tidy:** tell it what changed ("I finished the sign-ups, the listing is waiting on a reply") and it marks cards and checklist items done, moves cards to the right bucket and fixes checklists.
+   - **Break down**, **Prioritize**, **Summarize** (a report to read), **Plan a new board**, **Coding work order** (for a coding assistant) or **Something else**.
 
-### 2. Export for AI
+   Under it, pick the **board** and which **cards to include** (the whole board, one bucket, the cards matching the board's filter, or the cards you selected). **Don't set dates** and **Only use this board's labels** are remembered on this device.
+2. **Copy it into your AI.** **Copy for my AI**, then paste it into your assistant. **See the text** shows what's sent.
+3. **Paste its answer here.** Paste the assistant's whole answer (or press **Paste the answer**). Zomello shows what it will do, for example "Add 2 cards" and "Change 3 cards that are already there". **Nothing changes until you press Apply**, and **Ctrl Z** undoes it.
 
-Choose what to send (the whole board, one bucket, or the cards matching your current filter) and what you'd like done:
+One answer can add cards and change existing ones at the same time. New cards go into the bucket the AI names, or the one you pick. A plain bulleted list works too: each line becomes a card, and indented lines become its checklist.
 
-- **Do them** (a numbered work order, for example for a coding assistant)
-- **Work through them** (for example bugs)
-- **Break them down**
-- **Prioritize & estimate**
-- **Summarize status**
-- **Something else…** (your own request)
-- **Just the export** (only the cards as text)
+**Shortcut:** paste an AI's answer anywhere on a board (**Ctrl V**) and Ask AI opens with it, ready to apply.
 
-### 3. Apply AI reply
+## What the AI can change
 
-Paste the assistant's whole answer. Zomello finds the part it can use and shows what it will do: add cards (with sub-tasks linked), build a board, or update cards (progress, priority, dates, labels, notes, checklist items, bucket). **Nothing changes until you press Apply**, and **Ctrl Z** undoes it.
+The text Zomello writes tells the assistant how to answer. It can:
 
-A plain bulleted list works too: each line becomes a card, and indented lines become its checklist.
+- add cards, with checklists, labels, priority, people and sub-tasks, in any bucket;
+- mark cards done, rename them, move them to another bucket or another of your boards, or archive them;
+- tick, add, remove or replace checklist items;
+- set priority, due dates, labels, people and estimates, and leave a note on the card.
+
+Each card has a short id in the text so the answer can point at it. If the id is missing or wrong, Zomello finds the card by its title.
 
 ## Your privacy
 

@@ -29,6 +29,8 @@ Zomello works fully with a mouse or touch; these are shortcuts for when your han
 | **1** to **5** | Board, List, Calendar, Timeline, Charts |
 | **/** | Filter cards |
 | **B** | Customize the board |
+| **Ctrl C** / **Ctrl X** | Copy or cut the selected cards (or the one you point at) |
+| **Ctrl V** | Paste cards into the bucket you point at (see [Copying and pasting cards](./copy-paste-cards)) |
 
 ## Pointing at a card
 
@@ -73,6 +75,6 @@ A bar appears with changes for all the selected cards at once:
 - **Fields**: set a custom field on every card (shown when the board has custom fields)
 - **Move**: to another bucket, or to a bucket on another board
 - **Archive** and **Delete**
-- **⋯**: **Add to My Day**, **Skip bucket rules** (see [Bucket rules](./buckets#cards-that-skip-the-rules)), **Duplicate** (the copies are selected afterwards, ready to move), **Copy work order** (the cards as text, see [Copying and pasting cards](./copy-paste-cards)) and **Hand to AI…** (optional, see [AI tools](./ai-tools))
+- **⋯**: **Add to My Day**, **Skip bucket rules** (see [Bucket rules](./buckets#cards-that-skip-the-rules)), **Duplicate** (the copies are selected afterwards, ready to move), **Copy work order** (the cards as text, see [Copying and pasting cards](./copy-paste-cards)) and **Ask AI about these…** (optional, see [AI tools](./ai-tools))
 
 **Undo** works right after any of these. **Esc**, the **×** on the bar, or a click on an empty part of the board clears the selection.

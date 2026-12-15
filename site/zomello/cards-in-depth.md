@@ -104,7 +104,7 @@ New in version 0.7.0.
 
 ## Moving a card
 
-- **Move to board** (in the card or its menu) moves it, with its checklist, notes and files, to another board's bucket.
+- **Move to board** (in the card or its menu) moves it, with its checklist, notes and files, to another board's bucket. **Copy to board** in the menu leaves the card where it is and puts a copy there. Both work on all selected cards (see [Copying and pasting cards](./copy-paste-cards)).
 - **Move to bucket** in the menu, or just drag it.
 - **Duplicate** makes a copy next to it.
 

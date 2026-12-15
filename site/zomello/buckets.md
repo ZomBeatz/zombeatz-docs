@@ -23,7 +23,7 @@ Buckets are the columns on a board: steps in a process ("To do, Doing, Done"), c
 | **WIP limit** | "Work in progress" limit: the bucket shows "3 / 5" and is highlighted when it holds more cards than this |
 | **Card display…** | What cards show in this bucket only (overrides the board's choice) |
 | **Ticked checklist items** | Show or hide finished checklist items on this bucket's cards |
-| **Ask AI for cards here…**, **Export bucket for AI…**, **Copy work order** | Optional AI helpers ([AI tools](./ai-tools)) |
+| **Ask AI about this bucket…**, **Copy work order** | Optional AI helpers ([AI tools](./ai-tools)) |
 | **Paste cards here…** | Adds cards you copied |
 | **Archive bucket** / **Delete bucket** | With its cards; Undo works right after |
 
