@@ -31,6 +31,17 @@ Your picture shows wherever your initials did: on cards, in the chat and on the 
 
 **Settings > Account > Where you're signed in** lists your devices (for example "Zomello app · Android" or "Chrome · Windows") and when each was last used. Sign out one you don't recognise with its **×**, or **Sign out everywhere else**, then change your password. Changing your password also signs out your other devices. New in version 0.7.1.
 
+### Two-step sign-in
+
+Turn on **Settings > Account > Two-step sign-in** and signing in asks for a six-digit code from an authenticator app after your password. Any app that makes these codes works, like Bitwarden, Aegis, 2FAS or Google Authenticator.
+
+1. Choose **Turn on two-step sign-in** and type your password.
+2. In your authenticator app, add an account and scan the QR code. If you can't scan it, type the key shown under **Can't scan it?**.
+3. Type the code the app shows, then choose **Turn on**.
+4. Save the eight **backup codes** somewhere safe, like your password manager. Each one signs you in once without your phone. They're only shown then; **New backup codes** makes a fresh set (the old ones stop working).
+
+To turn it off, choose **Turn off** and type your password and a code. Lost your phone and your backup codes? Ask an admin to turn it off for you. New in version 0.7.7.
+
 ## Your own boards
 
 Everyone has their own boards. Nobody else sees them unless you share them.
@@ -128,7 +139,7 @@ A small people icon in the menu marks boards that are shared.
 **Admin** in the menu:
 
 - **Server:** how many people, boards and cards, how much is stored, the version, and where the data lives. A database backup is kept every day (the last 14); **Download a backup now** gives you one.
-- **People:** **Add a person**: type their name and a username, and you get a **sign-in link** to send them (by text, email or chat). They pick their own password with it, so nobody has to send one around. The key button next to someone makes a new link when they've forgotten their password (their old one works until they use it), or lets you **Set a password yourself**. Also: rename, make admin or remove admin rights, turn an account off (signs them out everywhere) or back on, delete an account (their boards are handed to you). Sign-in links are new in version 0.7.1.
+- **People:** **Add a person**: type their name and a username, and you get a **sign-in link** to send them (by text, email or chat). They pick their own password with it, so nobody has to send one around. The key button next to someone makes a new link when they've forgotten their password (their old one works until they use it), or lets you **Set a password yourself**. Also: rename, make admin or remove admin rights, turn an account off (signs them out everywhere) or back on, delete an account (their boards are handed to you), and **Turn off two-step sign-in** for someone who lost their phone and their backup codes (only when you're sure it's really them). Sign-in links are new in version 0.7.1.
 - **Join link** (under People): lets people make their own account. Choose how many can use it. It works for 7 days, and you can turn it off any time.
 - **Keeping it friendly:** open reports, the house rules everyone agrees to, and a word filter (English, plus your own words).
 - **Storage:** what takes how much room, files nothing uses any more (with **Remove them now**), the free room on the disk, and whether big photos are made smaller when they're attached. See [Saving room](./server-backups#saving-room). New in version 0.7.1.
@@ -137,4 +148,4 @@ A small people icon in the menu marks boards that are shared.
 
 ## Forgotten admin password
 
-On the server: `docker exec -it zomello zomello-server reset-password <username>`. More in [Server backups, recovery and security](./server-backups).
+On the server: `docker exec -it zomello zomello-server reset-password <username>`. Lost the phone for your two-step sign-in as well? `docker exec -it zomello zomello-server turn-off-2fa <username>` turns it off. More in [Server backups, recovery and security](./server-backups).
