@@ -49,6 +49,7 @@ Zomello works fully with a mouse or touch; these are shortcuts for when your han
 
 | Keys | Does |
 |---|---|
+| **J** or **K** | Next or previous card on the board (or the arrows at the top of the card) |
 | **Alt ←** | Back to the card you came from |
 | **Ctrl Enter** | Save the note you typed |
 | **Ctrl B**, **Ctrl I**, **Ctrl E**, **Ctrl K** | Bold, italic, code, link (in the description and notes) |
