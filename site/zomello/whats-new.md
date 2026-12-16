@@ -4,6 +4,15 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.8
+
+- **Did you know?** Home shows a short tip about a feature you may not have found yet. Help has the whole list.
+- **Servers open in the main window** in the desktop app, and **This computer's boards** in the server's sidebar brings you back. Middle-click a server to open it in its own window.
+- **Next and previous card:** with a card open, the arrows at the top (or **J** and **K**) go through the cards on the board. See [Keyboard shortcuts](./keyboard).
+- **Phones:** the board's name is in the top bar (tap it to rename), long task rows wrap, and small screens fit.
+- **Trello templates by link:** paste a template's link from Trello's template gallery to import it as a board.
+- Fixes: repeating tasks no longer duplicate on a server, menus open on iPhone and iPad, pasting a Trello board link works again in the apps, and older iPhones (iOS 15.0 to 15.3) are fixed.
+
 ## 0.7.7
 
 - **Two-step sign-in** for Zomello Server: codes from an authenticator app after your password, with backup codes. See [Two-step sign-in](./server-people#two-step-sign-in).

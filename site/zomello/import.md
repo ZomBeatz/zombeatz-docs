@@ -12,7 +12,9 @@ Bring your boards over in a minute. Imports always make a **new** board, so noth
 | **Trello** | Open the board > **⋯ Menu** > **Print, export, and share** > **Export as JSON**. Save the page that opens as a `.json` file. |
 | **Microsoft Planner** | Open the plan > **⋯** next to the plan's name > **Export plan to Excel**. Use the `.xlsx` file as it is (or save it as `.csv`). |
 
-**A public Trello board?** Skip the export: paste its link (like `https://trello.com/b/AbC123xy/my-board`) into **Or paste a public Trello board link** in the Import window and click **Get board**. The board has to be public in Trello (**Share > Visibility > Public**). This works in the Zomello app and on a Zomello Server. New in version 0.7.2.
+**A public Trello board?** Skip the export: paste its link (like `https://trello.com/b/AbC123xy/my-board`) into **Or paste a public Trello board or template link** in the Import window and click **Get board**. The board has to be public in Trello (**Share > Visibility > Public**). This works in the Zomello app and on a Zomello Server. New in version 0.7.2.
+
+**A Trello template?** Paste its link from Trello's template gallery (like `https://trello.com/templates/personal/weekly-planning-AbC123xy`) the same way, and it comes in as a board. New in version 0.7.8.
 
 ## 2. Import into Zomello
 
