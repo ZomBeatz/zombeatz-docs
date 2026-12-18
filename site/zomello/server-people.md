@@ -115,6 +115,15 @@ Open boards are listed on everyone's **Home** page, under **Boards on this serve
 
 If someone leaves out a required answer, the form comes back with what they typed still there. A form takes up to 30 requests an hour.
 
+### Sending requests from another app
+
+Another app or web page can send requests to the same form, so it doesn't need its own place to collect them. Any website may use these two addresses; they need no sign-in and show nothing the form page doesn't. New in version 0.7.9.
+
+- **`GET /form/<token>/info`** gives the form's questions as JSON: `title`, `intro`, `name` (`required`, `optional` or `off`), `details` (true or false), `labels`, and `questions`, each with `id`, `label`, `type`, `required` and, for choices and checkboxes, `options`.
+- **`POST /form/<token>/json`** with `Content-Type: application/json` sends one request: `{ "name": "…", "what": "…", "details": "…", "answers": { "<question id>": … } }`. A choice is the option's words (any case) or its number; checkboxes take a list. The answer is `{ "ok": true, "card": "<card id>" }`, or `{ "ok": false, "error": "…" }` with the same checks and the same 30-an-hour limit as the page. Files can only be sent from the page.
+
+If the form is off or the link is wrong, both answer 404.
+
 ## Reporting and blocking
 
 - **Report** a message, comment or person from its menu (**⋯**, or the flag on a comment). It goes to the server's admins with your name. The person isn't told.
