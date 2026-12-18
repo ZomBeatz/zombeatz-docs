@@ -149,6 +149,7 @@ export default defineConfig({
             { text: "Turning on https", link: "/zomello/server-https" },
             { text: "People and sharing", link: "/zomello/server-people" },
             { text: "Chat and inbox", link: "/zomello/chat" },
+            { text: "Access keys and the API", link: "/zomello/server-api" },
             { text: "Server settings", link: "/zomello/server-settings" },
             { text: "Backups, recovery and security", link: "/zomello/server-backups" },
           ],
