@@ -4,6 +4,12 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.9
+
+- **Access keys and an API** for Zomello Server: let another app or an AI helper use only the boards, buckets and permissions you pick. Keys never reach more than you can, list everything they do, and turn off with one click. See [Access keys and the API](./server-api).
+- **Request forms take requests from other apps:** an app can read a form's questions and send requests as JSON. See [Sending requests from another app](./server-people#sending-requests-from-another-app).
+- **Photos on phones:** the picture fills the screen and Download is easy to tap. Tap the picture for full size, and swipe for the next one.
+
 ## 0.7.8
 
 - **Did you know?** Home shows a short tip about a feature you may not have found yet. Help has the whole list.
