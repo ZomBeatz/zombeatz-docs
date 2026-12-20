@@ -48,6 +48,17 @@ export default defineConfig({
       ["meta", { name: "twitter:card", content: "summary_large_image" }],
     ];
   },
+  // Put the app's name in every guide page's title ("Settings · Zom's Modzilla | ZomBeatz Docs"),
+  // so search engines can tell the apps' Settings, Quick start and Glossary pages apart.
+  // Front pages and titles that already name the app are left as they are.
+  transformPageData(pageData) {
+    const apps: Record<string, string> = { zomello: "Zomello", harm: "Zom's HaRM", modzilla: "Zom's Modzilla", design: "ZomBeatz design" };
+    const parts = pageData.relativePath.split("/");
+    const app = apps[parts[0]];
+    if (!app || (parts.length === 2 && parts[1] === "index.md") || pageData.frontmatter.titleTemplate !== undefined) return;
+    if ((pageData.title ?? "").toLowerCase().includes(app.replace("Zom's ", "").toLowerCase())) return;
+    pageData.titleTemplate = `:title · ${app} | ZomBeatz Docs`;
+  },
   lastUpdated: true,
   head: [
     ["link", { rel: "icon", type: "image/svg+xml", href: `${base}zombeatz-icon.svg` }],
