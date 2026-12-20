@@ -66,7 +66,7 @@ That appears for apps that aren't signed with a paid certificate yet. Click **Mo
 
 ## How do I report a bug or suggest something?
 
-Post in **#harm-feedback** on the [ZomBeatz Discord](https://discord.gg/7gpsQyM7T7) (**Settings > About > Report a bug** opens it), or email [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com). See [Contact and feedback](./contact).
+Post in **#harm-feedback** on the [ZomBeatz Discord](https://discord.zombeatzmedia.com) (**Settings > About > Report a bug** opens it), or email [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com). See [Contact and feedback](./contact).
 
 ## Related
 

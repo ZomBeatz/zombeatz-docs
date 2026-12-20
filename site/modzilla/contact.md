@@ -7,11 +7,11 @@ description: "Getting help with Zom's Modzilla, reporting a problem, and asking 
 ## Getting help
 
 1. Look in [When a game won't start](./troubleshooting) and [Questions](./faq).
-2. Ask in **#modzilla-chat** on the [ZomBeatz Discord](https://discord.gg/7gpsQyM7T7). **Settings › About › Join the Discord** opens it too.
+2. Ask in **#modzilla-chat** on the [ZomBeatz Discord](https://discord.zombeatzmedia.com). **Settings › About › Join the Discord** opens it too.
 
 ## Reporting a problem or asking for something
 
-Bugs, ideas and game requests go in the **#modzilla-feedback** forum on the [ZomBeatz Discord](https://discord.gg/7gpsQyM7T7), or type `/bug` in the server for a short form. Include:
+Bugs, ideas and game requests go in the **#modzilla-feedback** forum on the [ZomBeatz Discord](https://discord.zombeatzmedia.com), or type `/bug` in the server for a short form. Include:
 
 - your device (Steam Deck and its SteamOS version, or which Linux),
 - the game,

@@ -8,7 +8,7 @@ Questions, problems and ideas about HaRM go on the ZomBeatz Discord, and every m
 
 ## Join the Discord
 
-**[Join the Discord](https://discord.gg/7gpsQyM7T7)** (the invite never expires).
+**[Join the Discord](https://discord.zombeatzmedia.com)** (the invite never expires).
 
 - Bugs and ideas: the **#harm-feedback** forum. Type `/bug` anywhere in the server for a short form.
 - Questions and chat: **#harm-chat**.

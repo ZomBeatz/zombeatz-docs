@@ -220,7 +220,7 @@ They're estimates. Turn on **Let it search the web for prices and specs**, and c
 
 ## Still stuck?
 
-Tell us in **#harm-feedback** on the [ZomBeatz Discord](https://discord.gg/7gpsQyM7T7) (**Settings > About > Report a bug** opens it), or email [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com). Include what you tried, your HaRM version and how you run it (both in Settings > About, with a Copy button), and what the **Server log** or error says. See [Contact and feedback](./contact).
+Tell us in **#harm-feedback** on the [ZomBeatz Discord](https://discord.zombeatzmedia.com) (**Settings > About > Report a bug** opens it), or email [info@zombeatzmedia.com](mailto:info@zombeatzmedia.com). Include what you tried, your HaRM version and how you run it (both in Settings > About, with a Copy button), and what the **Server log** or error says. See [Contact and feedback](./contact).
 
 ## Related
 
