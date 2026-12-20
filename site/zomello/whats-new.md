@@ -4,6 +4,10 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.11
+
+- **Links open on phones:** on a Zomello Server's boards in the phone app, email, Discord, and links in comments and checklists open in the phone's browser or mail app again.
+
 ## 0.7.9
 
 - **Access keys and an API** for Zomello Server: let another app or an AI helper use only the boards, buckets and permissions you pick. Keys never reach more than you can, list everything they do, and turn off with one click. See [Access keys and the API](./server-api).
