@@ -1,4 +1,5 @@
 ---
+title: "A kanban board for school: classes, homework and exams"
 description: "Keep track of classes, homework and exams."
 ---
 # School or studying

@@ -1,4 +1,5 @@
 ---
+title: "Self-hosted kanban boards for a small team"
 description: "A shared planning space for a small business, club or project team, on your own server, reachable from anywhere."
 ---
 # A small team

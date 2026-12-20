@@ -1,4 +1,5 @@
 ---
+title: "Plan a project with a deadline on a kanban board"
 description: "Plan something with stages and dates: a website, a move, an event."
 ---
 # A project with a deadline
