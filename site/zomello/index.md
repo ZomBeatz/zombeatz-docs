@@ -17,12 +17,15 @@ description: "Zomello is your planner, on your own computer: free, open source k
 <a class="zb-cta zb-cta-2" href="https://github.com/ZomBeatz/Zomello" target="_blank" rel="noopener">View on GitHub</a>
 </div>
 
+More about Zomello, with pictures: the [Zomello website](https://zombeatzmedia.com/zomello/).
+
 The demo runs in your browser with made-up boards. Nothing to install, no sign-up, and your changes stay only in your own browser.
 
 ## Start here
 
 - **Just looking?** Try the [live demo](https://zombeatz.github.io/Zomello/) in your browser.
 - **New?** [Quick start](./quick-start) gets you going in ten minutes.
+- **Coming from Trello or Microsoft Planner?** See how Zomello works as a [free, offline Trello alternative](https://zombeatzmedia.com/zomello/trello-alternative/) and a [Microsoft Planner alternative with no account](https://zombeatzmedia.com/zomello/microsoft-planner-alternative/), then [bring your boards over](./import).
 - **Your situation, step by step:** [Set-up scenarios](./scenarios/) (just a phone, computer and phone, a family, a team, switching from Trello…).
 - **Want everything?** The [advanced features](./cards-in-depth) cover every option.
 - **Want to help?** [Join the Zomello beta](./help-test) and test it on your phone or tablet before Zomello reaches the app stores.

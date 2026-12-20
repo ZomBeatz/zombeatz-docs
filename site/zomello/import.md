@@ -5,6 +5,8 @@ description: "Bring your boards over in a minute. Imports always make a new boar
 
 Bring your boards over in a minute. Imports always make a **new** board, so nothing you already have changes, and **Ctrl Z** undoes an import.
 
+Why switch? The Zomello website compares it with [Trello](https://zombeatzmedia.com/zomello/trello-alternative/) and [Microsoft Planner](https://zombeatzmedia.com/zomello/microsoft-planner-alternative/).
+
 ## 1. Export from your old app
 
 | From | How |

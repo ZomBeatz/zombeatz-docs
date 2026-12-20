@@ -1,4 +1,5 @@
 ---
+title: "Setting up a Zomello Server: self-hosted kanban, with Docker or without"
 description: "Zomello Server is for a team or family sharing boards. It runs on one always-on computer (a home server, NAS, Raspberry Pi or VPS), and everyone signs in…"
 ---
 # Setting up a Zomello Server

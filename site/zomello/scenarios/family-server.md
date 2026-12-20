@@ -1,4 +1,5 @@
 ---
+title: "A shared family planner on your own server"
 description: "Everyone gets their own account and boards, and shared boards (chores, groceries, trips) update live for everyone. It runs on one always-on machine at home…"
 ---
 # A family or roommates

@@ -1,7 +1,10 @@
 ---
+title: "Switching from Trello or Microsoft Planner to Zomello"
 description: "Moving from Trello or Microsoft Planner: what things are called in Zomello, how to bring your boards over, and what you'll gain."
 ---
 # Switching from Trello or Planner
+
+Why switch? The Zomello website compares it with [Trello](https://zombeatzmedia.com/zomello/trello-alternative/) and [Microsoft Planner](https://zombeatzmedia.com/zomello/microsoft-planner-alternative/).
 
 ## What things are called
 

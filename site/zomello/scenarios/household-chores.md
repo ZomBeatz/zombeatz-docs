@@ -1,4 +1,5 @@
 ---
+title: "A household chores board that refills itself"
 description: "A chores board that refills itself, assigns jobs, and reminds people. Works on one device, or shared on a family server."
 ---
 # Household chores
