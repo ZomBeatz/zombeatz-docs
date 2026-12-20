@@ -8,6 +8,12 @@ description: What changed in each version of Zomello.
 
 - **Links open on phones:** on a Zomello Server's boards in the phone app, email, Discord, and links in comments and checklists open in the phone's browser or mail app again.
 
+## 0.7.10
+
+- **More room for boards on phones**, including dual-screen and folding phones. Held sideways, the status bar steps aside (swipe down to see it), and the side menu's Quick add, Search, Home, My Day and My Tasks share one row of icons.
+- **Archive, Settings and Help in one menu** on phones: tap your name (or Settings and more) at the bottom of the side menu. Settings > Appearance can keep them as rows.
+- **Your side menu and top bar, your way:** Settings > Appearance > Side menu turns off rows you don't use, and Top bar shows, hides or groups Inbox, Search and Quick add.
+
 ## 0.7.9
 
 - **Access keys and an API** for Zomello Server: let another app or an AI helper use only the boards, buckets and permissions you pick. Keys never reach more than you can, list everything they do, and turn off with one click. See [Access keys and the API](./server-api).
