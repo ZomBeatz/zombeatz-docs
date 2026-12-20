@@ -31,6 +31,9 @@ export default defineConfig({
   sitemap: { hostname: siteUrl },
   // Tell search engines which address is the real one, and give link previews a title, text and picture.
   transformHead({ pageData, title, description }) {
+    // The "page not found" page: GitHub Pages serves 404.html itself with a 200 status, so keep it out
+    // of search (Google counts it as a "soft 404") and don't give it a canonical address.
+    if (pageData.isNotFound || pageData.relativePath === "404.md") return [["meta", { name: "robots", content: "noindex" }]];
     const path = pageData.relativePath.replace(/(^|\/)index\.md$/, "$1").replace(/\.md$/, "");
     const url = siteUrl + path;
     const image = siteUrl + "img/zomello/board.png";
