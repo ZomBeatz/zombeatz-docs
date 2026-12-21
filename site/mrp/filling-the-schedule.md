@@ -6,7 +6,7 @@ description: "How Fill the schedule rotates rated, current, rested people throug
 
 **Fill the schedule** puts people on a season's open days in one go, on its rotation. Open any season's **Pilots** tab to follow along.
 
-![A season's Pilots tab](/img/mrp/season-pilots.png)
+![A season's Pilots tab](/img/mrp/season-pilots.webp)
 
 ## Rotations
 

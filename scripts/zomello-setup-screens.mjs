@@ -114,6 +114,9 @@ async function capture(name, width, clip) {
   const file = join(OUT, `${name}.png`);
   writeFileSync(file, Buffer.from(result.data, "base64"));
   execFileSync("magick", [file, "-resize", `${width}x`, "-strip", file]);
+  // Saved as WebP (about 80% smaller, text still sharp), like the other guide pictures.
+  execFileSync("magick", [file, "-quality", "82", file.replace(/\.png$/, ".webp")]);
+  rmSync(file);
   console.log("saved", name);
   return file;
 }

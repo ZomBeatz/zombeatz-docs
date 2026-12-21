@@ -6,7 +6,7 @@ description: "The Zom's HaRM desktop app: start and stop the server, see its add
 
 The desktop app (the control panel) starts and stops HaRM, shows the addresses to use, and helps connect phones. HaRM itself runs in your browser; the control panel just looks after the server.
 
-![The control panel while HaRM is running](/img/harm/desktop-app.png)
+![The control panel while HaRM is running](/img/harm/desktop-app.webp)
 
 ## Starting and stopping
 
@@ -15,7 +15,7 @@ The desktop app (the control panel) starts and stops HaRM, shows the addresses t
 - Closing the window keeps HaRM running in the **system tray**. Right-click the tray icon to open HaRM, start or stop it, or quit. Quitting asks whether to stop the server too.
 - Opening the app again brings the same window forward. After an update, a bar offers to reload the panel (the server keeps running).
 
-![Before starting: only the settings that matter are shown](/img/harm/desktop-app-stopped.png)
+![Before starting: only the settings that matter are shown](/img/harm/desktop-app-stopped.webp)
 
 ## Where to open it
 

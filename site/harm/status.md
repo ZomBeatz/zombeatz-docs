@@ -6,7 +6,7 @@ description: "The Status page shows which of your devices are answering right no
 
 The **Status** page shows which of your devices are answering right now, grouped by where they are, with the last 24 hours for each. Open **Status** in the sidebar (on a phone, in the bar at the bottom) to follow along. New in version 0.3.2.
 
-![The Status page: devices grouped by room, each marked Online or Offline with a bar of the last 24 hours](/img/harm/status.png)
+![The Status page: devices grouped by room, each marked Online or Offline with a bar of the last 24 hours](/img/harm/status.webp)
 
 ## Reading the page
 
@@ -82,7 +82,7 @@ An offline device with a MAC address on its **Network** tab gets a **⏻ Wake** 
 
 For servers, powering on through the iLO or iDRAC is more dependable: see the examples in [Actions](./actions#examples).
 
-![The Office group: Alex's desktop is offline with a Wake button, pi-dns is online](/img/harm/status-office.png)
+![The Office group: Alex's desktop is offline with a Wake button, pi-dns is online](/img/harm/status-office.webp)
 
 ## On a wall screen or a phone
 
@@ -92,7 +92,7 @@ On a phone, **Status** is in the bar at the bottom, and the tiles are one per ro
 
 <div class="phone-shots">
 
-![The Status page on a phone](/img/harm/phone-status.png)
+![The Status page on a phone](/img/harm/phone-status.webp)
 
 </div>
 

@@ -6,7 +6,7 @@ description: "Balance shows how busy everyone is over a period, and rebalances t
 
 **Balance** shows how busy everyone is over a period, and lets you try other crew sizes and spread the work again. Nothing changes until you press **Apply**.
 
-![The Balance page](/img/mrp/balance.png)
+![The Balance page](/img/mrp/balance.webp)
 
 ## How busy everyone is
 

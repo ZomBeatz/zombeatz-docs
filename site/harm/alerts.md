@@ -6,7 +6,7 @@ description: "Get a message by ntfy, email or a webhook when a device or service
 
 HaRM can send you a message when a device or service stops answering, and when it's back: by **ntfy** (a phone app), **email** or a **webhook**. Open **Settings > Status and actions > Alerts** to follow along. New in version 0.3.2.
 
-![The Alerts window with ntfy turned on](/img/harm/alerts.png)
+![The Alerts window with ntfy turned on](/img/harm/alerts.webp)
 
 ## Turning them on
 

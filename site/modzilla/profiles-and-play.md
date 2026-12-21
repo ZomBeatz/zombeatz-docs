@@ -33,4 +33,4 @@ A profile can keep **its own saves**, so a heavily modded playthrough never touc
 
 In the **Library**, **Look inside** shows a mod's files, which ones lose to a later mod in the profile, and its pictures and readmes.
 
-![Looking inside a mod](/img/modzilla/look-inside.png)
+![Looking inside a mod](/img/modzilla/look-inside.webp)

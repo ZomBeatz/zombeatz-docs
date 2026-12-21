@@ -4,7 +4,7 @@
 //   2. Here:                   node scripts/zomello-screenshots.mjs
 //
 // Needs Chromium (or Chrome: set CHROME=/path/to/chrome) and ImageMagick's `magick` for resizing.
-// Writes site/public/img/zomello/*.png. Run it again after a release so the pictures stay current.
+// Writes site/public/img/zomello/*.webp. Run it again after a release so the pictures stay current.
 import { spawn, execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync, writeFileSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -78,7 +78,12 @@ async function shot(name, hash, prep = "", { wait = 1800 } = {}) {
   console.log("saved", name);
   return file;
 }
-const shrink = (file, width) => execFileSync("magick", [file, "-resize", `${width}x`, "-strip", file]);
+// Resize, then save as WebP (about 80% smaller than PNG, text still sharp) and drop the PNG. Except board.png, which stays a PNG too for link previews (site/.vitepress/config.mts).
+const shrink = (file, width) => {
+  execFileSync("magick", [file, "-resize", `${width}x`, "-strip", file]);
+  execFileSync("magick", [file, "-quality", "82", file.replace(/\.png$/, ".webp")]);
+  if (!/[\\/]board\.png$/.test(file)) rmSync(file);
+};
 
 // ---- Computer-size pictures ----
 const desktop = [

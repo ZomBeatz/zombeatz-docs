@@ -38,7 +38,7 @@ Right-click a board in the menu (press and hold on a phone), or use **⋯** at t
 | **Save dates as a calendar file…** | Its dated cards as an `.ics` file for your calendar app ([Calendars](./calendar-feeds)) |
 | **Archive** / **Delete** | Archive hides it (find it under **Archive**); Delete removes it, with **Undo** right after |
 
-![The board menu](/img/zomello/board-menu.png)
+![The board menu](/img/zomello/board-menu.webp)
 
 ## Sections
 

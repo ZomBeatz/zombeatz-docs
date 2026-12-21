@@ -13,7 +13,7 @@ Keep your boards on your computer and use them on your phone too, over your home
 2. **Let it through the firewall:** click **Allow through firewall** and confirm (Windows asks; Linux asks for your password).
 3. **Settings > Desktop app > Keep running in the tray**, so the phone can connect even after you close the window.
 
-![Settings > Phones & tablets on the computer](/img/zomello/phones-tablets-settings.png)
+![Settings > Phones & tablets on the computer](/img/zomello/phones-tablets-settings.webp)
 
 ## On the phone (once)
 
@@ -22,7 +22,7 @@ Keep your boards on your computer and use them on your phone too, over your home
 3. In the Zomello app: **Settings > Servers > Scan the QR code on your computer**, and scan it.
 4. Allow Zomello to find devices on your network if the phone asks.
 
-![The certificate QR code on the computer](/img/zomello/certificate-qr.png)
+![The certificate QR code on the computer](/img/zomello/certificate-qr.webp)
 
 ## Every day
 

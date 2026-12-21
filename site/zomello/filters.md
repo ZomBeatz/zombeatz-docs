@@ -5,7 +5,7 @@ description: "Show only the cards you care about right now: by words, due date, 
 
 A filter shows only the cards you care about right now, and hides the rest until you clear it. Nothing is moved or changed: the hidden cards are still there.
 
-![Filter menu](/img/zomello/filter.png)
+![Filter menu](/img/zomello/filter.webp)
 
 ## Late and due today
 

@@ -6,7 +6,7 @@ description: "Every setting in Zom's HaRM, in the same groups as the app: appear
 
 Every option under **Settings** in HaRM, in the same order as the app, plus the control panel's settings. A server's own settings (address, port, backups kept) are on [Server settings](./server-settings).
 
-![Settings](/img/harm/settings.png)
+![Settings](/img/harm/settings.webp)
 
 ## Appearance
 
@@ -15,7 +15,7 @@ Every option under **Settings** in HaRM, in the same order as the app, plus the 
 
 The choice is kept on each device, so your phone and computer can differ. The light look:
 
-![HaRM in the light look](/img/harm/home-light.png)
+![HaRM in the light look](/img/harm/home-light.webp)
 
 **Find a setting…** at the top of the page shows only the settings that mention what you type.
 
@@ -102,7 +102,7 @@ The keyboard shortcuts, the same as on [Keyboard shortcuts](./keyboard). Phones 
 
 ## About
 
-![Settings > About](/img/harm/settings-about.png)
+![Settings > About](/img/harm/settings-about.webp)
 
 - The version of HaRM, and its license (MIT, free and open source).
 - **See the code** and **What's new** open the project on GitHub.

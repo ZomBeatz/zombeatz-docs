@@ -6,7 +6,7 @@ description: "Games in Zom's Modzilla: how Steam, Heroic and Lutris games are fo
 
 The **Games** page lists the games on this computer that Zom's Modzilla can mod.
 
-![The Games page](/img/modzilla/games.png)
+![The Games page](/img/modzilla/games.webp)
 
 ## How games are found
 

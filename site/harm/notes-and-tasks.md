@@ -19,13 +19,13 @@ Tick a task or issue to mark it done. The **⋯** on an entry pins it to the top
 
 ## The Tasks page
 
-![Tasks & Notes](/img/harm/tasks.png)
+![Tasks & Notes](/img/harm/tasks.webp)
 
 On a phone, **Tasks** is in the bottom bar: tick things off as you finish them, right where you're working.
 
 <div class="phone-shots">
 
-![Tasks on a phone](/img/harm/phone-tasks.png)
+![Tasks on a phone](/img/harm/phone-tasks.webp)
 
 </div>
 

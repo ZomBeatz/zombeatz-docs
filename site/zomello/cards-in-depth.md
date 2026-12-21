@@ -5,7 +5,7 @@ description: "Everything a card can do: repeating tasks, reminders, checklists a
 
 Everything a card can do beyond the basics. Open any card to follow along.
 
-![A card with everything filled in](/img/zomello/card.png)
+![A card with everything filled in](/img/zomello/card.webp)
 
 ## Repeating tasks
 
@@ -26,7 +26,7 @@ When you complete a repeating card, Zomello makes the next one with the next due
 
 ## Checklists and sub-tasks
 
-![Checklist on a phone](/img/zomello/phone-card.png){.phone}
+![Checklist on a phone](/img/zomello/phone-card.webp){.phone}
 
 - **Add an item…** then **Enter**. Keep typing to add more.
 - **Drag** the dots on the left to reorder, or hover between two items and click **+** to insert one there.

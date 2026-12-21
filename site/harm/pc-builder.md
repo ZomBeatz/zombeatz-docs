@@ -6,7 +6,7 @@ description: "Plan PC builds in Zom's HaRM with compatibility checks, from a lib
 
 Plan a build part by part, with compatibility checks, then turn the finished build into a device.
 
-![A build with its parts, prices and compatibility](/img/harm/pc-builder.png)
+![A build with its parts, prices and compatibility](/img/harm/pc-builder.webp)
 
 ## The parts library
 

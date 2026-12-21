@@ -5,7 +5,7 @@ description: "Each board can look and behave its own way. Open a board and click
 
 Each board can look and behave its own way. Open a board and click **Customize** at the top (or press **B**, or right-click the board > **Customize…**).
 
-![The Customize window](/img/zomello/customize.png)
+![The Customize window](/img/zomello/customize.webp)
 
 ## Icon and color
 

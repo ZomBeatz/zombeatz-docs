@@ -29,7 +29,7 @@ More detail, and how updating works: [Installing and updating](./installing).
 
 Open **Zom's HaRM** from the Start Menu or app menu (the Windows installer opens it for you). The control panel appears.
 
-![The HaRM control panel, with HaRM running](/img/harm/desktop-app.png)
+![The HaRM control panel, with HaRM running](/img/harm/desktop-app.webp)
 
 1. Leave **Let phones and other devices connect** and **Use HTTPS** ticked if you'll use a phone.
 2. Press **Start**. The first time, HaRM offers to make its HTTPS certificate: choose **Yes**. On Windows, allow it through the firewall on **Private networks**.
@@ -45,7 +45,7 @@ Then it shows a **recovery code**. Write it down or print it, and keep it somewh
 
 The setup guide opens next. It walks through a place (your house, a room), a holder (a rack, a shelf, a bin), your network, and a first device. Every step can be skipped and done later from **Help > Setup guide**.
 
-![The setup guide](/img/harm/setup-guide.png)
+![The setup guide](/img/harm/setup-guide.webp)
 
 To put a device in a rack, open the rack and click an empty U. See [Places and racks](./places-and-racks).
 
@@ -53,7 +53,7 @@ To put a device in a rack, open the rack and click an empty U. See [Places and r
 
 Open a device and press **⋯ > Import specs…**. Pick **Over SSH** for another machine or **This computer** for the one HaRM runs on. HaRM fills in the processors, memory, drives and network ports. See [Import specs](./import-specs).
 
-![A device page with its summary, tabs and notes](/img/harm/device.png)
+![A device page with its summary, tabs and notes](/img/harm/device.webp)
 
 ## 6. Bring in the rest of your network
 
@@ -63,7 +63,7 @@ Open a device and press **⋯ > Import specs…**. Pick **Over SSH** for another
 
 In the control panel, press **Phone setup**. Scan the first QR code with your phone's camera to trust HaRM's certificate, then the second to open HaRM. Both need to be on the same Wi‑Fi. A checklist on the computer ticks itself off as your phone gets each step done.
 
-![HaRM on a phone](/img/harm/phone-home.png)
+![HaRM on a phone](/img/harm/phone-home.webp)
 
 Step-by-step for each phone: [Phones and tablets](./phones-and-tablets) and [iPhone and iPad](./iphone-ipad).
 

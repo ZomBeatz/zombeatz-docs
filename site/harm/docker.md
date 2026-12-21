@@ -6,7 +6,7 @@ description: "See the Docker containers on a server from Zom's HaRM: which are r
 
 A device's **Containers** tab lists the Docker containers on it: which are running and healthy, how long they've been up, the image each runs and whether a newer one is out, and the ports they publish. Updating Plex, restarting Nextcloud or reading why Paperless stopped is one click. New in version 0.3.2.
 
-![A server's Containers tab: five containers, one with an update available and one stopped](/img/harm/containers.png)
+![A server's Containers tab: five containers, one with an update available and one stopped](/img/harm/containers.webp)
 
 ## Reading the containers
 

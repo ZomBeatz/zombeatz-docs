@@ -6,7 +6,7 @@ description: "The Fleet page shows every tail over time with its missions, maint
 
 The **Fleet** page shows what the fleet can support: every tail over time, grouped by type, with its missions, its maintenance and the free windows in between. Tap a free window to book it.
 
-![The Fleet page with free windows in green](/img/mrp/fleet.png)
+![The Fleet page with free windows in green](/img/mrp/fleet.webp)
 
 ## Reading the board
 
@@ -33,7 +33,7 @@ When a customer calls, check here before saying yes.
 3. Read the answer, tail by tail: **Can do**, **Short crew** or **Can't**, with the reason and the first day a busy tail is free.
 4. Press **Book on…** beside a tail to start the mission with it all filled in.
 
-![Can we take a job? listing each tail with whether it can take the dates](/img/mrp/fleet-can-we.png)
+![Can we take a job? listing each tail with whether it can take the dates](/img/mrp/fleet-can-we.webp)
 
 It checks the tails, and also whether enough rated, current, free pilots exist for those dates. For how many pilots the whole job takes over its run, use the [Crew planner](./crew-planner).
 

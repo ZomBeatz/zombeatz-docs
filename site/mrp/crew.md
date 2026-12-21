@@ -6,7 +6,7 @@ description: "Pilots and maintainers: their ratings, the missions they work, the
 
 The **Crew** page lists your pilots and maintainers. Tap someone to see their details, ratings, training and what they're booked on next.
 
-![A pilot's form beside the crew list](/img/mrp/person.png)
+![A pilot's form beside the crew list](/img/mrp/person.webp)
 
 ## A person's tabs
 

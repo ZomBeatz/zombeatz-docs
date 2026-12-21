@@ -9,9 +9,9 @@ Zomello is already on the App Store. Before it goes live in Google Play, and bef
 
 <a class="zb-cta" href="https://forms.gle/q9XuPyY55MmLki9BA">Sign up to test</a>
 
-![A Zomello board with buckets and cards](/img/zomello/board.png)
+![A Zomello board with buckets and cards](/img/zomello/board.webp)
 
-![Zomello on a phone](/img/zomello/phone.png){.phone}
+![Zomello on a phone](/img/zomello/phone.webp){.phone}
 
 ## What it involves
 

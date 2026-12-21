@@ -21,7 +21,7 @@ You can also press and hold a board (without dragging) and choose **Move to…**
 
 When your phone is connected (same Wi‑Fi, Zomello open on it), it shows in the computer's sidebar with its boards.
 
-![A connected phone in the computer's sidebar](/img/zomello/computer-sidebar-phone.png)
+![A connected phone in the computer's sidebar](/img/zomello/computer-sidebar-phone.webp)
 
 - **Computer to phone:** drag one of your boards onto the phone's name, then choose **Move** or **Copy**. Or right-click the board > **Move to (phone)** / **Copy to (phone)**.
 - **Phone to computer:** drag one of the phone's boards into your own boards. Or right-click it > **Move to this computer** / **Copy to this computer**.

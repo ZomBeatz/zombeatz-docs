@@ -10,19 +10,19 @@ HaRM keeps your logins encrypted and gets you into things faster: one tap opens 
 
 Add one from a device's **Logins** tab, **+ New > Login**, or **Logins (Vault)**. A login has a label, kind (Web UI, SSH, IPMI / BMC, OS account, API key, Wi‑Fi password…), username, password, an optional 2FA secret, secret notes, an address, the device or service it belongs to, and when it was last changed. **Password generator** on the vault page makes a strong one.
 
-![The vault](/img/harm/vault.png)
+![The vault](/img/harm/vault.webp)
 
 ## Opening what a login is for
 
 Press **Open** on a login. Its window shows how to get in:
 
-![A login's Open window](/img/harm/login-open.png)
+![A login's Open window](/img/harm/login-open.webp)
 
 On a phone the same window fills the screen. It's useful at a console or crash cart: copy the password, or show it to type it in.
 
 <div class="phone-shots">
 
-![A login's Open window on a phone](/img/harm/phone-login-open.png)
+![A login's Open window on a phone](/img/harm/phone-login-open.webp)
 
 </div>
 

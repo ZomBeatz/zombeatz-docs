@@ -7,7 +7,7 @@ Every board can be shown five ways. Switch with the buttons next to the board's 
 
 ## Board
 
-![Board view](/img/zomello/board.png)
+![Board view](/img/zomello/board.webp)
 
 Buckets side by side, cards you drag between them.
 
@@ -17,7 +17,7 @@ Buckets side by side, cards you drag between them.
 
 ## List
 
-![List view](/img/zomello/list.png)
+![List view](/img/zomello/list.webp)
 
 Every card in a table with its bucket, progress, priority, dates, people, labels and checklist count.
 
@@ -27,12 +27,12 @@ Every card in a table with its bucket, progress, priority, dates, people, labels
 
 ## Calendar
 
-![Calendar view](/img/zomello/calendar.png)
+![Calendar view](/img/zomello/calendar.webp)
 
 Your cards by date, as a **Month**, a **Week** or a single **Day** (switch at the top; Zomello remembers your choice). **Today** jumps back to now.
 
 - **Month:** each day lists its cards. A card that runs over several days (a start and a due date) is one bar across those days.
-![The Week view, with timed cards at their hours](/img/zomello/calendar-week.png)
+![The Week view, with timed cards at their hours](/img/zomello/calendar-week.webp)
 
 - **Week and Day:** an **All day** row at the top, then the hours. Cards with a time sit at their hours, side by side when they overlap; a red line marks the time now. Click a day's name in Week to open that day.
 - **Drag a card** to another day to change its date, or (in Week and Day) onto a time to schedule it then. It keeps its length; a card without times becomes an hour long. Drop it on the **All day** row to make it all day again.
@@ -46,13 +46,13 @@ Day, Week and card times are new in version 0.5.4.
 
 ## Timeline
 
-![Timeline view](/img/zomello/timeline.png)
+![Timeline view](/img/zomello/timeline.webp)
 
 Cards with dates as bars from start to due date, grouped by bucket. Pick **2 weeks**, **6 weeks** or **3 months**, move with the arrows, or **Today** to jump back. Click a bar to open the card. Cards without dates aren't shown (the count says how many).
 
 ## Charts
 
-![Charts view](/img/zomello/charts.png)
+![Charts view](/img/zomello/charts.webp)
 
 - **Totals:** all tasks, not started, in progress, completed (with a percentage) and late.
 - **Overall progress** as one bar.
@@ -61,7 +61,7 @@ Cards with dates as bars from start to due date, grouped by bucket. Pick **2 wee
 
 ## Filters (all views)
 
-![Filter menu](/img/zomello/filter.png)
+![Filter menu](/img/zomello/filter.webp)
 
 - **Filter cards…** narrows the board as you type (titles, descriptions, checklists, notes and file names). On a computer, **/** jumps there.
 - **Filter** narrows by due date (late, today, next 7 days, no date), progress, priority, label and person. A dot on the button shows a filter is on.

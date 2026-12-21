@@ -26,7 +26,7 @@ Only the terminal, files, web pages, commands and screen in HaRM use the saved l
 
 *[Try it in the demo](https://zombeatz.github.io/Zoms-HaRM/#/terminal?d=4&h=10.20.0.10&p=22&c=2&u=root): a pretend pve1. Type `help`.*
 
-![A terminal on pve1 in HaRM, after a few Proxmox commands](/img/harm/terminal.png)
+![A terminal on pve1 in HaRM, after a few Proxmox commands](/img/harm/terminal.webp)
 
 It's a full terminal: colors, `htop`, `nano`, copy and paste. It follows the window's size. **⧉ New window** opens another one beside it.
 
@@ -101,7 +101,7 @@ Machines it can't set up get directions instead:
 
 **📁 Files** in **🔌 Connect** (and on the terminal page) opens the machine's folders in HaRM, signed in with the saved login (or [HaRM's key](#harm-s-ssh-key)). It starts in the login's home folder. New in version 0.3.3.
 
-![Files on pve1: folders with size, date, permissions and owner, and what a command printed](/img/harm/files.png)
+![Files on pve1: folders with size, date, permissions and owner, and what a command printed](/img/harm/files.webp)
 
 - Click a folder to open it; **↑** goes up, **⌂** goes home, and you can type a path. The list shows each file's size, when it changed, its permissions and its owner. **Hidden files** shows the ones starting with a dot. **Find in this folder** narrows the list by name.
 - Tick the box in front of several files and folders (or **All**) to **⬇ .zip** them as one download, **⇄ Copy** them to another machine, or **🗑 Delete** them together.

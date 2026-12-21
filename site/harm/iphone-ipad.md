@@ -47,7 +47,7 @@ HaRM now opens from its own icon, without Safari's bars. Press and hold the icon
 
 The iPad shows the full layout, sidebar included, like a computer, and the camera works for labels and AI Assist. It's a good size for walking a rack: the rack drawing fits the screen.
 
-![HaRM on an iPad](/img/harm/ipad-device.png)
+![HaRM on an iPad](/img/harm/ipad-device.webp)
 
 ## When it won't connect
 

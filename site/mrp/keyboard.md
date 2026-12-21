@@ -29,7 +29,7 @@ The same list is in **Settings > Shortcuts** and at the end of the in-app **Guid
 | <kbd>+</kbd> <kbd>−</kbd> | Zoom the Schedule in or out |
 | <kbd>Alt</kbd> while dragging a shift's end | Move just that shift, not the next person's (<kbd>Option</kbd> on a Mac) |
 
-![Find, opened with Ctrl K](/img/mrp/find.png)
+![Find, opened with Ctrl K](/img/mrp/find.webp)
 
 ## Related
 

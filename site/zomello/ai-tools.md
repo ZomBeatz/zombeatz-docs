@@ -25,7 +25,7 @@ Zomello doesn't contain, connect to or send anything to any AI service, and noth
 
 The AI tools are part of the optional **AI tools** feature: turn it on in **Settings > Features**.
 
-![The Ask AI window](/img/zomello/ai-tools.png)
+![The Ask AI window](/img/zomello/ai-tools.webp)
 
 ## Three steps, on one page
 

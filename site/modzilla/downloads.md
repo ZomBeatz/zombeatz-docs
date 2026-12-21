@@ -6,7 +6,7 @@ description: "How downloads work in Zom's Modzilla: one at a time or several at 
 
 The **Downloads** page is the list of files coming in, in the order they'll download.
 
-![The Downloads page](/img/modzilla/downloads.png)
+![The Downloads page](/img/modzilla/downloads.webp)
 
 ## Adding files
 

@@ -5,7 +5,7 @@ description: "Home shows what's late, due today and coming up across every board
 
 ## Home
 
-![Home](/img/zomello/home.png)
+![Home](/img/zomello/home.webp)
 
 Home gathers what needs attention across every board:
 
@@ -19,7 +19,7 @@ Click any task to open it, or a board to go there. On a computer, **H** goes Hom
 
 ## My Day
 
-![My Day](/img/zomello/my-day.png)
+![My Day](/img/zomello/my-day.webp)
 
 What to do today, from every board, in one list. My Day is today's plan; [My Tasks](#my-tasks) is everything assigned to you, whatever the date.
 
@@ -34,7 +34,7 @@ It shows cards assigned to you (set who you are in **Settings > People**) or to 
 
 ## My Tasks
 
-![My Tasks](/img/zomello/my-tasks.png)
+![My Tasks](/img/zomello/my-tasks.webp)
 
 Everything assigned to you, across all boards, whatever the date. For just what to do today, use [My Day](#my-day). (Both pages explain this at the top; **dismiss** at the end of that text hides it.)
 
@@ -47,13 +47,13 @@ Everything assigned to you, across all boards, whatever the date. For just what 
 
 ## Search
 
-![Search](/img/zomello/search.png)
+![Search](/img/zomello/search.webp)
 
 **Ctrl K** (or the magnifier on a phone, or **Search** in the menu) searches board names, card titles, descriptions, checklists and notes as you type. Tick **Archived** to include archived cards. Use the arrow keys and **Enter**, or click a result.
 
 ## Quick add
 
-![Quick add](/img/zomello/quick-add.png)
+![Quick add](/img/zomello/quick-add.webp)
 
 Add a task to any board without leaving what you're doing: **N** on a computer, **Quick add** at the top of the menu, or **+** at the top on a phone.
 

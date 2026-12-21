@@ -4,7 +4,7 @@
 //   2. Here:                    node scripts/mrp-screenshots.mjs
 //
 // Needs Chromium (or Chrome: set CHROME=/path/to/chrome) and ImageMagick's `magick` for resizing.
-// Writes site/public/img/mrp/*.png. Run it again after a release so the pictures stay current.
+// Writes site/public/img/mrp/*.webp. Run it again after a release so the pictures stay current.
 import { spawn, execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync, writeFileSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -72,7 +72,12 @@ async function shot(name, page, prep = "", { settle = 900 } = {}) {
   console.log("saved", name);
   return file;
 }
-const shrink = (file, width) => execFileSync("magick", [file, "-resize", `${width}x`, "-strip", file]);
+// Resize, then save as WebP (about 80% smaller than PNG, text still sharp) and drop the PNG.
+const shrink = (file, width) => {
+  execFileSync("magick", [file, "-resize", `${width}x`, "-strip", file]);
+  execFileSync("magick", [file, "-quality", "82", file.replace(/\.png$/, ".webp")]);
+  rmSync(file);
+};
 
 // Open the first mission, then its running season (the second line), on the tab asked for.
 const openSeason = (tabName) =>

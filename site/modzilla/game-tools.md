@@ -6,7 +6,7 @@ description: "Script extenders from Steam, Windows parts in the Proton prefix, m
 
 On **Games**, the wrench on a game opens its **Game tools**.
 
-![Game tools](/img/modzilla/game-tools.png)
+![Game tools](/img/modzilla/game-tools.webp)
 
 ## Steam's Play starts the script extender
 
