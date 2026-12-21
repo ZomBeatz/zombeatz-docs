@@ -384,6 +384,14 @@ export default defineConfig({
     socialLinks: [
       { icon: "github", link: "https://github.com/ZomBeatz" },
       { icon: "discord", link: "https://discord.zombeatzmedia.com" },
+      // Support: the apps are free, and tips are optional. The website's Support section lists every way to give.
+      {
+        icon: {
+          svg: '<svg class="zb-heart" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Support</title><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.4 2.5h1.8c.8-1.3 2.3-2.5 4.4-2.5 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>',
+        },
+        link: "https://zombeatzmedia.com/#support",
+        ariaLabel: "Support ZomBeatz Media",
+      },
     ],
     editLink: {
       // The design pages only include files from design/, so suggest changes to those.
@@ -393,7 +401,7 @@ export default defineConfig({
     },
     footer: {
       message:
-        'Made by <a href="https://zombeatzmedia.com/">ZomBeatz Media</a> · <a href="https://discord.zombeatzmedia.com">Discord</a> · <a href="mailto:info@zombeatzmedia.com">info@zombeatzmedia.com</a> · <a href="https://zombeatz.github.io/Zomello/privacy.html">Privacy policy</a> · Text and pictures <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>',
+        'Made by <a href="https://zombeatzmedia.com/">ZomBeatz Media</a> · <a href="https://zombeatzmedia.com/#support">Support the apps</a> · <a href="https://discord.zombeatzmedia.com">Discord</a> · <a href="mailto:info@zombeatzmedia.com">info@zombeatzmedia.com</a> · <a href="https://zombeatz.github.io/Zomello/privacy.html">Privacy policy</a> · Text and pictures <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>',
     },
     docFooter: { prev: "Previous", next: "Next" },
   },
