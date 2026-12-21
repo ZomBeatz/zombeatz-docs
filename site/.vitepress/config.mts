@@ -1,5 +1,7 @@
 import { defineConfig } from "vitepress";
 import { fileURLToPath, URL } from "node:url";
+import { rm } from "node:fs/promises";
+import { join } from "node:path";
 
 // Served from https://zombeatz.github.io/zombeatz-docs/ until a custom domain is set up; then the
 // deploy workflow builds with DOCS_BASE=/ (see .github/workflows/deploy.yml).
@@ -27,6 +29,11 @@ export default defineConfig({
   // Zom's MRP isn't ready for the public yet: its guide stays in site/mrp/ but isn't built.
   // To bring it back, remove this line and restore its nav item, sidebar and home page entries (git history).
   srcExclude: ["mrp/**"],
+  // Its screenshots stay in site/public/img/mrp/ for when it launches, but VitePress copies everything in
+  // public/ to the site, so take them back out of the finished build. Remove this with the line above.
+  async buildEnd(siteConfig) {
+    await rm(join(siteConfig.outDir, "img", "mrp"), { recursive: true, force: true });
+  },
   cleanUrls: true,
   sitemap: { hostname: siteUrl },
   // Tell search engines which address is the real one, and give link previews a title, text and picture.

@@ -6,7 +6,7 @@ description: "Zomello works fully on its own on an Android phone, iPhone or iPad
 
 Zomello works fully on its own on an Android phone, iPhone or iPad. No computer, account or internet needed.
 
-1. **Install** the Android app (`Zomello.apk` from the [latest release](https://github.com/ZomBeatz/Zomello/releases/latest); Google Play and the App Store are coming soon).
+1. **Install** Zomello: on an iPhone or iPad, from the [App Store](https://apps.apple.com/app/zomello/id6826080954); on Android, `Zomello.apk` from the [latest release](https://github.com/ZomBeatz/Zomello/releases/latest) (Google Play is coming soon).
 2. In the welcome guide, enter your name and pick a look.
 3. Open the menu (three lines, top left) > **+ Board**. Group boards with **+ Section**.
 4. **Press and hold** cards and boards for their options; **swipe sideways** between buckets.
