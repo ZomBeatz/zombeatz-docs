@@ -12,7 +12,7 @@
   --vp-c-divider: #dcdfe6;
   --vp-c-text-1: #1c2030;
   --vp-c-text-2: #4b5266;
-  --vp-c-text-3: #7a8196;
+  --vp-c-text-3: #646b7f;
   --vp-font-family-base: var(--zb-font);
   --vp-font-family-mono: var(--zb-font-mono);
   --vp-button-brand-bg: var(--zb-blue);
@@ -32,7 +32,7 @@
   --vp-c-divider: #303544;
   --vp-c-text-1: #e6e8ef;
   --vp-c-text-2: #b4b9c8;
-  --vp-c-text-3: #868c9f;
+  --vp-c-text-3: #9ba1b3;
 }
 .vp-doc img { border-radius: var(--zb-radius); box-shadow: var(--zb-shadow); }
 .vp-doc img.plain { box-shadow: none; border-radius: 0; }
