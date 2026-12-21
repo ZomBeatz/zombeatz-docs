@@ -139,7 +139,7 @@ const desktop = [
   ["device-actions", `#/devices/${ids.pve2}`, tab("actions")],
   ["uptime", "#/uptime?days=7"],
   ["rack-power", `#/racks/${ids.rack}`, `[...document.querySelectorAll("h3")].find((x) => x.textContent === "Power")?.closest(".card").scrollIntoView({ block: "center" });`],
-  ["new-devices", "#/status", `[...document.querySelectorAll("h3")].find((x) => x.textContent.startsWith("New on the network"))?.closest(".card").scrollIntoView({ block: "center" });`],
+  ["new-devices", "#/status", `[...document.querySelectorAll("h3")].find((x) => x.textContent.startsWith("New on the network"))?.closest(".card").scrollIntoView({ block: "start" }); scrollBy(0, -70);`],  // to the top, or it matches status.png
   ["new-devices-settings", "#/status", "await harm.editNetwatch();", { settle: 1200 }],
   ["alerts", "#/settings", `await harm.editAlerts(); ${wait(400)} for (const k of ["enabled", "ntfy_on"]) { const c = document.querySelector(\`.modal [data-k=\${k}] input\`); if (!c.checked) c.click(); } ${wait(100)} const u = document.querySelector(".modal [data-k=ntfy_url] input"); ${fill("u", "https://ntfy.sh/harm-garage-7f3k2")}`],
   ["tasks", "#/tasks"],
