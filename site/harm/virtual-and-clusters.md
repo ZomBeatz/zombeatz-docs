@@ -9,7 +9,7 @@ A virtual machine or container is a device that **runs on** a host. It has every
 ## Adding a VM or container
 
 - From a host's **VMs** tab: **Add VM** or **Container**.
-- From **Virtual & Clusters**: **+ VM**, then pick the host under **Runs on (host)**.
+- From **Virtual & clusters**: **+ VM**, then pick the host under **Runs on (host)**.
 - From Proxmox in one go: [Discover > Proxmox](./discover#proxmox).
 
 On the form, choose type **Virtual Machine** or **Container**; the VM fields appear and the rack fields disappear.
@@ -20,9 +20,9 @@ On the form, choose type **Virtual Machine** or **Container**; the VM fields app
 
 It lists the host's guests with their size, address and status, and how much of the host they claim: vCPUs against the host's CPU threads, and memory against its installed memory. Over 100% means the host is overcommitted, which is common for CPU and risky for memory. Add the host's CPUs and memory on its **Hardware** tab so HaRM can compare.
 
-## Virtual & Clusters
+## Virtual & clusters
 
-![Virtual & Clusters](/img/harm/virtual.webp)
+![Virtual & clusters](/img/harm/virtual.webp)
 
 One page with your clusters, your hosts (with guest counts and resources claimed), and every VM and container, filterable.
 

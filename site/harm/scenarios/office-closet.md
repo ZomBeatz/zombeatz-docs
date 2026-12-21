@@ -16,7 +16,7 @@ You look after a small business's network closet and computers. You end up with 
 
 ## Labels (once)
 
-1. **Export & Share > QR labels**: tick the devices and choose your label size (62 × 29 mm, 2 × 1 in, 1 × 1 in, or a full sheet).
+1. **Export & share > QR labels**: tick the devices and choose your label size (62 × 29 mm, 2 × 1 in, 1 × 1 in, or a full sheet).
 2. Stick one on each device. Scanning it with a phone opens that device in HaRM.
 
 See [Scanning and labels](../scanning-and-labels#qr-labels).
@@ -30,7 +30,7 @@ See [Scanning and labels](../scanning-and-labels#qr-labels).
 ## Good to know
 
 - Everyone who uses HaRM shares the master password, so give it only to people who should see the logins.
-- For a handover, **Export & Share > Copy for AI / chat** gives a readable summary of the whole closet.
+- For a handover, **Export & share > Copy for AI / chat** gives a readable summary of the whole closet.
 - Keep the backups somewhere off the premises: [Data and backups](../data-and-backups).
 
 ## Related

@@ -43,7 +43,7 @@ Then it shows a **recovery code**. Write it down or print it, and keep it somewh
 
 ## 4. Follow the setup guide
 
-The setup guide opens next. It walks through a place (your house, a room), a holder (a rack, a shelf, a bin), your network, and a first device. Every step can be skipped and done later from **Help > Setup guide**.
+The setup guide opens next. It first asks what you'll use HaRM for: **Everything**, **Monitoring and admin** (no spare parts, racks or PC builds), or **Inventory** (no online checks or SSH). You can change that any time in [Settings > Features](./settings#features). Then it walks through a place (your house, a room), a holder (a rack, a shelf, a bin), your network, and a first device. Every step can be skipped and done later from **Help > Setup guide**.
 
 ![The setup guide](/img/harm/setup-guide.webp)
 

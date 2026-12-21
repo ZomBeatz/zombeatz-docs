@@ -42,7 +42,7 @@ The live demo is the real HaRM with a made-up home lab, running in your browser.
 | **Fill it in without typing** | Specs over SSH, your router's device list, Proxmox, label scanning and photos ([Import specs](./import-specs), [Discover](./discover), [Scanning and labels](./scanning-and-labels), [AI Assist](./ai-assist)) |
 | **Remember what you did** | Notes and tasks on every device, rack and room ([Notes and tasks](./notes-and-tasks)) |
 | **Share and sell** | Text for a person or an AI, CSV, spec sheets, sell sheets and QR labels ([Export and share](./export-and-share)) |
-| **Plan a build** | PC parts lists with compatibility checks ([PC Builder](./pc-builder)) |
+| **Plan a build** | PC parts lists with compatibility checks ([PC builder](./pc-builder)) |
 | **Use it anywhere at home** | A phone app, a desktop control panel, or a server for the whole house ([Phones and tablets](./phones-and-tablets), [The desktop app](./desktop-app), [Setting up a server](./server)) |
 
 ## Where it runs

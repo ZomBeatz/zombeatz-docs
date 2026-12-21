@@ -6,7 +6,7 @@ description: "Export devices from Zom's HaRM as text for a person or an AI, as C
 
 Share details about your hardware: paste a description into a chat, hand someone a spreadsheet, or print a spec sheet or sell sheet. Logins and secrets are never exported.
 
-![Export & Share](/img/harm/export.webp)
+![Export & share](/img/harm/export.webp)
 
 1. **Devices:** filter by location, holder, type and status, then tick the ones you want (**Select shown** ticks them all).
 2. **Include:** choose what goes in: basics, serial, location and rack position, CPU/RAM/PSU/OS, storage and drives, other installed parts, network (IPs, MACs, VLANs), services, slots and bays, cabling, login names (never passwords), purchase and warranty, and notes.

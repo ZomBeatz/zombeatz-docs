@@ -14,7 +14,7 @@ You have servers, switches or parts you don't use anymore and want to sell them.
 
 ## Make the sell sheet
 
-1. **Export & Share** (in the menu): tick the devices you're selling.
+1. **Export & share** (in the menu): tick the devices you're selling.
 2. Choose **Sell sheet (PDF)**. It lists each one with its specs, condition and asking price, ready to print or save as PDF.
 3. Want text for a listing site instead? **Copy for AI / chat** gives a short description of each.
 

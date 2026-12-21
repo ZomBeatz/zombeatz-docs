@@ -38,7 +38,7 @@ On the HaRM computer, installing `zbar` and `tesseract` adds server-side barcode
 
 ## QR labels
 
-Print stickers with a QR code that opens the device in HaRM, its name in bold, and one or two lines of facts (make and model, then its main address or serial). Use **⋯ > Print label…** on a device, or **Export & Share > QR labels** for many at once.
+Print stickers with a QR code that opens the device in HaRM, its name in bold, and one or two lines of facts (make and model, then its main address or serial). Use **⋯ > Print label…** on a device, or **Export & share > QR labels** for many at once.
 
 HaRM asks for the size of your labels, and remembers it:
 

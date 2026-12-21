@@ -1,5 +1,5 @@
 ---
-description: "Every setting in Zom's HaRM, in the same groups as the app: appearance, locking, phones, AI Assist, data, shortcuts and About."
+description: "Every setting in Zom's HaRM, in the same groups as the app: features, appearance, locking, phones, AI Assist, data, shortcuts and About."
 ---
 
 # Settings
@@ -7,6 +7,16 @@ description: "Every setting in Zom's HaRM, in the same groups as the app: appear
 Every option under **Settings** in HaRM, in the same order as the app, plus the control panel's settings. A server's own settings (address, port, backups kept) are on [Server settings](./server-settings).
 
 ![Settings](/img/harm/settings.webp)
+
+## Features
+
+Turn whole parts of HaRM on or off, for everyone using this HaRM. New in version 0.3.6.
+
+- **Run your gear**: **Online checks** (Status, the uptime report and alerts), **Services**, **Admin over SSH** (Maintenance, Docker, Actions, Run on machines, and a device's terminal, files and screen), **Virtual machines**, and **Networks and discovery**.
+- **Keep track of your gear**: **Racks and places** (with cables), **Spare parts** (Components), **PC builder** (with the parts library), and **Prices and warranty**.
+- Three quick choices fill in the ticks for you: **Everything**, **Monitoring and admin** (no spare parts, racks, PC builds or prices) and **Inventory** (no online checks, services or SSH).
+
+A feature that's off leaves the menu, Home, **+ New**, search and the help, and its background work stops: online checks, machine checks or the watch for new devices. Nothing is deleted. Turn it back on, or press **Turn it on** on its page, and everything is where you left it. The setup guide asks the same question on its first step.
 
 ## Appearance
 
@@ -35,7 +45,7 @@ Kept on each device too, so a phone and a wall screen can differ. New in version
 
 ### Menu
 
-Untick pages you don't use (PC Builder, Discover…) to shorten the sidebar on that device. They still open from search and links; Settings always stays.
+Untick pages you don't use (PC builder, Discover…) to shorten the sidebar on that device. They still open from search and links; Settings always stays.
 
 ### Wall display
 

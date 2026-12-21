@@ -38,7 +38,7 @@ Optional extras, from your package manager: `tesseract` reads printed text on la
 3. Press **Start**. HaRM offers to create its HTTPS certificate: choose **Yes**. On Windows, a firewall prompt appears: tick **Private networks** and choose **Allow**.
 4. Press **Open HaRM**. Your browser warns once about the certificate. On this computer it's safe to continue (**Advanced > Proceed**), or make the browser trust it as on [Phones and tablets](./phones-and-tablets).
 5. Create your **master password** (10 characters or more) and keep the **recovery code** it shows somewhere safe. Without your password or recovery code, saved logins can't be recovered.
-6. The **setup guide** takes you through places, holders, networks, devices, security and your phone. Every step can be skipped.
+6. The **setup guide** first asks what you'll use HaRM for (**Everything**, **Monitoring and admin**, or **Inventory**; change it any time in [Settings > Features](./settings#features)), then takes you through places, holders, networks, devices, security and your phone. Every step can be skipped.
 
 ![The setup guide](/img/harm/setup-guide.webp)
 

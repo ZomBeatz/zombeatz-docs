@@ -17,6 +17,7 @@ Faster ways: [Import specs](./import-specs) fills in hardware from the machine i
 ![The devices list](/img/harm/devices.webp)
 
 - The line at the top totals what you're looking at: devices, cores, memory, raw storage, open issues.
+- **Online** says **Online** or **Offline** for each device HaRM checks (see [Status](./status)); it's empty for one it doesn't check. The same column is on the VMs list, a host's VMs tab, a rack's list and a room's loose devices.
 - Filter by text and status; **Filters** adds type, location, holder, hooked up, and physical or virtual.
 - **Hardware columns** adds cores, memory and storage.
 - Change a device's status right in the list.

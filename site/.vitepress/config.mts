@@ -251,7 +251,7 @@ export default defineConfig({
           items: [
             { text: "Virtual machines and clusters", link: "/harm/virtual-and-clusters" },
             { text: "Export and share", link: "/harm/export-and-share" },
-            { text: "PC Builder", link: "/harm/pc-builder" },
+            { text: "PC builder", link: "/harm/pc-builder" },
             { text: "Keyboard shortcuts", link: "/harm/keyboard" },
             { text: "Settings", link: "/harm/settings" },
             { text: "Security and privacy", link: "/harm/security" },
