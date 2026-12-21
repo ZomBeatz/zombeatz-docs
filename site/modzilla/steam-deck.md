@@ -37,7 +37,7 @@ Choosing a text box with **A**, or tapping it, opens Steam's keyboard (**STEAM +
 
 ## Script extenders (SKSE, F4SE…)
 
-Steam's Play button starts the game's launcher, never the script extender. On **Games**, open the game's **Game tools** (the wrench) and switch on **Steam's Play starts SKSE**. See [Game tools](./game-tools).
+Steam's Play button starts the game's launcher, never the script extender. On **Games**, open the game's **⋯** menu, choose **Game tools…** and switch on **Steam's Play starts SKSE**. See [Game tools](./game-tools).
 
 ## Battery and sleep
 

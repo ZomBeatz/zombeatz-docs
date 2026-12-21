@@ -6,7 +6,7 @@ description: "What to do when a modded game won't start, closes right away, or m
 
 ## Mods don't show up
 
-- Press **Play** in Zom's Modzilla (or **Put mods in game**) before starting from Steam: that's when mods go in.
+- Press **Play** in Zom's Modzilla (or **Put mods in without starting**) before starting from Steam: that's when mods go in.
 - Read the profile's problems: mods packed a folder too deep and missing loaders are the usual reasons.
 - Script extender mods need the extender started: see [Game tools](./game-tools#steam-s-play-starts-the-script-extender).
 - Under Proton, mod loaders that come as a DLL (RED4ext, ReShade, UE4SS…) need a launch option. The check gives the exact text to paste in Steam › Properties › Launch options.

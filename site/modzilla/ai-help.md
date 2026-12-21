@@ -4,7 +4,7 @@ description: "Optional AI help in Zom's Modzilla: setting up Claude, OpenAI, Gem
 
 # AI help (optional)
 
-**Ask AI…** on a profile asks an AI service about it: why a game won't start, what a crash log means, which mod to blame. It's off until you set it up, and nothing is ever sent without you pressing **Send**.
+**Ask AI…** in a profile's **More** menu asks an AI service about it: why a game won't start, what a crash log means, which mod to blame. It's off until you set it up, and nothing is ever sent without you pressing **Send**.
 
 ## Setting it up
 

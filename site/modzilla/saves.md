@@ -10,13 +10,13 @@ The game needs a known save folder (most games have one; set it on the [Games](.
 
 ## Saves per profile
 
-Tick **Own saves** on a profile, and it keeps its own saves. When it goes in, the save folder holds its saves; when another profile (or none) goes in, those are set aside and the usual ones come back. Nothing is deleted: saves that aren't in use wait in a `.zoms-modzilla-saves` folder beside the save folder.
+Tick **Own saves** in a profile's **Profile settings**, and it keeps its own saves. When it goes in, the save folder holds its saves; when another profile (or none) goes in, those are set aside and the usual ones come back. Nothing is deleted: saves that aren't in use wait in a `.zoms-modzilla-saves` folder beside the save folder.
 
 A profile with its own saves starts with none: start a new game, or copy a save in.
 
 ## Save snapshots
 
-**Save snapshots…** on a profile keeps a copy of the game's saves as a zip, with a label ("Before trying Big Overhaul"). **Restore** puts one back: the saves there now are snapshotted first and moved aside, never deleted. It won't restore while the game is running.
+**Save snapshots…** in a profile's **More** menu keeps a copy of the game's saves as a zip, with a label ("Before trying Big Overhaul"). **Restore** puts one back: the saves there now are snapshotted first and moved aside, never deleted. It won't restore while the game is running.
 
 **Take one by itself before each Play** (in the Save snapshots window) takes one every time you press Play, for every game; the last 10 of those are kept per game (the ones you took are kept until you delete them).
 

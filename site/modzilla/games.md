@@ -24,7 +24,7 @@ Known games already know their mod folder: `Data` for Skyrim and Fallout, `Mods`
 
 ## Save folders
 
-For [saves per profile and save snapshots](./saves), the app needs the game's save folder. Known games have it already, including inside their Proton prefix; set it with the pencil for others.
+For [saves per profile and save snapshots](./saves), the app needs the game's save folder. Known games have it already, including inside their Proton prefix; set it with **⋯ › Folders and start command…** for others.
 
 ## Each game's buttons
 
@@ -32,10 +32,16 @@ For [saves per profile and save snapshots](./saves), the app needs the game's sa
 |---|---|
 | **Play** | Starts the game (with the profile that's in it). |
 | **Without mods** | Takes the mods out and starts the game as it came. |
-| **Game tools** (wrench) | Script extenders from Steam, Windows parts in the prefix, modding tools, loaders: see [Game tools](./game-tools). |
-| Browse, Profiles, Its mods | Jump to that page for this game. |
+| **Profiles** | This game's profiles. |
+
+The **⋯** menu (or a right-click) has the rest:
+
+| | |
+|---|---|
+| **Game tools…** | Script extenders from Steam, Windows parts in the prefix, modding tools, loaders: see [Game tools](./game-tools). |
+| **Show its mods**, **Browse mods** | Jump to that page for this game. |
 | **Open install folder** | The game's folder in your file manager. |
-| Pencil | Folders, start command, save folder. |
+| **Folders and start command…** | Folders, start command, save folder. |
 
 ## Art
 

@@ -10,6 +10,8 @@ description: "Browsing mods in Zom's Modzilla: Nexus Mods' trending, new and jus
 
 Three lists: **Trending**, **New**, and **Just updated**. Each mod shows its picture, author, summary and endorsements, and whether you have it already. **Get** downloads its main file (Premium), or opens the file's page for its **Slow download** button (free accounts). **Open page** opens the mod on nexusmods.com.
 
+Nexus Mods doesn't let apps search by name. To find a mod by name, press **Search on Nexus Mods**, then paste the mod's address into **Add mod**.
+
 **Request saver** makes each list load only when you ask for it: each load is one request to Nexus Mods (the website itself costs nothing).
 
 ## Thunderstore

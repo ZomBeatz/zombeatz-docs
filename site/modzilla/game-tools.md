@@ -4,7 +4,7 @@ description: "Script extenders from Steam, Windows parts in the Proton prefix, m
 
 # Game tools
 
-On **Games**, the wrench on a game opens its **Game tools**.
+On **Games**, open a game's **⋯** menu and choose **Game tools…**.
 
 ![Game tools](/img/modzilla/game-tools.webp)
 

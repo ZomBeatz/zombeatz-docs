@@ -71,9 +71,9 @@ await shot("library", "library");
 await shot("profiles", "profiles");
 await shot("downloads", "downloads");
 await shot("games", "games");
-// Frostrim's card is the second one.
-await shot("game-tools", "games", `${wait(300)} document.querySelectorAll("[aria-label='Game tools']")[1]?.click(); ${wait(500)}`);
-await shot("look-inside", "library", click("[aria-label='Look inside']", "Look inside"));
+// From Frostrim's ⋯ menu.
+await shot("game-tools", "games", `${wait(300)} document.querySelector("[aria-label^='More for Frostrim']")?.click(); ${wait(300)} ${click("[role=menuitem]", "Game tools")}`);
+await shot("look-inside", "library", click(".card-head button", "Look inside"));
 await shot("help", "guide");
 await shot("phone", "settings", `${wait(300)} window.dispatchEvent(new KeyboardEvent("keydown", { key: "F4", bubbles: true })); ${wait(600)}`);
 // The Steam Deck's screen, in Deck mode.

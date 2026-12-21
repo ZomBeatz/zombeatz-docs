@@ -4,6 +4,23 @@ description: "What changed in each version of Zom's Modzilla."
 
 # What's new
 
+## 0.0.4
+
+**A tidier Profiles page, Downloads that fit a Steam Deck, and easier to see and read.**
+
+- **Profiles:** Play, Check again and Add mods sit together at the top, the rest is in a More menu, and the profile's switches are in Profile settings, so the mod list starts higher up.
+- **Play asks first:** when the check found problems that stop mods working, Play (on the profile or in the sidebar) lists them and offers Show problems or Play anyway.
+- **Downloads on a Steam Deck:** in Deck mode, a narrow window or a phone, each file shows its game, progress and buttons underneath, so Pause and Cancel are never off the edge.
+- **Easier to see and read:** text is darker in light mode, messages stand out in both modes, and a solid outline shows where the keyboard is in every mode.
+- **Card buttons in words:** Library and Games cards name their main buttons, and a ⋯ menu lists the rest, with the arrow keys working inside menus.
+- **Settings:** links to each section stay beside the page (on top in a narrow window).
+- **Downloads and Activity** start with the game picked in the sidebar, like the other pages, and say how much there is for other games.
+- **Phone layout:** the demo and narrow windows get labeled tabs along the bottom, and messages use the full width.
+- **Remove key asks first,** since getting the key back means copying it from Nexus Mods again.
+- **Clearer words:** "Put mods in game" is now "Put mods in without starting", the sidebar says which drive its free space is for, and Browse says how to find a mod by name.
+- **Downloads:** a file named after its mod shows just its version, and screen readers hear each progress bar's mod name.
+- **Getting started** shrinks to one line once only one step is left.
+
 ## 0.0.3
 
 **Report bugs and ask for features on the ZomBeatz Discord.**
@@ -45,7 +62,7 @@ description: "What changed in each version of Zom's Modzilla."
 - Quick exits compared with the last good run, loader logs read for errors (SKSE, F4SE, BepInEx, SMAPI and more), Find the problem mod, and Play without mods.
 - Optional **AI help** with any service (Claude, or any OpenAI-style one). You see everything that's sent first; answers can suggest buttons you choose to press.
 
-**Game tools** (Games › the wrench on a game)
+**Game tools** (Games › ⋯ › Game tools)
 - **Steam's Play starts SKSE**, F4SE, NVSE, FOSE or OBSE, so script extenders work from Game Mode. The launcher is kept aside and put back.
 - **Windows parts in the prefix:** Visual C++, .NET and DirectX parts installed with Protontricks or winetricks, marked when a loader's log says one is missing.
 - **Modding tools** (xEdit, BodySlide, Nemesis, Pandora, DynDOLOD…) run in the game's prefix and see the profile's mods. New files a tool makes can be kept as a mod of your own.

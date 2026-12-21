@@ -14,6 +14,6 @@ Many mods keep their settings in a file (`.ini`, `.cfg`, `.json`, `.toml`). Zom'
 
 ## The editor
 
-**Mod settings…** on a profile lists the mods with settings files. Opening one shows its settings as switches, number boxes and text boxes, grouped like the file. Changes are saved for that profile. Resetting a file goes back to the mod's own copy.
+**Mod settings** in a profile's **More** menu lists the mods with settings files. Opening one shows its settings as switches, number boxes and text boxes, grouped like the file. Changes are saved for that profile. Resetting a file goes back to the mod's own copy.
 
 For a file the editor can't read, it opens as plain text.

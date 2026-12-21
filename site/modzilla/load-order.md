@@ -20,7 +20,7 @@ Skyrim, Fallout, Oblivion and Starfield also load **plugins** (`.esp`, `.esm`, `
 
 ## Sorting with LOOT
 
-**Sort plugins (LOOT)…** on a profile sorts its plugins with [LOOT](https://loot.github.io)'s community masterlist (downloaded from GitHub and kept for a day). It shows the current order beside LOOT's, and LOOT's notes:
+**Sort plugins (LOOT)…** in a profile's **More** menu sorts its plugins with [LOOT](https://loot.github.io)'s community masterlist (downloaded from GitHub and kept for a day). It shows the current order beside LOOT's, and LOOT's notes:
 
 - plugins that don't work together,
 - plugins missing what they need,

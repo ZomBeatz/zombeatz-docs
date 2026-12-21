@@ -20,7 +20,7 @@ Each profile is checked by itself whenever it changes, and the profile's card sh
 | **May not work with this version of the game** | A mod that runs code (a DLL, scripts) is older than the game's last update. | Look on its page for an update. If the game crashes, switch it off first. |
 | **Has programs in it** | A mod includes .exe files or scripts. Rarely needed; worth a look. | Look inside it; switch it off if you don't trust it. |
 | **Mods not downloaded** | The profile lists mods that aren't in the library. | **Get** them. |
-| **The game has an older version of this profile** | You changed the profile after its mods last went in. | **Put mods in game** (or Play) brings the game up to date. |
+| **The game has an older version of this profile** | You changed the profile after its mods last went in. | **Put mods in without starting** (or Play) brings the game up to date. |
 
 ## What the game said
 

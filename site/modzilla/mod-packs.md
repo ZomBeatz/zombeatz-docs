@@ -8,14 +8,14 @@ Share a profile without sharing mod files (sharing mods' files isn't allowed on 
 
 ## Mod packs
 
-- **Save as mod pack…** on a profile saves a small `.json` file with the profile's mods, their files, their order and rules.
+- **Save as mod pack…** in a profile's **More** menu saves a small `.json` file with the profile's mods, their files, their order and rules.
 - **Open mod pack…** on the Profiles page makes a profile from one and queues every mod that isn't in the library yet.
 
 Your own mod files (not from Nexus Mods) and Thunderstore mods are left out of Nexus packs.
 
 ## Share codes
 
-A **share code** is the same thing as text you can paste in a chat: **Copy share code** on a profile, **Paste share code…** on the Profiles page. Codes start with `ZM1-`.
+A **share code** is the same thing as text you can paste in a chat: **Copy share code** in a profile's **More** menu, **Paste share code…** on the Profiles page. Codes start with `ZM1-`.
 
 ## Collections' add-ons
 

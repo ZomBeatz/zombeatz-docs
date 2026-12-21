@@ -54,12 +54,12 @@ Files a modding tool makes can also become a mod of your own: see [Game tools](.
 
 ## Tags and notes
 
-Right-click a mod (or press **X** on a controller) for **Tags…** and **Add a note…**. Tags are yours to use however you like ("textures", "testing", "keep"); notes are for what to remember ("needs the 1.2 patch").
+Open a mod's **⋯** menu (or right-click it, or press **X** on a controller) for **Tags…** and **Add a note…**. Tags are yours to use however you like ("textures", "testing", "keep"); notes are for what to remember ("needs the 1.2 patch").
 
 ## Endorsing and tracking
 
-When you're signed in, the 👍 button endorses a mod on Nexus Mods: it tells the author thanks. **Track on Nexus Mods** (right-click) adds it to your tracked mods on the website. Both are sent only when you press them.
+When you're signed in, the 👍 button endorses a mod on Nexus Mods: it tells the author thanks. **Track on Nexus Mods** (in the **⋯** menu) adds it to your tracked mods on the website. Both are sent only when you press them.
 
 ## Deleting
 
-**Delete mod…** removes a mod's folder from the library. Deleting one file of a mod keeps the others.
+**Delete mod…** in the **⋯** menu removes a mod's folder from the library. Deleting one file of a mod keeps the others.

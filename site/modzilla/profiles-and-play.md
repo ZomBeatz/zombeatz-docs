@@ -10,6 +10,16 @@ A **profile** is a set of mods for one game, in load order: later mods win when 
 
 **Play** puts the profile's mods into the game's mod folder (Data for Skyrim and Fallout, Mods for Stardew Valley…), takes the last profile's out, and starts the game. Mods are hard links from your library, so they take no extra space on the same drive. The game's own files that a mod replaces are kept in `.zoms-modzilla-backup` and put back with **Take mods out**. Only what changed moves, so switching profiles is quick.
 
+**Put mods in without starting** does the same without starting the game, and **Play without mods** takes them out and starts it.
+
+When the last check found problems that stop mods working, **Play** lists them first: **Show problems** takes you to them, and **Play anyway** starts the game as it is.
+
+## The rest of a profile
+
+**More** has everything else a profile can do: duplicate it, compare it with another, its history, plugin sorting, save snapshots, mod settings, Find a problem mod, Ask AI, share codes, mod packs and deleting it.
+
+**Profile settings** has its switches: **Handle requirements**, **New downloads go here** and **Own saves**.
+
 ## The conflict check
 
 It runs by itself whenever a profile changes:
