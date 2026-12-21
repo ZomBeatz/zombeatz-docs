@@ -1,4 +1,5 @@
 ---
+title: "Zom's Modzilla: Linux and Steam Deck mod manager"
 description: "Zom's Modzilla is a free mod manager for Linux and the Steam Deck: Nexus Mods and Thunderstore, collections, profiles per game with a conflict check, troubleshooting, and Play."
 next:
   text: Quick start

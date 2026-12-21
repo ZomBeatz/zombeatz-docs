@@ -28,7 +28,7 @@ The demo runs in your browser with made-up boards. Nothing to install, no sign-u
 - **Coming from Trello or Microsoft Planner?** See how Zomello works as a [free, offline Trello alternative](https://zombeatzmedia.com/zomello/trello-alternative/) and a [Microsoft Planner alternative with no account](https://zombeatzmedia.com/zomello/microsoft-planner-alternative/), then [bring your boards over](./import).
 - **Your situation, step by step:** [Set-up scenarios](./scenarios/) (just a phone, computer and phone, a family, a team, switching from Trello…).
 - **Want everything?** The [advanced features](./cards-in-depth) cover every option.
-- **Want to help?** [Join the Zomello beta](./help-test) and test it on your phone or tablet before Zomello reaches the app stores.
+- **Want to help?** [Join the Zomello beta](./help-test) and test it on your phone or tablet before it reaches Google Play, and try new versions first.
 
 ## What you can do
 

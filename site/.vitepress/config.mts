@@ -36,7 +36,9 @@ export default defineConfig({
     if (pageData.isNotFound || pageData.relativePath === "404.md") return [["meta", { name: "robots", content: "noindex" }]];
     const path = pageData.relativePath.replace(/(^|\/)index\.md$/, "$1").replace(/\.md$/, "");
     const url = siteUrl + path;
-    const image = siteUrl + "img/zomello/board.png";
+    // Link preview picture: each guide shows its own app.
+    const previews: Record<string, string> = { harm: "img/harm/home.png", modzilla: "img/modzilla/library.png" };
+    const image = siteUrl + (previews[pageData.relativePath.split("/")[0]] ?? "img/zomello/board.png");
     return [
       ["link", { rel: "canonical", href: url }],
       ["meta", { property: "og:type", content: "website" }],

@@ -1,5 +1,6 @@
 ---
 layout: home
+title: "Guides for Zomello, Zom's HaRM and Zom's Modzilla"
 
 description: "Guides for every ZomBeatz Media tool: Zomello, the planner that stays on your own computer; Zom's Modzilla, the mod manager for Linux; and Zom's HaRM, the hardware and rack manager. Step by step, with pictures."
 

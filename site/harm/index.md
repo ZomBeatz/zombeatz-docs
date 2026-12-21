@@ -1,4 +1,5 @@
 ---
+title: "Zom's HaRM: free home lab hardware manager"
 description: "Zom's HaRM is a free hardware and rack manager for your home lab: where every device lives, what's inside it, how it's networked and how to log in."
 next:
   text: Quick start

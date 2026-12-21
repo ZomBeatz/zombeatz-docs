@@ -1,11 +1,11 @@
 ---
-description: "Help test Zomello before it reaches the app stores. Free, takes a few minutes a day for two weeks, and you get the app first."
+description: "Help test Zomello on Android before it reaches Google Play, and try new versions first. Free, takes a few minutes a day for two weeks, and you get the app first."
 ---
 # Help test Zomello
 
 Zomello is a free planner for boards, lists and cards, with a calendar, reminders and a My Day page. It keeps your boards on your own devices: no account, no ads, no tracking.
 
-Before it goes live in Google Play and the App Store, we're looking for a small group of people to try it on their own phones and tablets and tell us what works and what doesn't.
+Zomello is already on the App Store. Before it goes live in Google Play, and before each new version ships, we're looking for a small group of people to try it on their own phones and tablets and tell us what works and what doesn't.
 
 <a class="zb-cta" href="https://forms.gle/q9XuPyY55MmLki9BA">Sign up to test</a>
 

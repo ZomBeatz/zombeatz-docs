@@ -1,8 +1,9 @@
 /* VitePress, dressed in the ZomBeatz design tokens (design/tokens.css). VitePress switches themes
    with a .dark class, so the light and dark values are set here directly (same values as the tokens). */
 :root {
-  --vp-c-brand-1: var(--zb-blue);
-  --vp-c-brand-2: #1f6fab;
+  /* Text links use the darker brand blue: #2580c3 is just under the 4.5:1 contrast minimum on white. */
+  --vp-c-brand-1: #1f6fab;
+  --vp-c-brand-2: #185a8c;
   --vp-c-brand-3: var(--zb-blue);
   --vp-c-brand-soft: color-mix(in srgb, var(--zb-blue) 14%, transparent);
   --vp-c-bg: #ffffff;
