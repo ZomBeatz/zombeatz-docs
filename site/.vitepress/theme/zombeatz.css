@@ -63,3 +63,6 @@
   width: 220px; max-width: calc(50% - 6px);
   border: 1px solid var(--vp-c-divider); border-radius: var(--zb-radius-lg);
 }
+
+/* Support heart in the top bar's links: the brand orange, so it reads as the one to tap for tips. */
+.VPSocialLinks .VPSocialLink > svg.zb-heart { fill: var(--zb-orange); }
