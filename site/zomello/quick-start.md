@@ -38,7 +38,7 @@ You can change these later in **Settings > People** and **Settings > Appearance*
 
 Lost at any point? **Help** at the bottom of the menu shows the welcome tour again and links back to this guide.
 
-![Zomello's main window](/img/zomello/board.png)
+![Zomello's main window](/img/zomello/board.webp)
 
 - **The menu (left side):** Home, My Tasks, your boards (grouped in sections), the focus timer, Archive, Settings and Help. On a phone, tap the **menu button** (three lines, top left) to open it.
 - **The board (middle):** buckets side by side, cards inside them.

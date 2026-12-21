@@ -6,7 +6,7 @@ description: "Save a command once and send it to a device over SSH with one clic
 
 An action is a command you save once and send to a device over SSH with one click: quieting a server's fans after a reboot, updating a Proxmox host, powering a server on through its iDRAC. Open **Actions** in the sidebar (under Network) to follow along. New in version 0.3.2.
 
-![The Actions page with four saved actions and the examples to start from](/img/harm/actions.png)
+![The Actions page with four saved actions and the examples to start from](/img/harm/actions.webp)
 
 For a one-off command, **⌨ Run on machines** at the top runs it on as many machines as you tick and shows each one's output ([A command on many machines](./connect#a-command-on-many-machines)). When it's one you'll want again, **⚡ Save as action…** there turns it into an action on each of those machines.
 
@@ -16,7 +16,7 @@ For a one-off command, **⌨ Run on machines** at the top runs it on as many mac
 2. Pick **Start from an example**, or fill in the form yourself.
 3. Check the commands, then press **Save**.
 
-![The new action form, filled in from the iLO fan example](/img/harm/action-form.png)
+![The new action form, filled in from the iLO fan example](/img/harm/action-form.webp)
 
 | Field | What it does |
 |---|---|

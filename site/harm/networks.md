@@ -12,11 +12,11 @@ Record your subnets and VLANs, which device has which address, what each runs, a
 
 **Networks & IPs** lists your networks: name, VLAN, subnet, gateway, DHCP pool, DNS and domain.
 
-![Networks & IPs](/img/harm/networks.png)
+![Networks & IPs](/img/harm/networks.webp)
 
 Open one for its IP map: how full it is, every address in use and by what, addresses used twice (a conflict), static addresses inside the DHCP pool, and the next free addresses. Tap a free address to give it to a device.
 
-![A network's IP map](/img/harm/network-ip-map.png)
+![A network's IP map](/img/harm/network-ip-map.webp)
 
 Interfaces join the right network automatically from their IP address.
 
@@ -24,7 +24,7 @@ Interfaces join the right network automatically from their IP address.
 
 A device's **Network** tab lists its interfaces: name, kind (Ethernet, SFP+, Wi‑Fi, IPMI / BMC…), IP and subnet (`10.0.0.5/24` works), IPv6, assignment (static, DHCP reservation, DHCP), gateway, DNS, MAC (any format, tidied automatically), speed, MTU, PoE, link state, VLANs (access, or trunk with native and tagged), the bond or bridge it belongs to, and Wi‑Fi network.
 
-![A device's Network tab](/img/harm/device-network.png)
+![A device's Network tab](/img/harm/device-network.webp)
 
 One interface per device can be the **main address**, used for quick links and logins. See [Devices](./devices#the-main-address).
 

@@ -8,14 +8,14 @@ AI Assist turns photos of your hardware into inventory: an AI identifies each it
 
 Open it from **+ New > AI Assist: photos to inventory**, **Spare Parts > AI Assist**, or **AI Assist here** on a location or rack page (then everything goes there).
 
-![AI Assist, with the AI's results ready to add](/img/harm/ai-assist.png)
+![AI Assist, with the AI's results ready to add](/img/harm/ai-assist.webp)
 
 ::: tip On a phone
 Open AI Assist where the hardware is (**+ New > AI Assist**, or **AI Assist here** on a location) and take the photos right there.
 
 <div class="phone-shots">
 
-![AI Assist on a phone](/img/harm/phone-ai-assist.png)
+![AI Assist on a phone](/img/harm/phone-ai-assist.webp)
 
 </div>
 :::

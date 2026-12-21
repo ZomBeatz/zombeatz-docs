@@ -5,7 +5,7 @@ description: "A card is one task. Click it to open it; everything saves as you t
 
 A card is one task. Click it to open it; everything saves as you type, and **Esc** (or clicking outside) closes it.
 
-![An open card](/img/zomello/card.png)
+![An open card](/img/zomello/card.webp)
 
 ## On the board
 
@@ -14,7 +14,7 @@ A card is one task. Click it to open it; everything saves as you type, and **Esc
 - **Complete:** click the circle next to its title.
 - **Right-click** (press and hold on a phone) for the card menu: progress, **Add to My Day**, priority, labels, people, due date, repeat, reminders, timers, move (to a bucket, a board, or [another device](./moving-boards#moving-cards)), link, copy, template, archive and delete.
 
-![The card menu](/img/zomello/card-menu.png)
+![The card menu](/img/zomello/card-menu.webp)
 
 ## The main parts of a card
 

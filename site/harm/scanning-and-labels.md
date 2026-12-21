@@ -24,9 +24,9 @@ Fields like **Serial number**, **Part number**, **Model**, **MAC address** and *
 
 <div class="phone-shots">
 
-![The + New menu on a phone](/img/harm/phone-new-menu.png)
-![A part form with camera buttons](/img/harm/phone-part-form.png)
-![The label scanner](/img/harm/phone-scanner.png)
+![The + New menu on a phone](/img/harm/phone-new-menu.webp)
+![A part form with camera buttons](/img/harm/phone-part-form.webp)
+![The label scanner](/img/harm/phone-scanner.webp)
 
 </div>
 

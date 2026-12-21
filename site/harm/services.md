@@ -6,7 +6,7 @@ description: "Every web page and port on your devices as cards or a list in Zom'
 
 **Services** (in the sidebar) shows every service on your devices (Proxmox's page, Plex, a NAS, Pi-hole, SSH) as cards or a list, with whether each one answers. It's a start page for your home lab: star the ones you use most, sort them into lists, and give each card its own buttons. New in version 0.3.2.
 
-![The Services page as cards, with favorites, lists and colors](/img/harm/services.png)
+![The Services page as cards, with favorites, lists and colors](/img/harm/services.webp)
 
 Services come from each device's **Network** tab, **+ New** on this page, or [Discover](./discover). The [online checks](./status) check each one every few minutes.
 

@@ -6,7 +6,7 @@ description: "A mission is one customer's kind of work; a season is one stretch 
 
 A **mission** is one customer's kind of work, like "Interior Fire Service". A **season** is one stretch of dates it flies. Go to **Missions** and tap one to open it.
 
-![A mission's seasons, each with how well it's crewed and its status](/img/mrp/mission.png)
+![A mission's seasons, each with how well it's crewed and its status](/img/mrp/mission.webp)
 
 ## Missions keep what stays the same
 
@@ -26,7 +26,7 @@ Names don't need a year: that's what seasons are for. Each mission's color and p
 
 Open a season from the mission's **Seasons** tab, or tap its bar on the [Schedule](./schedule).
 
-![A season's Details tab](/img/mrp/season.png)
+![A season's Details tab](/img/mrp/season.webp)
 
 On **Details**:
 

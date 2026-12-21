@@ -36,7 +36,8 @@ export default defineConfig({
     if (pageData.isNotFound || pageData.relativePath === "404.md") return [["meta", { name: "robots", content: "noindex" }]];
     const path = pageData.relativePath.replace(/(^|\/)index\.md$/, "$1").replace(/\.md$/, "");
     const url = siteUrl + path;
-    // Link preview picture: each guide shows its own app.
+    // Link preview picture: each guide shows its own app. These stay PNG (the guides use WebP), since some
+    // apps that show link previews don't read WebP.
     const previews: Record<string, string> = { harm: "img/harm/home.png", modzilla: "img/modzilla/library.png" };
     const image = siteUrl + (previews[pageData.relativePath.split("/")[0]] ?? "img/zomello/board.png");
     return [

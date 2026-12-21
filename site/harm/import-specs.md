@@ -8,7 +8,7 @@ Import specs reads a machine's hardware (hostname, OS, model, serial, CPU, memor
 
 Open the device, then **⋯ > Import specs…**. Pick one of three ways:
 
-![Import specs](/img/harm/import-specs.png)
+![Import specs](/img/harm/import-specs.webp)
 
 ## Over SSH
 

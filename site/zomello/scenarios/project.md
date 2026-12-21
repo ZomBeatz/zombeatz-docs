@@ -15,6 +15,6 @@ Plan something with stages and dates: a website, a move, an event.
 7. **Watch the plan:** the **Timeline** shows what overlaps; **Charts** show progress and what's late; **Filter > Due: Next 7 days** shows what's coming.
 8. **Track time** on cards with the timer, and set an **estimate**; Charts compare them.
 
-![The Timeline](/img/zomello/timeline.png)
+![The Timeline](/img/zomello/timeline.webp)
 
 When it's done: **⋯ > New board with this layout** reuses the setup for the next project, and **Archive** puts this one away.

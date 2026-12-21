@@ -6,7 +6,7 @@ description: "Every setting in Zom's MRP, in the same groups and order as the ap
 
 Every setting, in the same order as **Settings** in the app.
 
-![The Settings page](/img/mrp/settings.png)
+![The Settings page](/img/mrp/settings.webp)
 
 ## Server (server only)
 

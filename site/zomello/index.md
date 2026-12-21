@@ -9,7 +9,7 @@ description: "Zomello is your planner, on your own computer: free, open source k
 
 **Your planner, on your own computer.** Zomello is a free, open source kanban planner with a calendar, timeline, charts, auto-assign, and sharing with the people at home. Boards hold buckets (columns) of cards you drag along as work moves, each with dates, checklists, files and comments. It runs on Windows, Linux, Android, iPhone and iPad, keeps your boards on your own devices, and has no ads, no tracking and no account.
 
-![A Zomello board](/img/zomello/board.png)
+![A Zomello board](/img/zomello/board.webp)
 
 <div class="zb-ctas">
 <a class="zb-cta" href="https://zombeatz.github.io/Zomello/" target="_blank" rel="noopener">Try the live demo</a>

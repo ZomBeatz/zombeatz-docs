@@ -6,7 +6,7 @@ description: "The uptime report shows how much of the last day, week or month ea
 
 The uptime report shows how much of the last day, week or month each device and service answered, worst first. Open **Status** and press **📊 Uptime** to follow along. New in version 0.3.2.
 
-![The uptime report: Alex's desktop and pve2 at the top with their outages, the rest at 100%](/img/harm/uptime.png)
+![The uptime report: Alex's desktop and pve2 at the top with their outages, the rest at 100%](/img/harm/uptime.webp)
 
 ## Reading it
 

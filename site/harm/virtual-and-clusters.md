@@ -16,13 +16,13 @@ On the form, choose type **Virtual Machine** or **Container**; the VM fields app
 
 ## A host's VMs tab
 
-![A host's VMs tab](/img/harm/device-vms.png)
+![A host's VMs tab](/img/harm/device-vms.webp)
 
 It lists the host's guests with their size, address and status, and how much of the host they claim: vCPUs against the host's CPU threads, and memory against its installed memory. Over 100% means the host is overcommitted, which is common for CPU and risky for memory. Add the host's CPUs and memory on its **Hardware** tab so HaRM can compare.
 
 ## Virtual & Clusters
 
-![Virtual & Clusters](/img/harm/virtual.png)
+![Virtual & Clusters](/img/harm/virtual.webp)
 
 One page with your clusters, your hosts (with guest counts and resources claimed), and every VM and container, filterable.
 
@@ -30,7 +30,7 @@ One page with your clusters, your hosts (with guest counts and resources claimed
 
 A cluster groups hosts: Proxmox VE, Kubernetes, VMware vSphere, Hyper-V, XCP-ng, Docker Swarm, Nomad, Ceph, TrueNAS or other.
 
-![A cluster page](/img/harm/cluster.png)
+![A cluster page](/img/harm/cluster.webp)
 
 A cluster's page shows its nodes, every guest on them, combined cores, memory and storage, how much the guests claim, and its own notes. **+ Add node** adds an existing device or a new one. You can also set a host's cluster on its form under **More details**.
 

@@ -10,7 +10,7 @@ Keep track of every drive, memory stick, card and cable: on the shelf or inside 
 
 **Spare Parts** lists everything, with tabs for **Spares in stock**, **Installed**, **RMA / faulty / reserved** and **All**. The line above the list totals the drives you're looking at.
 
-![Spare parts](/img/harm/parts.png)
+![Spare parts](/img/harm/parts.webp)
 
 Add a part with **Add part** or **+ New > Spare part**. Pick the category first; the form then offers the usual sizes and connections (4 TB, SATA, 3.5", DDR4 RDIMM…). Sizes are tidied automatically: "4tb" becomes "4 TB".
 
@@ -24,15 +24,15 @@ Sort the spares bin with your phone in hand: **+ Add part** has camera buttons o
 
 <div class="phone-shots">
 
-![Spare parts on a phone](/img/harm/phone-parts.png)
-![Adding a part on a phone](/img/harm/phone-part-form.png)
+![Spare parts on a phone](/img/harm/phone-parts.webp)
+![Adding a part on a phone](/img/harm/phone-part-form.webp)
 
 </div>
 :::
 
 ## Inside a device: the Hardware tab
 
-![The Hardware tab: processors, memory, storage and drive bays](/img/harm/device-hardware.png)
+![The Hardware tab: processors, memory, storage and drive bays](/img/harm/device-hardware.webp)
 
 - **Processors:** **Add CPU** picks from the library (common server CPUs like Opteron, Xeon and EPYC are built in), so HaRM knows the cores and threads: *2 × Xeon E5-2680 v4 = 28 cores / 56 threads*.
 - **Memory:** sticks grouped by size and type with a total, and **Slots** for how many the board has.

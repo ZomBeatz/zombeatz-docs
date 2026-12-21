@@ -13,7 +13,7 @@ HaRM can scan the networks you pick now and then, and tell you about any device 
 3. Tick **Watch for new devices**, and tick the networks to watch.
 4. Press **Save**. HaRM runs the first scan straight away.
 
-![The watch settings with the home LAN ticked and the guest Wi-Fi left out](/img/harm/new-devices-settings.png)
+![The watch settings with the home LAN ticked and the guest Wi-Fi left out](/img/harm/new-devices-settings.webp)
 
 | Option | What it does |
 |---|---|
@@ -40,7 +40,7 @@ The first scan after turning the watch on, or after changing the networks, only 
 
 New devices show at the top of the [Status](./status) page under **New on the network**, with their address, name (when the network gives one), MAC address, network and when they were first seen. **Home** says how many are waiting.
 
-![New on the network, with two devices to add or ignore](/img/harm/new-devices.png)
+![New on the network, with two devices to add or ignore](/img/harm/new-devices.webp)
 
 - **+ Add…** opens a new device with its name filled in. Save it, and HaRM adds its address and MAC on the **Network** tab and opens its page.
 - **Ignore** takes it off the list for good. A device ignored here doesn't come back, even when it leaves and returns.

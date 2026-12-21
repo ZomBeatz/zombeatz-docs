@@ -12,7 +12,7 @@ next:
 
 There's no account of its own and no tracking. Your Nexus Mods API key stays on your computer.
 
-![The Profiles page: a profile's mods, its problems, and Play](/img/modzilla/profiles.png)
+![The Profiles page: a profile's mods, its problems, and Play](/img/modzilla/profiles.webp)
 
 <div class="zb-ctas">
 <a class="zb-cta" href="https://github.com/ZomBeatz/zoms-modzilla/releases/latest" target="_blank" rel="noopener">Download</a>

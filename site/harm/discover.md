@@ -10,7 +10,7 @@ Discover brings what's on your network into HaRM. Pick the source that fits your
 
 Works with almost every router and DHCP server. Copy its list of connected devices or DHCP leases (the whole table is fine) and paste it into **Discover > Any router**, then **Read list**. HaRM picks out each device's IP, MAC address and name.
 
-![A pasted client list, read into devices](/img/harm/discover-router.png)
+![A pasted client list, read into devices](/img/harm/discover-router.webp)
 
 Where to find the list:
 
@@ -37,7 +37,7 @@ For UniFi OS consoles (UDM, UCG, UDR, UXG, Cloud Key Gen2 and later) with UniFi 
 
 You get your UniFi gear, current clients with their switch port or Wi‑Fi network, reserved (fixed-IP) clients even when they're offline, and your networks and VLANs. Older self-hosted UniFi Network Server has no API keys: use **Any router** with its client list instead.
 
-![Discover > UniFi](/img/harm/discover-unifi.png)
+![Discover > UniFi](/img/harm/discover-unifi.webp)
 
 ## Proxmox
 
@@ -49,7 +49,7 @@ Imports your cluster, its nodes, and every virtual machine and container with it
 4. In HaRM, **Discover > Proxmox**: enter any node's address (`https://192.168.1.20:8006`), the token ID (`root@pam!harm`) and the secret, then **Read Proxmox**.
 5. Choose for each node: link it to a device you already have, or add it as a new host. Untick any VM you don't want, pick where new hosts go, then **Import**.
 
-![Discover > Proxmox](/img/harm/discover-proxmox.png)
+![Discover > Proxmox](/img/harm/discover-proxmox.webp)
 
 Running it again later updates VM sizes and states and adds new ones, without duplicates. See [Virtual machines and clusters](./virtual-and-clusters).
 

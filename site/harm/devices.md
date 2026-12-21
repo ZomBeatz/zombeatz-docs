@@ -14,7 +14,7 @@ Faster ways: [Import specs](./import-specs) fills in hardware from the machine i
 
 ## The devices list
 
-![The devices list](/img/harm/devices.png)
+![The devices list](/img/harm/devices.webp)
 
 - The line at the top totals what you're looking at: devices, cores, memory, raw storage, open issues.
 - Filter by text and status; **Filters** adds type, location, holder, hooked up, and physical or virtual.
@@ -25,7 +25,7 @@ Faster ways: [Import specs](./import-specs) fills in hardware from the machine i
 
 ## The device page
 
-![A device page](/img/harm/device.png)
+![A device page](/img/harm/device.webp)
 
 The top row is a summary: whether it's **Online** or **Offline** (tap to check again), where it is, its cluster, its **main address** (tap to copy, or open the list of all its addresses), the management page, up to three logins to open in one tap, and open tasks.
 
@@ -45,8 +45,8 @@ The device page fits the screen, with its tabs in a row you can swipe. The **Net
 
 <div class="phone-shots">
 
-![A device on a phone](/img/harm/phone-device.png)
-![A device's network ports on a phone](/img/harm/phone-device-network.png)
+![A device on a phone](/img/harm/phone-device.webp)
+![A device's network ports on a phone](/img/harm/phone-device-network.webp)
 
 </div>
 :::
@@ -55,7 +55,7 @@ The device page fits the screen, with its tabs in a row you can swipe. The **Net
 
 When a device has several IPs (the operating system and an iDRAC, for example), HaRM uses its **main address** for the summary, quick links, logins and lists. Management ports (iDRAC, iLO, IPMI, or interfaces named like "mgmt") are never picked automatically.
 
-![All of a device's addresses](/img/harm/device-ip-menu.png)
+![All of a device's addresses](/img/harm/device-ip-menu.webp)
 
 To choose, tap the address in the summary and pick **Main** next to the right one, or tick **Main address for this device** on the interface.
 
@@ -63,7 +63,7 @@ To choose, tap the address in the summary and pick **Main** next to the right on
 
 The **⋯** button holds the less common actions: **Import specs…**, **Check if it’s online**, **Wake up (Wake-on-LAN)** (when it has a MAC address), **New action…**, **Add note or task**, **Export / PDF / sell sheet**, **Print label…**, **Clone…** (a new device like this one, with the next number: *R515 #2* becomes *R515 #3*) and **Delete**.
 
-![The ⋯ menu](/img/harm/device-menu.png)
+![The ⋯ menu](/img/harm/device-menu.webp)
 
 Deleting a device removes its interfaces, services, slots and cables, and its virtual machines stay (just without a host). If it has parts inside, HaRM asks: **parts to Spare Parts** (where the device was), or **delete it and its parts** (for a device that was added by mistake or is gone for good).
 

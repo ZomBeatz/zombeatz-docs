@@ -6,7 +6,7 @@ description: "Zom's Modzilla on the Steam Deck: Game Mode, the controller, typin
 
 Zom's Modzilla is made to work in Game Mode with the controller, after a few minutes of setup in Desktop Mode.
 
-![Deck mode: bigger buttons and the controller's hints at the bottom](/img/modzilla/deck-mode.png)
+![Deck mode: bigger buttons and the controller's hints at the bottom](/img/modzilla/deck-mode.webp)
 
 ## Set it up
 
@@ -33,7 +33,7 @@ For the back buttons and the trackpads, press the controller button on Zom's Mod
 
 Choosing a text box with **A**, or tapping it, opens Steam's keyboard (**STEAM + X** opens it any time). For a long download link, use **Send from your phone** (**F4**, or Help › Typing in Game Mode): scan the QR code, and paste a Mod manager download link, or a mod's or collection's address, on your phone. The page only works while that dialog is open, only on your home network, and never takes your API key.
 
-![Send from your phone](/img/modzilla/phone.png)
+![Send from your phone](/img/modzilla/phone.webp)
 
 ## Script extenders (SKSE, F4SE…)
 

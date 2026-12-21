@@ -58,7 +58,7 @@ Bringing in a long list? Use **Settings > Your data > Import from Excel or CSVâ€
 4. On **Training**, tap the courses its crew need. On **Crew**, tap the people who usually work it.
 5. Press **Add mission**.
 
-![A season's details: status, dates and its aircraft](/img/mrp/season.png)
+![A season's details: status, dates and its aircraft](/img/mrp/season.webp)
 
 ## 7. Fill the schedule
 
@@ -68,7 +68,7 @@ Bringing in a long list? Use **Settings > Your data > Import from Excel or CSVâ€
 
 Days nobody can cover stay open, so you see them. Not sure how many pilots you need? **Work out the crew** opens the [Crew planner](./crew-planner) for this season.
 
-![A season's Pilots tab after Fill the schedule](/img/mrp/season-pilots.png)
+![A season's Pilots tab after Fill the schedule](/img/mrp/season-pilots.webp)
 
 ## 8. Check the Overview
 

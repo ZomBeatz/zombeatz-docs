@@ -6,7 +6,7 @@ description: "The Overview shows what's flying now and next, the fleet at a glan
 
 The **Overview** is where each day starts: what's flying, what's coming, and **Needs attention**, every problem Zom's MRP finds, worst first. Tap a problem to fix it.
 
-![The Overview with its tiles and the fleet for the next 30 days](/img/mrp/overview.png)
+![The Overview with its tiles and the fleet for the next 30 days](/img/mrp/overview.webp)
 
 ## The tiles
 

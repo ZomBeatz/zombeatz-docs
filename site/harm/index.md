@@ -12,7 +12,7 @@ next:
 
 It runs on your own computer or server, and your phone uses it over your Wi‑Fi. Nothing is sent to the internet unless you choose an online AI service.
 
-![HaRM's Home page with what needs attention and the open tasks](/img/harm/home.png)
+![HaRM's Home page with what needs attention and the open tasks](/img/harm/home.webp)
 
 <div class="zb-ctas">
 <a class="zb-cta" href="https://zombeatz.github.io/Zoms-HaRM/" target="_blank" rel="noopener">Try the live demo</a>

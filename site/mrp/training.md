@@ -6,7 +6,7 @@ description: "Training courses, set per mission: who's current, what runs out so
 
 Each mission sets the training its crew need, so people only need the courses of the missions they work or are booked on. The **Training** page shows where everyone stands.
 
-![The Training page](/img/mrp/training.png)
+![The Training page](/img/mrp/training.webp)
 
 ## Courses
 

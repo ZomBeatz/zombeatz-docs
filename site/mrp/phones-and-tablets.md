@@ -6,7 +6,7 @@ description: "Using Zom's MRP on a phone or tablet: the server's app in the brow
 
 Zom's MRP is laid out for small screens. Open your team's [server](./server) in the phone's browser and sign in, or try the [live demo](https://zombeatz.github.io/Zoms_MRP/) on the phone.
 
-![The Overview and the menu on a phone](/img/mrp/phone-menu.png)
+![The Overview and the menu on a phone](/img/mrp/phone-menu.webp)
 
 ## Getting around
 
@@ -18,13 +18,13 @@ Zom's MRP is laid out for small screens. Open your team's [server](./server) in 
 
 Charts are wider than a phone. Swipe sideways to move through time, and pinch to zoom.
 
-![The Fleet page on a phone](/img/mrp/phone-fleet.png)
+![The Fleet page on a phone](/img/mrp/phone-fleet.webp)
 
 ## Forms
 
 Forms open full screen. Their tabs are along the top, **Save** and **Cancel** along the bottom. The back button closes a form without saving, and asks first if you've changed something.
 
-![A season's pilots on a phone](/img/mrp/phone-season.png)
+![A season's pilots on a phone](/img/mrp/phone-season.webp)
 
 ## Tablets
 

@@ -11,7 +11,7 @@ next:
 
 It runs on Windows, macOS and Linux, or on your own server for a whole team. There's no account and no cloud: the plan stays on your computer or your server.
 
-![The Fleet page: every tail over time, with its missions, maintenance and free windows](/img/mrp/fleet.png)
+![The Fleet page: every tail over time, with its missions, maintenance and free windows](/img/mrp/fleet.webp)
 
 <div class="zb-ctas">
 <a class="zb-cta" href="https://zombeatz.github.io/Zoms_MRP/" target="_blank" rel="noopener">Try the live demo</a>

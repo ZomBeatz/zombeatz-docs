@@ -4,7 +4,7 @@
 //   2. Here:                      node scripts/modzilla-screenshots.mjs
 //
 // Needs Chromium (or Chrome: set CHROME=/path/to/chrome) and ImageMagick's `magick` for resizing.
-// Writes site/public/img/modzilla/*.png. Run it again after a release so the pictures stay current.
+// Writes site/public/img/modzilla/*.webp. Run it again after a release so the pictures stay current.
 import { spawn, execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync, writeFileSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -60,6 +60,9 @@ async function shot(name, page, prep = "", { game = "frostrim", deck = false } =
   const file = join(OUT, `${name}.png`);
   writeFileSync(file, Buffer.from(result.data, "base64"));
   execFileSync("magick", [file, "-resize", "1600x", "-strip", file]);
+  // Saved as WebP (about 80% smaller, text still sharp). library.png stays a PNG too, for link previews (site/.vitepress/config.mts).
+  execFileSync("magick", [file, "-quality", "82", file.replace(/\.png$/, ".webp")]);
+  if (name !== "library") rmSync(file);
   console.log("saved", name);
 }
 

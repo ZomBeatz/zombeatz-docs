@@ -5,7 +5,7 @@ description: "Everything in Settings (bottom of the menu), section by section. T
 
 Everything in **Settings** (bottom of the menu), section by section. The buttons at the top jump to each section.
 
-![Settings](/img/zomello/settings.png)
+![Settings](/img/zomello/settings.webp)
 
 ## Appearance
 

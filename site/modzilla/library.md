@@ -6,7 +6,7 @@ description: "The Library in Zom's Modzilla: where mods are kept, unpacking, upd
 
 The **Library** page lists every mod you have, for the game picked in the sidebar (or every game).
 
-![The Library](/img/modzilla/library.png)
+![The Library](/img/modzilla/library.webp)
 
 ## Where mods are kept
 
@@ -44,7 +44,7 @@ Sort by name, newest or biggest, and see how much space each takes.
 
 **Look inside** shows a mod's files and where each goes in the game, which ones lose to a later mod in a profile, and its pictures and readmes.
 
-![Looking inside a mod](/img/modzilla/look-inside.png)
+![Looking inside a mod](/img/modzilla/look-inside.webp)
 
 ## Your own mod files
 

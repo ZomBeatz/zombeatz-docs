@@ -8,7 +8,7 @@ The **Crew planner** answers "how many pilots does this job take?": the fewest p
 
 The **One job** view plans a single job. **Several jobs** adds up the coming jobs against the pilots you have.
 
-![The Crew planner's answer: pilots needed, on duty each day, the rotation and why](/img/mrp/planner-answer.png)
+![The Crew planner's answer: pilots needed, on duty each day, the rotation and why](/img/mrp/planner-answer.webp)
 
 ## Putting in the job
 
@@ -92,7 +92,7 @@ When **The night pilot needs to be night qualified** is ticked, pick the course 
 
 ## Several jobs
 
-![Several jobs: the most pilots tied up at once, per type, against those rated](/img/mrp/planner-several.png)
+![Several jobs: the most pilots tied up at once, per type, against those rated](/img/mrp/planner-several.webp)
 
 **Several jobs** looks at the coming jobs together. Each job's pilots are worked out for its whole run, on its own rules, and added up day by day.
 

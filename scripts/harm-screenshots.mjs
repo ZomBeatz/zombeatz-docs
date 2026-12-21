@@ -7,7 +7,7 @@
 // The terminal, Files and the screen answer from the demo's pretend machines, so no real machine is needed.
 //
 // Needs Chromium (or Chrome: set CHROME=/path/to/chrome) and ImageMagick's `magick` for resizing.
-// Writes site/public/img/harm/*.png. Run it again after a release so the pictures stay current.
+// Writes site/public/img/harm/*.webp. Run it again after a release so the pictures stay current.
 import { spawn, execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync, writeFileSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -96,7 +96,13 @@ async function shot(name, hash, prep = "", { settle = 900, keys = "", flat = fal
   console.log("saved", name);
   return file;
 }
-const shrink = (file, width) => file && execFileSync("magick", [file, "-resize", `${width}x`, "-strip", file]);
+// Resize, then save as WebP (about 80% smaller than PNG, text still sharp) and drop the PNG. Except home.png, which stays a PNG too for link previews (site/.vitepress/config.mts).
+const shrink = (file, width) => {
+  if (!file) return;
+  execFileSync("magick", [file, "-resize", `${width}x`, "-strip", file]);
+  execFileSync("magick", [file, "-quality", "82", file.replace(/\.png$/, ".webp")]);
+  if (!/[\\/]home\.png$/.test(file)) rmSync(file);
+};
 
 const SAMPLE_LEASES = "1761900000 aa:bb:cc:10:00:21 192.168.10.121 Sams-iPhone *\n1761900000 aa:bb:cc:10:00:22 192.168.10.122 Jordans-Galaxy-S25 *\n1761900000 aa:bb:cc:10:00:23 192.168.10.123 LivingRoom-Roku *\n1761900000 aa:bb:cc:10:00:24 192.168.10.124 PS5-Console *\n1761900000 aa:bb:cc:10:00:25 192.168.10.125 Nest-Thermostat *";
 const SAMPLE_AI = JSON.stringify({ harm_ai: 1, summary: "A shelf of spare server parts.", items: [

@@ -5,7 +5,7 @@ description: "The Android, iPhone and iPad apps have everything the computer has
 
 The Android, iPhone and iPad apps have everything the computer has, arranged for touch.
 
-![Home on a phone](/img/zomello/phone-home.png){.phone}
+![Home on a phone](/img/zomello/phone-home.webp){.phone}
 
 ## Getting around
 
@@ -14,7 +14,7 @@ The Android, iPhone and iPad apps have everything the computer has, arranged for
 - **Search** (magnifier) and **Quick add** (**+**) are at the top right.
 - **Back:** the phone's back gesture or button closes windows and menus first, then goes back a page.
 
-![The menu, with a heading for each place](/img/zomello/phone-places-menu.png){.phone}
+![The menu, with a heading for each place](/img/zomello/phone-places-menu.webp){.phone}
 
 ## Touch gestures
 

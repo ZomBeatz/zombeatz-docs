@@ -14,7 +14,7 @@ HaRM uses HTTPS so your logins travel encrypted and your phone allows the camera
 
 In the desktop app, press **Phone setup**. (It shows once HaRM is running and shared on your network.)
 
-![Phone setup: a checklist that ticks itself off, and QR codes](/img/harm/phone-setup.png)
+![Phone setup: a checklist that ticks itself off, and QR codes](/img/harm/phone-setup.webp)
 
 - **QR codes**, so you never type an address: one downloads the certificate, the other opens HaRM.
 - **Steps for Android, Samsung Galaxy and iPhone / iPad**, chosen with the buttons.
@@ -24,7 +24,7 @@ In the desktop app, press **Phone setup**. (It shows once HaRM is running and sh
 
 In HaRM go to **Settings > Phones & tablets > How to connect a phone…**. It shows the same two QR codes and the steps for each phone.
 
-![The phone steps in HaRM](/img/harm/phone-app-help.png)
+![The phone steps in HaRM](/img/harm/phone-app-help.webp)
 
 ## Android (Pixel and most phones)
 
@@ -43,11 +43,11 @@ iPhones and iPads need a few more taps (installing a profile and turning on full
 
 ## On the phone
 
-![HaRM on a phone](/img/harm/phone-home.png)
+![HaRM on a phone](/img/harm/phone-home.webp)
 
 - A bottom bar with **Home**, **Devices**, **Racks**, **Tasks** and **More** (the full menu).
 
-  ![The full menu on a phone](/img/harm/phone-menu.png)
+  ![The full menu on a phone](/img/harm/phone-menu.webp)
 
 - Press and hold the HaRM icon on the home screen for **Scan**, **Devices** and **Tasks** shortcuts.
 - On an iPad, HaRM shows the full sidebar like a computer: [iPhone and iPad](./iphone-ipad#on-an-ipad).
@@ -64,8 +64,8 @@ You're behind a server with a cable in your hand. Search finds it by name, IP, s
 
 <div class="phone-shots">
 
-![Search on a phone](/img/harm/phone-search.png)
-![A device's network ports on a phone](/img/harm/phone-device-network.png)
+![Search on a phone](/img/harm/phone-search.webp)
+![A device's network ports on a phone](/img/harm/phone-device-network.webp)
 
 </div>
 
@@ -77,7 +77,7 @@ You're on a crash cart and need the iDRAC or switch password. On the device's **
 
 <div class="phone-shots">
 
-![A login's Open window on a phone](/img/harm/phone-login-open.png)
+![A login's Open window on a phone](/img/harm/phone-login-open.webp)
 
 </div>
 
@@ -87,9 +87,9 @@ A box of drives or RAM arrives, or you're sorting the spares bin. **+ New > New 
 
 <div class="phone-shots">
 
-![The + New menu on a phone](/img/harm/phone-new-menu.png)
-![Adding a part on a phone, with camera buttons](/img/harm/phone-part-form.png)
-![The label scanner](/img/harm/phone-scanner.png)
+![The + New menu on a phone](/img/harm/phone-new-menu.webp)
+![Adding a part on a phone, with camera buttons](/img/harm/phone-part-form.webp)
+![The label scanner](/img/harm/phone-scanner.webp)
 
 </div>
 
@@ -99,7 +99,7 @@ Too much to scan one by one? **AI Assist** takes photos of a shelf or a pile and
 
 <div class="phone-shots">
 
-![AI Assist on a phone](/img/harm/phone-ai-assist.png)
+![AI Assist on a phone](/img/harm/phone-ai-assist.webp)
 
 </div>
 
@@ -109,8 +109,8 @@ Open a location to see what's in each holder there and what still needs doing. *
 
 <div class="phone-shots">
 
-![A location on a phone](/img/harm/phone-location.png)
-![Spare parts on a phone](/img/harm/phone-parts.png)
+![A location on a phone](/img/harm/phone-location.webp)
+![Spare parts on a phone](/img/harm/phone-parts.webp)
 
 </div>
 
@@ -120,7 +120,7 @@ Tick off tasks as you finish them, and jot down what you did ("swapped PSU 2") o
 
 <div class="phone-shots">
 
-![Tasks on a phone](/img/harm/phone-tasks.png)
+![Tasks on a phone](/img/harm/phone-tasks.webp)
 
 </div>
 

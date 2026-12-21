@@ -6,7 +6,7 @@ description: "Keep your servers healthy with Zom's HaRM: disk space, drive healt
 
 HaRM can read each of your Linux machines over SSH, with a saved login, and tell you what needs attention: a disk filling up, a drive starting to fail, a degraded pool or RAID array, security updates waiting, a restart needed after an update, a backup that stopped coming. The **Maintenance** page gathers every machine in one place, with one-click updates and restarts. New in version 0.3.2.
 
-![The Maintenance page: problems, system updates, container updates with versions, and Proxmox VMs](/img/harm/maintenance.png)
+![The Maintenance page: problems, system updates, container updates with versions, and Proxmox VMs](/img/harm/maintenance.webp)
 
 ## Checking a machine
 
@@ -36,7 +36,7 @@ A RAID card shows its drives to the system as one big virtual drive: twelve 4 TB
 - **What it really is**: like "12 × 4 TB WD Red in RAID 6 (40 TB usable)".
 - **Don't warn about it**: for a volume that's meant to be full, like a small boot partition.
 
-![A server's Health tab: a 42 TB RAID virtual drive labelled as 12 × 4 TB in RAID 6](/img/harm/health.png)
+![A server's Health tab: a 42 TB RAID virtual drive labelled as 12 × 4 TB in RAID 6](/img/harm/health.webp)
 
 HaRM shows your words first and keeps reading the real values underneath ("42 TB as the system sees it"). Labels work on volumes, drives and ZFS pools.
 

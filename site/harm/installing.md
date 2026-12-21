@@ -40,7 +40,7 @@ Optional extras, from your package manager: `tesseract` reads printed text on la
 5. Create your **master password** (10 characters or more) and keep the **recovery code** it shows somewhere safe. Without your password or recovery code, saved logins can't be recovered.
 6. The **setup guide** takes you through places, holders, networks, devices, security and your phone. Every step can be skipped.
 
-![The setup guide](/img/harm/setup-guide.png)
+![The setup guide](/img/harm/setup-guide.webp)
 
 ## Where your data is
 
@@ -91,7 +91,7 @@ To remove the data too, delete the data folder above. Download a backup first if
 - The first visit downloads about 20 MB, so give it a few seconds.
 - Only downloading the parts library needs the internet (the demo already has it).
 
-![The demo's guided tour, on the rack page](/img/harm/demo-tour.png)
+![The demo's guided tour, on the rack page](/img/harm/demo-tour.webp)
 
 It works on phones too, so it's a quick way to see [what HaRM is like on a phone](./phones-and-tablets#when-to-grab-your-phone).
 

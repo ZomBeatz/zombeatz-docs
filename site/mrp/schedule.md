@@ -6,7 +6,7 @@ description: "The Schedule is the plan as a Gantt chart, by aircraft, by mission
 
 The **Schedule** is the whole plan as a Gantt chart. Pick **Aircraft**, **Missions** or **Crew** at the top to choose the rows, and a mission from the list to see only its work.
 
-![The Schedule's crew view, with open seats on top](/img/mrp/schedule.png)
+![The Schedule's crew view, with open seats on top](/img/mrp/schedule.webp)
 
 ## The three views
 

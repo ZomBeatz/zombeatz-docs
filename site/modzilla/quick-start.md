@@ -25,7 +25,7 @@ The app opens with a short checklist at the top:
 3. **Find your games.** Steam games are found by themselves (Heroic and Lutris too); add others by hand.
 4. **Get your first mod**, from **Browse** or the website.
 
-![The Library: every mod you have, by game](/img/modzilla/library.png)
+![The Library: every mod you have, by game](/img/modzilla/library.webp)
 
 ## 3. Make a profile and play
 

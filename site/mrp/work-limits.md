@@ -6,7 +6,7 @@ description: "The rules Zom's MRP keeps to: days on and off, duty days and rest,
 
 How long people may work, how much they must rest and how much pilots may fly. The checks, **Fill the schedule**, **Rebalance** and the **Crew planner** all follow them. Open **Settings > Hitches and days off** to follow along.
 
-![Settings, Hitches and days off](/img/mrp/settings-limits.png)
+![Settings, Hitches and days off](/img/mrp/settings-limits.webp)
 
 ## The rules for everyone
 

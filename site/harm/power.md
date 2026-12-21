@@ -6,7 +6,7 @@ description: "See how much power each UPS, PDU and rack is asked for, and get a 
 
 HaRM adds up what your devices draw and compares it with what each UPS or PDU can supply and what each rack's circuit allows. Open a rack (or a UPS) to follow along. New in version 0.3.2.
 
-![A rack's Power card: the rack at 33% of its circuit, and the UPS at 47%](/img/harm/rack-power.png)
+![A rack's Power card: the rack at 33% of its circuit, and the UPS at 47%](/img/harm/rack-power.webp)
 
 ## Setting it up
 

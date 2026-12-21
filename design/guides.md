@@ -164,7 +164,8 @@ These follow the deep-dive shape. They also need:
 ## Pictures
 
 - From the **demo data** only, dark theme for the main pictures, with light theme shown at least once per guide.
-- **Where they live:** `site/public/img/<product>/<name>.png`. Names describe the screen (`calendar-week.png`, `phone-menu.png`, `ipad-board.png`).
+- **Where they live:** `site/public/img/<product>/<name>.webp`. Names describe the screen (`calendar-week.webp`, `phone-menu.webp`, `ipad-board.webp`).
+- **Format:** WebP at quality 82, about 80% smaller than PNG with text still sharp. The screenshot scripts save WebP. Each guide's link preview picture also stays a PNG (`zomello/board.png`, `harm/home.png`, `modzilla/library.png`), since some apps don't show WebP previews.
 - **Sizes:** desktop 1600 px wide; phones 390 × 844 at 3×; iPad 1024 × 1366 at 2×. Crop to what the page is about.
 - **Alt text** says what the picture shows: "The card window with a checklist and a due date".
 - **Kept fresh by a script** (`scripts/<product>-screenshots.mjs`) that rebuilds every picture from the demo, so a picture never shows an old version of the app.

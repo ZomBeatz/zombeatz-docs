@@ -6,7 +6,7 @@ description: "Reports for any dates, PDF and Excel reports, a one-page week shee
 
 **Reports** shows fleet use, days per mission, how busy each person is and how much of the flying was fully crewed, for any dates, and turns it into pages to share.
 
-![The Reports page](/img/mrp/reports.png)
+![The Reports page](/img/mrp/reports.webp)
 
 ## Picking the period
 

@@ -6,7 +6,7 @@ description: "Home shows what needs your attention and your open tasks. Search f
 
 **Home** is where HaRM opens: what needs a look, your open tasks, and a few numbers. **Search** finds anything from any page.
 
-![Home](/img/harm/home.png)
+![Home](/img/harm/home.webp)
 
 ## Home
 
@@ -20,7 +20,7 @@ description: "Home shows what needs your attention and your open tasks. Search f
 
 Press <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on a Mac) or click the search box at the top, and type at least two letters: a name, IP, MAC, serial, part number, login name, note text, network or cluster.
 
-![Search results as you type](/img/harm/search.png)
+![Search results as you type](/img/harm/search.webp)
 
 On pages with a list (devices, parts, logins), <kbd>/</kbd> filters just that list instead. Every key: [Keyboard shortcuts](./keyboard).
 
@@ -29,7 +29,7 @@ Search sits at the top of every page, so it's the quickest way to find a device 
 
 <div class="phone-shots">
 
-![Search on a phone](/img/harm/phone-search.png)
+![Search on a phone](/img/harm/phone-search.webp)
 
 </div>
 :::
@@ -42,7 +42,7 @@ Search sits at the top of every page, so it's the quickest way to find a device 
 
 **+ New** (top right) adds anything: a device, spare part, login, network, rack or shelf, or location. It can also start from a photo: **New part from label**, **New device from label**, **AI Assist: photos to inventory**, or scan a HaRM QR label to open its device.
 
-![The + New menu](/img/harm/new-menu.png)
+![The + New menu](/img/harm/new-menu.webp)
 
 On a phone, the scan items at the top open the camera straight away.
 

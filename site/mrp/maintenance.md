@@ -6,7 +6,7 @@ description: "Maintenance jobs on a tail, with the maintainers on them, and insp
 
 **Maintenance** holds inspections and repairs on a tail, with the maintainers working them. **Inspections** plans them from each aircraft type's maintenance program.
 
-![The Maintenance page](/img/mrp/maintenance.png)
+![The Maintenance page](/img/mrp/maintenance.webp)
 
 ## Maintenance jobs
 
@@ -25,7 +25,7 @@ A grounding job makes the tail not free on the [Fleet](./fleet) page, and any mi
 
 ## Inspections
 
-![The Inspections page](/img/mrp/inspections.png)
+![The Inspections page](/img/mrp/inspections.webp)
 
 ### Programs
 
