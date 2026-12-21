@@ -4,6 +4,13 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.12
+
+- **An easier card on phones:** Bucket, Progress, Priority and the dates sit right under the title, so setting a due date no longer means scrolling past the description.
+- **Easier to read:** helper text is a darker grey, and text on the blue buttons in dark mode is dark.
+- **Better for screen readers and keyboards:** the card's boxes, checklist ticks, color swatches, complete circles and Settings rows say what they are, and dragging with the keyboard says which card moved and where.
+- **Small phone fixes:** the filter row wraps, the demo bar is shorter, Timeline opens on today, and long card names on Home show on two lines.
+
 ## 0.7.11
 
 - **Links open on phones:** on a Zomello Server's boards in the phone app, email, Discord, and links in comments and checklists open in the phone's browser or mail app again.
