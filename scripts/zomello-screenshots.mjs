@@ -106,8 +106,10 @@ await size(1440, 900, 2, false);
 for (const [name, hash, prep] of desktop.filter(wanted)) shrink(await shot(name, hash, prep), 1600);
 
 // Light theme, for the Appearance pages.
-await size(1440, 900, 2, false, false);
-shrink(await shot("board-light", `#/board/${HOME}`), 1600);
+if (wanted(["board-light"])) {
+  await size(1440, 900, 2, false, false);
+  shrink(await shot("board-light", `#/board/${HOME}`), 1600);
+}
 
 // ---- Phone-size pictures ----
 // Zomello tells phones apart by their browser name, so look like Chrome on Android (no keyboard hints).
@@ -134,8 +136,10 @@ const ipad = [
   ["ipad-card", `#/board/${WEB}`, `${store} st.openCard(${JSON.stringify(cardId("Homepage redesign"))});`],
 ];
 for (const [name, hash, prep] of ipad.filter(wanted)) shrink(await shot(name, hash, prep), 810);
-await size(1080, 810, 2, true);
-shrink(await shot("ipad-landscape", `#/board/${HOME}`, click(".view-tabs button", "Calendar")), 1080);
+if (wanted(["ipad-landscape"])) {
+  await size(1080, 810, 2, true);
+  shrink(await shot("ipad-landscape", `#/board/${HOME}`, click(".view-tabs button", "Calendar")), 1080);
+}
 
 ws.close();
 chrome.kill();
