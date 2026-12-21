@@ -40,7 +40,7 @@ Settings you change inside HaRM itself (appearance, the master password, 2FA, AI
 
 | Line in docker-compose.yml | What it does |
 |---|---|
-| `image: ghcr.io/zombeatz/zoms-harm:latest` | The image GitHub builds. Pin a version with `:0.3.2` instead of `:latest`. |
+| `image: ghcr.io/zombeatz/zoms-harm:latest` | The newest published release. Pin a version with `:0.3.6`, or use `:edge` for the newest code that isn't released yet. |
 | `ports: "8077:8077"` | The port on the server (left) and in the container (right). |
 | `ports: "8078-8087:8078-8087"` | The ports for [web pages through SSH](./connect#a-web-page-on-the-machine). Add this line if your `docker-compose.yml` is older than 0.3.3. |
 | `volumes: ./data:/data` | Where the data folder is on the server. |

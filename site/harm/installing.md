@@ -60,10 +60,20 @@ Older versions ran from a folder (with **Install HaRM.cmd** or `install.sh`) and
 
 ## Updating
 
-Download the newer installer and open it, the same way you installed HaRM. It replaces the app and keeps your data, settings and sign-ins.
+Tick **Settings > About > Check for new versions**. When a newer version is out, **Home** and **Settings > About** show **Update now**. New in version 0.3.6.
+
+| You installed | Update now |
+|---|---|
+| Windows, or the AppImage | Downloads the new version from GitHub, checks it, installs it and starts HaRM again. |
+| `.deb` or `.rpm` | Shows the one command to run, with a **Copy** button. |
+| Docker | Shows `docker compose pull && docker compose up -d`. |
+
+HaRM is away for about a minute, for phones too, and then you unlock it as usual. If the download doesn't match the release's checksum, or the new version doesn't start, HaRM says so and keeps the one you have. Your data, settings and sign-ins are kept, and HaRM first saves its database as `before-update.db` in the `backups` folder.
+
+To update by hand, or from a version before 0.3.6, download the newer installer and open it, the same way you installed HaRM:
 
 - **Windows:** the installer closes HaRM first if it's running.
-- **Linux:** open the new `.deb` or `.rpm` the same way. For the AppImage, replace the file.
+- **Linux:** open the new `.deb` or `.rpm` the same way. For the AppImage, replace the file. After **Update now** the AppImage keeps its old file name, so shortcuts still work.
 - Open HaRM. The first start of a new version upgrades the database by itself, and open browser tabs and the phone app show a **⟳ Reload** bar.
 
 What changed in each version: [What's new](./whats-new).

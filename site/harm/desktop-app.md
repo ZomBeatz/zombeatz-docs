@@ -13,7 +13,7 @@ The desktop app (the control panel) starts and stops HaRM, shows the addresses t
 - **Start**, **Stop** and **Restart** control the server. While it runs, the panel shows how long it's been up (for example *Up 3d 4h 17m 09s*), whether it uses HTTPS, and whether it's shared on your network.
 - **Open HaRM** opens it in your browser.
 - Closing the window keeps HaRM running in the **system tray**. Right-click the tray icon to open HaRM, start or stop it, or quit. Quitting asks whether to stop the server too.
-- Opening the app again brings the same window forward. After an update, a bar offers to reload the panel (the server keeps running).
+- Opening the app again brings the same window forward. After an update, a bar offers to reload the panel (the server keeps running). On Windows, [**Update now**](./installing#updating) restarts it for you.
 
 ![Before starting: only the settings that matter are shown](/img/harm/desktop-app-stopped.webp)
 

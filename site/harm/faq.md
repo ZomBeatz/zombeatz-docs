@@ -62,7 +62,7 @@ That appears for apps that aren't signed with a paid certificate yet. Click **Mo
 
 ## What's new, and how do I update?
 
-[What's new](./whats-new) lists every version. To update, open the newer installer; your data is kept. See [Installing and updating](./installing#updating).
+[What's new](./whats-new) lists every version. To update, press **Update now** when HaRM says a newer version is out, or open the newer installer. Your data is kept. See [Installing and updating](./installing#updating).
 
 ## How do I report a bug or suggest something?
 

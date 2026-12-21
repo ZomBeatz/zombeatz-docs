@@ -6,6 +6,18 @@ description: "What changed in each version of Zom's HaRM, newest first."
 
 What changed in each version of HaRM, newest first. It's the same list as [CHANGELOG.md](https://github.com/ZomBeatz/Zoms-HaRM/blob/main/CHANGELOG.md) on GitHub, and each version's [release page](https://github.com/ZomBeatz/Zoms-HaRM/releases) has its files. To update, see [Installing and updating](./installing#updating).
 
+## 0.3.6
+
+**Update HaRM from inside HaRM, and Docker's latest is always a release.**
+
+- **Update now:** on Windows and the Linux AppImage, HaRM downloads the new version, checks it, installs it and starts again, from Home or Settings > About.
+- **One command for the rest:** for a .deb, .rpm or Docker install, Update now shows the command to run, ready to copy.
+- **Docker:** `latest` is now always the newest published release, and unreleased code has its own tag, `edge`.
+- Fixed: a strip of the Skip to content link showed above the online demo's banner on every page.
+- Fixed: the installed Linux app now finds the trusted certificates on Fedora, openSUSE and Arch, which the new-version check needs.
+- **Before an update** HaRM saves a copy of its database as `before-update.db` in the backups folder.
+- **Quiet Windows installs** (winget too) close HaRM first and start it again afterwards if it was running.
+
 ## 0.3.5
 
 **Clearer names, easier to read, and a shorter list of what needs you.**
