@@ -110,7 +110,7 @@ Open a location to see what's in each holder there and what still needs doing. *
 <div class="phone-shots">
 
 ![A location on a phone](/img/harm/phone-location.webp)
-![Spare parts on a phone](/img/harm/phone-parts.webp)
+![Components on a phone](/img/harm/phone-parts.webp)
 
 </div>
 

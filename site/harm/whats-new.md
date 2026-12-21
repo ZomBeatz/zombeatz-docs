@@ -6,6 +6,21 @@ description: "What changed in each version of Zom's HaRM, newest first."
 
 What changed in each version of HaRM, newest first. It's the same list as [CHANGELOG.md](https://github.com/ZomBeatz/Zoms-HaRM/blob/main/CHANGELOG.md) on GitHub, and each version's [release page](https://github.com/ZomBeatz/Zoms-HaRM/releases) has its files. To update, see [Installing and updating](./installing#updating).
 
+## 0.3.5
+
+**Clearer names, easier to read, and a shorter list of what needs you.**
+
+- **Clearer names:** the menu says Vault (not Logins (Vault)) and Components (not Spare Parts), the same as everywhere else in HaRM.
+- **Easier to read:** grey text passes contrast in light and dark mode, and links inside it are underlined.
+- **Needs attention on Home:** it shows the 6 most urgent things with Show more, groups many of one kind into one row, and its "Look" pills no longer look like buttons.
+- **Failing drives show in the bay map:** the bay turns red with ⚠ Failing, and screen readers hear it too.
+- **Keyboard and screen readers:** a Skip to content link comes first, Tab stays inside an open dialog and focus goes back when it closes, and on/off buttons say which is on.
+- **The demo:** its banner no longer covers Search and + New, What to try ticks an item only when you do it, and the tour matches what the pages show.
+- **The login sheet** stays open while you use it, and **Keep it open 5 minutes** holds it longer.
+- **On a phone:** device tabs fade at the edge when there are more, small links are easier to tap, and the setup guide's diagram stacks.
+- **Smaller fixes:** rack views keep the device name, the first-run form has Show password, Run on machines shows the whole command, a part with no name says "Unnamed", the Containers tab counts containers, "← Back" no longer names the wrong page, and Settings shows a lock time set from outside the list.
+- Discord links use discord.zombeatzmedia.com, which opens the same ZomBeatz Discord.
+
 ## 0.3.4
 
 **Report bugs from the app, and an easier demo.**

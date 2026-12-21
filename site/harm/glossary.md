@@ -42,7 +42,7 @@ What HaRM's words mean, in alphabetical order. Each links to the page that expla
 | **U (rack unit)** | A rack's height unit, 1.75 in. A 2U server takes two ([Places and racks](./places-and-racks#the-rack-view)) |
 | **Uptime** | The share of the time a device or service answered HaRM's checks ([Uptime report](./uptime)) |
 | **VA and W** | A UPS's two ratings; HaRM uses watts (W), which is the lower one ([Power budget](./power)) |
-| **Vault** | Where saved logins are kept, encrypted (**Logins (Vault)** in the menu) ([Logins](./logins)) |
+| **Vault** | Where saved logins are kept, encrypted (**Vault** in the menu) ([Logins](./logins)) |
 | **VLAN** | A separate network on the same cables and switches, numbered (VLAN 20) ([Networks and cables](./networks)) |
 | **VM (virtual machine)** | A computer running inside a host, with its own vCPUs, memory and disk ([Virtual machines and clusters](./virtual-and-clusters)) |
 | **Wake-on-LAN** | A network packet that turns on a sleeping or soft-off computer; the **Wake** button sends it ([Status](./status#waking-a-device-up)) |

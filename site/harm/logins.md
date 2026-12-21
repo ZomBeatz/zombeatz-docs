@@ -8,7 +8,7 @@ HaRM keeps your logins encrypted and gets you into things faster: one tap opens 
 
 ## Saving a login
 
-Add one from a device's **Logins** tab, **+ New > Login**, or **Logins (Vault)**. A login has a label, kind (Web UI, SSH, IPMI / BMC, OS account, API key, Wi‑Fi password…), username, password, an optional 2FA secret, secret notes, an address, the device or service it belongs to, and when it was last changed. **Password generator** on the vault page makes a strong one.
+Add one from a device's **Logins** tab, **+ New > Login**, or **Vault**. A login has a label, kind (Web UI, SSH, IPMI / BMC, OS account, API key, Wi‑Fi password…), username, password, an optional 2FA secret, secret notes, an address, the device or service it belongs to, and when it was last changed. **Password generator** on the vault page makes a strong one.
 
 ![The vault](/img/harm/vault.webp)
 
@@ -37,7 +37,7 @@ The window closes by itself after 60 seconds. Every reveal is recorded in the au
 
 ## Bitwarden and Vaultwarden
 
-On **Logins (Vault)**, the **⋯** menu has:
+On **Vault**, the **⋯** menu has:
 
 - **Import from Bitwarden…**: in Bitwarden (or Vaultwarden) use **Tools > Export vault**, file format **.json** (not the encrypted one), then pick the file. HaRM lists each login with the device it seems to be for (by address, host name or name), before anything is saved. Untick any you don't want and change the device if it guessed wrong; logins HaRM already has start unticked. Cards, identities and secure notes stay in Bitwarden. Delete the export file afterwards: it holds every password in plain text.
 - **Export for Bitwarden…**: asks for your master password again, then saves every login in a file Bitwarden and Vaultwarden can import (**Tools > Import data**, format **Bitwarden (json)**), in a folder called HaRM. Import it, then delete it.

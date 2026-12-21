@@ -39,7 +39,7 @@ You see a preview first. Already-recorded serials and MAC addresses are unticked
 Fixed something and want to read the machine again? The preview also lists the device's parts that this scan **didn't** find:
 
 - **Add to what's there** (the default) keeps them.
-- **Replace with this scan** ticks them to be deleted, so the device ends up with exactly what the scan found. Deleted parts don't go to Spare Parts.
+- **Replace with this scan** ticks them to be deleted, so the device ends up with exactly what the scan found. Deleted parts don't go to Components.
 
 Only the kinds of parts the scan read are listed: if memory wasn't read (the Linux script without sudo), your memory stays. Network ports are never removed, because a scan can't see things like an iDRAC port.
 

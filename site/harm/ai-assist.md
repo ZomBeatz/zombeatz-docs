@@ -6,7 +6,7 @@ description: "Catalog a pile of hardware from photos with Zom's HaRM AI Assist: 
 
 AI Assist turns photos of your hardware into inventory: an AI identifies each item, reads its labels, looks up what it cost new and what it's worth now, and suggests next steps. You check everything before it's added.
 
-Open it from **+ New > AI Assist: photos to inventory**, **Spare Parts > AI Assist**, or **AI Assist here** on a location or rack page (then everything goes there).
+Open it from **+ New > AI Assist: photos to inventory**, **Components > AI Assist**, or **AI Assist here** on a location or rack page (then everything goes there).
 
 ![AI Assist, with the AI's results ready to add](/img/harm/ai-assist.webp)
 

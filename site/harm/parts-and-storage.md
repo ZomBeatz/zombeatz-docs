@@ -6,17 +6,17 @@ description: "Spare parts, installed parts, drive bays, RAID math, CPUs and memo
 
 Keep track of every drive, memory stick, card and cable: on the shelf or inside a device, and which spares fit where.
 
-## Spare parts
+## Components
 
-**Spare Parts** lists everything, with tabs for **Spares in stock**, **Installed**, **RMA / faulty / reserved** and **All**. The line above the list totals the drives you're looking at.
+**Components** lists everything, with tabs for **Spares in stock**, **Installed**, **RMA / faulty / reserved** and **All**. The line above the list totals the drives you're looking at.
 
-![Spare parts](/img/harm/parts.webp)
+![Components](/img/harm/parts.webp)
 
 Add a part with **Add part** or **+ New > Spare part**. Pick the category first; the form then offers the usual sizes and connections (4 TB, SATA, 3.5", DDR4 RDIMM…). Sizes are tidied automatically: "4tb" becomes "4 TB".
 
 - **Install** puts a spare into a device. If you have 4 and install 1, HaRM splits them: 1 installed, 3 still on the shelf.
 - **To spares** takes an installed part out and puts it on a shelf, in a holder you pick.
-- **Delete** (on a device's Hardware tab, or **Delete it instead** when moving to spares) removes a part that was added by mistake, by hand or by a scan, without putting it in Spare Parts. The message after it has **Undo**.
+- **Delete** (on a device's Hardware tab, or **Delete it instead** when moving to spares) removes a part that was added by mistake, by hand or by a scan, without putting it in Components. The message after it has **Undo**.
 - A part's **Fits** list shows which devices have a free slot for it.
 
 ::: tip On a phone
@@ -24,7 +24,7 @@ Sort the spares bin with your phone in hand: **+ Add part** has camera buttons o
 
 <div class="phone-shots">
 
-![Spare parts on a phone](/img/harm/phone-parts.webp)
+![Components on a phone](/img/harm/phone-parts.webp)
 ![Adding a part on a phone](/img/harm/phone-part-form.webp)
 
 </div>

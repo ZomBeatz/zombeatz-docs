@@ -83,6 +83,6 @@ Open a device's **Logins** tab and add its iDRAC, iLO, router or SSH login. Next
 
 - [Set-up scenarios](./scenarios/): your situation, from start to finish
 - [Devices](./devices): everything on a device page
-- [Spare parts](./parts-and-storage): what you have and what fits where
+- [Components](./parts-and-storage): what you have and what fits where
 - [AI Assist](./ai-assist): photos of a shelf into inventory
 - [Keyboard shortcuts](./keyboard): faster on a computer

@@ -23,7 +23,7 @@ A big stack of the same thing (twenty drives)? **+ New > New part from label** w
 
 ## Every day
 
-- **Spare Parts** lists what's in stock, installed or out for RMA, with totals like "14.4 TB of drives in 5 drives": [Parts and storage](../parts-and-storage).
+- **Components** lists what's in stock, installed or out for RMA, with totals like "14.4 TB of drives in 5 drives": [Parts and storage](../parts-and-storage).
 - A device's **Hardware** tab shows its free bays and slots, and which spares fit them.
 - Installing a part? **Install** moves it into the device and out of the bin.
 
