@@ -103,13 +103,13 @@ export default defineConfig({
           text: "Start here",
           items: [
             { text: "Overview", link: "/zomello/" },
-            { text: "Zomello website", link: "https://zombeatzmedia.com/zomello/" },
-            { text: "Live demo", link: "https://zombeatz.github.io/Zomello/" },
-            { text: "GitHub", link: "https://github.com/ZomBeatz/Zomello" },
-            { text: "Help test Zomello", link: "/zomello/help-test" },
             { text: "Quick start", link: "/zomello/quick-start" },
             { text: "Installing and updating", link: "/zomello/installing" },
             { text: "Questions", link: "/zomello/faq" },
+            { text: "Help test Zomello", link: "/zomello/help-test" },
+            { text: "Live demo", link: "https://zombeatz.github.io/Zomello/" },
+            { text: "Zomello website", link: "https://zombeatzmedia.com/zomello/" },
+            { text: "GitHub", link: "https://github.com/ZomBeatz/Zomello" },
           ],
         },
         {

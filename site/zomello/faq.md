@@ -27,6 +27,10 @@ On your own devices (and on your own Zomello Server, if you run one). ZomBeatz M
 
 Yes, over your home Wi‑Fi: [Your computer's boards on your phone](./phone-and-computer). From anywhere: [Away from home](./scenarios/away-from-home).
 
+## Does Zomello sync between my devices?
+
+Yes, without a cloud account. Your phone and tablet open the boards on your computer over your home Wi‑Fi, so there's one copy and a change on one device shows on the others right away. To sync from anywhere, or between several people, use a [Zomello Server](./server). Each phone can also [share its own boards](./sharing-between-devices) with your other devices through your computer.
+
 ## Can several people work on one board?
 
 Yes, with a [Zomello Server](./server): accounts, shared boards and live updates. To just give someone a copy, send a [board file](./board-files).
