@@ -52,6 +52,25 @@ HaRM is made for your home network. Don't forward its port to the internet. To u
 
 **Audit log** (under **More**) records every change, sign-in, failed sign-in, login reveal, action run, export, backup and import, with the time and the address it came from.
 
+## Checking a download
+
+Every release's `SHA256SUMS.txt` is signed with ZomBeatz Media's release key. **Update now** checks that signature before it trusts any checksum, so a changed release on GitHub isn't enough to get something else installed. New in version 0.3.6.
+
+The signature, `SHA256SUMS.txt.minisig`, is in [minisign](https://jedisct1.github.io/minisign/)'s format, so you can check a download by hand. Download `SHA256SUMS.txt`, `SHA256SUMS.txt.minisig` and your file from the [release page](https://github.com/ZomBeatz/Zoms-HaRM/releases), and [`release-key.pub`](https://github.com/ZomBeatz/Zoms-HaRM/blob/main/packaging/release-key.pub). Then:
+
+```bash
+minisign -Vm SHA256SUMS.txt -p release-key.pub
+sha256sum --ignore-missing -c SHA256SUMS.txt
+```
+
+The first says `Signature and comment signature verified`, with `Zom's HaRM` and the version. The second says `OK` for your file. The release key is `44B0E38B2230005E`:
+
+```
+RWReADAii+OwRDCM4qq6LZxRs85cyL9wGT/WI4SGsf9QVwTL84qrnKuS
+```
+
+The Windows setup file doesn't have a paid code-signing certificate yet, which is why Windows warns when you download it in a browser. Update now isn't affected: it checks the signature above.
+
 ## Related
 
 - [Logins](./logins): saving and opening logins

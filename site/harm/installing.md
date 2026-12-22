@@ -60,15 +60,21 @@ Older versions ran from a folder (with **Install HaRM.cmd** or `install.sh`) and
 
 ## Updating
 
-Tick **Settings > About > Check for new versions**. When a newer version is out, **Home** and **Settings > About** show **Update now**. New in version 0.3.6.
+The first time you open **Home**, HaRM asks whether to tell you about new versions. You can also tick **Settings > About > Check for new versions** later; **Check now** there asks straight away. HaRM asks GitHub about twice a day, and nothing about you or your gear is sent. New in version 0.3.6.
+
+When a newer version is out, **Home** and **Settings > About** show **Update now**, and **What's new** shows that version's changes inside HaRM.
 
 | You installed | Update now |
 |---|---|
 | Windows, or the AppImage | Downloads the new version from GitHub, checks it, installs it and starts HaRM again. |
-| `.deb` or `.rpm` | Shows the one command to run, with a **Copy** button. |
+| `.deb` or `.rpm`, on a desktop | The same, except your computer asks for its own password (the one you sign in to it with) to install the package. On a phone, the question is on the computer's screen. |
+| `.deb` or `.rpm` without a desktop | Shows the one command to run, with a **Copy** button. |
 | Docker | Shows `docker compose pull && docker compose up -d`. |
+| The [Linux service](./server) | Shows the commands that bring the folder to the new version and restart the service. |
 
-HaRM is away for about a minute, for phones too, and then you unlock it as usual. If the download doesn't match the release's checksum, or the new version doesn't start, HaRM says so and keeps the one you have. Your data, settings and sign-ins are kept, and HaRM first saves its database as `before-update.db` in the `backups` folder.
+HaRM is away for about a minute, for phones too, and then you unlock it as usual. Your data, settings and sign-ins are kept, and HaRM first saves its database as `before-update.db` in the `backups` folder. Afterwards, Home says **Zom's HaRM was updated** once, with what's new since the version you had.
+
+**Only what ZomBeatz Media released:** HaRM installs a file only when its checksum matches the release's list, and that list is signed with ZomBeatz Media's release key, which only the release build has. If either doesn't match, or the new version doesn't start, HaRM says so and keeps the one you have. To check a download by hand, see [Security and privacy](./security#checking-a-download).
 
 To update by hand, or from a version before 0.3.6, download the newer installer and open it, the same way you installed HaRM:
 
