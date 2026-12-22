@@ -4,6 +4,13 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.15
+
+- **Board message:** a few lines at the top of a board that everyone on it sees. Add one from the board's **⋯** menu. See [Boards and sections](./boards#board-message).
+- **Search finds features,** even ones that are switched off, and takes you to them in Settings. See [Search](./home-and-search#search).
+- **Easier to find features:** **Settings > Features** is sorted under three headings, and **Did you know?** on Home now and then mentions a feature your preset leaves off. See [Settings](./settings#features).
+- **Fixed:** a card's due time fits its column on computers, and links to a section of Settings go straight there the first time too.
+
 ## 0.7.14
 
 - **Updates go in when you quit** (the Windows installer, the AppImage and the Mac download): a new version downloads by itself and is installed when you quit Zomello, or right away with **Restart now**. See [Settings](./settings).
