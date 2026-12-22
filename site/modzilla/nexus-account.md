@@ -10,7 +10,7 @@ Zom's Modzilla talks to Nexus Mods with your personal **API key**. It's how the 
 
 1. Sign in on [nexusmods.com](https://www.nexusmods.com) and open **Settings › API keys** (the [API keys page](https://next.nexusmods.com/settings/api-keys)).
 2. Copy your **personal API key** at the bottom.
-3. In Zom's Modzilla, paste it in **Settings › Nexus Mods account** and press **Save key**.
+3. In Zom's Modzilla, paste it in **Settings › Accounts** and press **Save key**.
 
 The key stays on your computer, in a file only you can read (or in your desktop's keyring, if you tick that). It's never in reports, logs or anything the app shares. **Remove key** takes it off this computer (it asks first).
 
@@ -28,7 +28,7 @@ Zom's Modzilla never works around the free account's clicks: that's Nexus Mods' 
 
 ## The website's download buttons
 
-Let the website's buttons open Zom's Modzilla, so **Mod manager download** (and **Vortex**) buttons on nexusmods.com send files straight to it. Do it from *Getting started*, or **Settings › Nexus Mods links**. Behind the scenes, the app becomes your computer's handler for `nxm://` links.
+Let the website's buttons open Zom's Modzilla, so **Mod manager download** (and **Vortex**) buttons on nexusmods.com send files straight to it. Do it from *Getting started*, or **Settings › Accounts › Website download buttons**. Behind the scenes, the app becomes your computer's handler for `nxm://` links.
 
 Each link carries a key and an expiry time made when you clicked, so a link only works for a while. If one runs out before it downloads, click the button again.
 

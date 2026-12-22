@@ -32,7 +32,7 @@ Search by name, filter by tag, or show only what needs attention:
 
 - **Not in any profile**: mods you have but don't use.
 - **Gone from Nexus Mods**: mods their authors hid or removed. You keep your copy.
-- Mods marked adult by Nexus Mods are tagged **Adult**; **Settings › Adult mods** can blur their pictures or hide them from Browse.
+- Mods marked adult by Nexus Mods are tagged **Adult**; **Settings › Appearance › Adult mods** can blur their pictures or hide them from Browse.
 
 Sort by name, newest or biggest, and see how much space each takes.
 

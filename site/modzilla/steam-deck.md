@@ -12,7 +12,7 @@ Zom's Modzilla is made to work in Game Mode with the controller, after a few min
 
 1. In Desktop Mode, download the **AppImage** and open it. A first-run setup opens by itself on a Deck.
 2. Press **Add to Steam**. Zom's Modzilla appears in your library in Game Mode, with its artwork. Steam has to be closed while it's added; the app offers to close and reopen it, and keeps a backup of Steam's shortcuts first.
-3. **Sign in:** paste your API key in Settings. It's easiest here in Desktop Mode, with copy and paste.
+3. **Sign in:** paste your API key in **Settings › Accounts**. It's easiest here in Desktop Mode, with copy and paste.
 4. **Games on the SD card:** press each one listed, so its mods are kept on the card too and linked, not copied.
 
 ## The controller

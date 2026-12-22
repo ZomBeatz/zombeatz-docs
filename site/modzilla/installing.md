@@ -28,11 +28,11 @@ The `.deb` and `.rpm` add Zom's Modzilla to your app menu. The AppImage runs fro
 
 ## The first start
 
-*Getting started* at the top of the app walks through four steps: [connect your Nexus Mods account](./nexus-account), let the website's download buttons open the app, find your games, and get your first mod. **Settings › This computer** checks what's set up and gives the exact command for anything missing on your Linux.
+*Getting started* at the top of the app walks through four steps: [connect your Nexus Mods account](./nexus-account), let the website's download buttons open the app, find your games, and get your first mod. **Settings › Troubleshooting** checks what's set up and gives the exact command for anything missing on your Linux.
 
 ### Optional extras
 
-The app runs without these. Each one adds something, and **Settings › This computer** says which you have:
+The app runs without these. Each one adds something, and **Settings › Troubleshooting** says which you have:
 
 | For | Arch-based | Ubuntu, Debian, Mint | Fedora | openSUSE |
 |---|---|---|---|---|
@@ -45,10 +45,10 @@ On a Steam Deck, Protontricks comes from **Discover** in Desktop Mode.
 
 ## Updating
 
-Zom's Modzilla checks GitHub once a day and shows a banner when a newer version is out (you can turn that off in **Settings › New versions**). The **AppImage** updates itself: press **Update now** on the banner or in **Settings › New versions** (where **Check now** looks straight away), then **Restart now**, or it starts the new version next time. From 0.0.5 and older, download the new AppImage once and replace the old one. For a `.deb` or `.rpm`, download the new file and install it over the old one. Your mods, profiles, settings and download list all stay.
+Zom's Modzilla checks GitHub once a day and shows a banner when a newer version is out (you can turn that off in **Settings › About and updates**). The **AppImage** updates itself: press **Update now** on the banner or in **Settings › About and updates** (where **Check for updates** looks straight away), then **Restart now**, or it starts the new version next time. From 0.0.5 and older, download the new AppImage once and replace the old one. For a `.deb` or `.rpm`, download the new file and install it over the old one. Your mods, profiles, settings and download list all stay.
 
 ## Uninstalling
 
 Uninstall it like any other app: from your software center or package manager, or by deleting the AppImage.
 
-**Before uninstalling**, take each game's mods out (**Settings › Before uninstalling**), so every game goes back to how it came. Uninstalling keeps your mods and settings; to remove them too, delete the folders listed in [Data and backups](./data-and-backups).
+**Before uninstalling**, take each game's mods out (**Settings › Troubleshooting › Before uninstalling**), so every game goes back to how it came. Uninstalling keeps your mods and settings; to remove them too, delete the folders listed in [Data and backups](./data-and-backups).

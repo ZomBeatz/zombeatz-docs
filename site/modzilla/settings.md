@@ -4,25 +4,19 @@ description: "Every setting in Zom's Modzilla, and what it does."
 
 # Settings
 
-## Nexus Mods account
+Settings has nine sections, listed on the left (on a narrow window, pick one from the list, then **All settings** to go back).
 
-Your API key (see [Connecting Nexus Mods](./nexus-account)), **Remove key**, and keeping it in your desktop's keyring instead of a file.
+**Search settings** at the top finds any setting by its name or a related word: "dark mode", "battery", "uninstall". Pick a result to go to it. Press <kbd>/</kbd> or <kbd>Ctrl</kbd> <kbd>F</kbd> to jump to the search, or <kbd>Ctrl</kbd> <kbd>K</kbd> to find a setting from any page.
 
-## Nexus Mods links
+## Accounts
 
-Makes the website's **Mod manager download** buttons open Zom's Modzilla.
-
-## This computer
-
-What's set up and what's missing (tray, notifications, rar support, Protontricks…), with the command to install each one on your Linux. **Save a report for getting help…** saves one file to share when asking for help: versions, this computer, settings, games, profiles and downloads, never your API key.
-
-## Logs
-
-The app's own log, and the folder it's in.
-
-## Steam Deck
-
-**Add to Steam**, the controller and typing tips, and **Steam Deck mode**: bigger buttons and controller hints, **Automatic** (on a Deck or in Game Mode), **On** or **Off**. **Size** makes everything bigger or smaller (100% usual on a desktop, 120% in Steam Deck mode).
+| Setting | Does |
+|---|---|
+| **Nexus Mods** | Your API key (see [Connecting Nexus Mods](./nexus-account)): **Check again**, **Replace key…** and **Remove key** |
+| **Website download buttons** | Lets the website's **Mod manager download** buttons send files here |
+| **Request saver** | [Browse](./browse) waits for a click before it asks Nexus Mods for anything |
+| **Keep the key in my desktop keyring** | In KDE Wallet or GNOME Keyring instead of a file only you can read |
+| **mod.io key**, **CurseForge key** | Let Browse show those stores ([more](./browse#gamebanana-mod-io-and-curseforge)) |
 
 ## Downloads
 
@@ -31,55 +25,60 @@ The app's own log, and the folder it's in.
 | **How files download** | **Match my account**, **One at a time**, or **Several at once** ([Downloads](./downloads#one-at-a-time-or-several-at-once)) |
 | **Downloads at once** | 1 to 8 |
 | **Speed limit** | The most all downloads together may use |
+| **Another speed limit for some hours** | A second limit for part of the day |
 | **Download hours** | Only start downloads between these hours |
 | **While a game is running** | Carry on, hold new downloads, or pause them |
 | **On battery** | New downloads wait below a charge |
-| **Unpack on the charger** | On battery, leave unpacking for later |
-| **Another speed limit for some hours** | A second limit for part of the day |
+| **Unfinished downloads at start** | Carry on, or keep them paused |
 | **Try again by itself** | Retry a dropped connection up to 3 times |
 | **Keep trying later** | And again after 5 minutes, 30 minutes and 2 hours |
 | **Check downloads** | Compare each file with Nexus Mods' copy (one request each) |
 | **Unpack downloads** | Unpack zip, 7z and rar files when they finish |
 | **Keep archives after unpacking** | Keep the original file too |
+| **Unpack on the charger** | On battery, leave unpacking for later |
 
 ## Storage
 
-**Library folder**: where mods are kept. **A folder of its own for a game**: keep one game's mods elsewhere, like on its own drive.
+**Library folder**: where mods are kept, and how much room its drive has.
 
-## Copy mods instead of linking
+**For each game**:
 
-Mods go into games as hard links: no extra space, but a tool that changes files in the game folder changes your library's copy too. Tick a game to always copy its mods instead (uses space on its drive).
+- **Linked** or **Copied**: mods go into games as hard links, which take no extra space. But a tool that changes files in the game folder changes your library's copy too. **Copied** avoids that, and uses space on the game's drive.
+- **Move…** keeps one game's mods in another folder, like on the game's own drive. **Back to the library** undoes it.
 
-## Activity
+**Backup**: **Save a backup…** and **Restore…** ([Data and backups](./data-and-backups#app-backups)).
 
-Which things the Activity page notes (games played, updates found, and so on).
+**Save snapshots before playing**: copies a game's saves each time you press Play ([Saves](./saves)).
+
+## Appearance
+
+**Theme** (**Match my computer**, **Light** or **Dark**), **Size** (100% usual on a desktop, 120% in Steam Deck mode), and **Adult mods** (show, blur their pictures, or hide them from Browse).
+
+## General
+
+- **Start with my computer** and **Open in the tray**.
+- **What the Activity page notes**: games played, updates found, and so on.
+- **Getting started**: show the first checklist again.
+
+## Steam Deck
+
+**Steam Deck mode** (bigger buttons and controller hints: **Automatic**, **On** or **Off**), **Add to Steam**, the **Steam Deck setup**, and tips. See [Steam Deck](./steam-deck).
 
 ## AI help
 
 Optional: see [AI help](./ai-help).
 
-## New versions
+## Troubleshooting
 
-Which version you have, and whether it's the newest. **Check now** asks GitHub straight away; when a new version is out, the AppImage offers **Update now** here (and on the banner at the top), then **Restart now**. Nothing is installed until you press it.
+- **This computer**: what's missing (tray, notifications, rar support, Protontricks…), with the command to install it on your Linux. **Show what's ready** lists the rest.
+- **Log**: the app's own log, and the folder it's in.
+- **Report for getting help**: **Save a report…** makes one file to share when asking for help: versions, this computer, settings, games, profiles and downloads, never your keys.
+- **Before uninstalling**: takes every game's mods out, so each game is back to how it came.
 
-**Tell me when a newer Zom's Modzilla is out**: a daily check of GitHub's releases.
+## About and updates
 
-## Getting started
+Which version you have, and whether it's the newest. **Check for updates** asks GitHub straight away. When a new version is out, the AppImage offers **Update now** here (and on the banner at the top), then **Restart now**. Nothing is installed until you press it.
 
-Show the *Getting started* checklist again.
+**Look for updates every day**: a daily check of GitHub's releases.
 
-## When the app closes
-
-**Start with my computer**, **Open in the tray**, and **Unfinished downloads at start** (carry on, or keep paused).
-
-## Appearance
-
-**Theme** (**Match my computer**, **Light** or **Dark**) and **Adult mods** (show, blur or hide from Browse).
-
-## Before uninstalling
-
-Takes every game's mods out, so each game is back to how it came.
-
-## Backup
-
-**Save a backup…** and **Restore from a backup…**: see [Data and backups](./data-and-backups#app-backups).
+The guide, the Discord and reporting on GitHub are here too.

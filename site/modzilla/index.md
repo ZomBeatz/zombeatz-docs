@@ -8,7 +8,7 @@ next:
 
 # Zom's Modzilla
 
-**Zom's Modzilla** is a free mod manager for Linux and the Steam Deck. It downloads mods from Nexus Mods and Thunderstore, keeps them in a tidy library, and puts a profile's mods into a game when you press **Play**, then takes them out again. It checks for conflicts by itself and helps when a game won't start.
+**Zom's Modzilla** is a free mod manager for Linux and the Steam Deck. It downloads mods from Nexus Mods, Thunderstore, GameBanana, mod.io and CurseForge, keeps them in a tidy library, and puts a profile's mods into a game when you press **Play**, then takes them out again. It checks for conflicts by itself and helps when a game won't start.
 
 There's no account of its own and no tracking. Your Nexus Mods API key stays on your computer.
 

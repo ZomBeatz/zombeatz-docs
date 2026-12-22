@@ -28,12 +28,12 @@ description: "Questions people ask about Zom's Modzilla."
 
 **Why do mods take no extra space?** They're hard links: the game folder and the library point to the same file on the drive. On different drives they're copied instead (**Keep its mods on its drive** fixes that).
 
-**Can I edit a mod's files?** Edit them in the library, then put the profile in again. Because of the links, a tool that changes a file in the game folder changes the library's copy too; **Copy mods instead of linking** in Settings avoids that for a game.
+**Can I edit a mod's files?** Edit them in the library, then put the profile in again. Because of the links, a tool that changes a file in the game folder changes the library's copy too; picking **Copied** for the game in **Settings › Storage** avoids that.
 
 **How do I go back to the game without mods?** **Take mods out** on the profile, or **Without mods** on the Games page (which also starts it). Every game file a mod replaced comes back.
 
 **Is my API key safe?** It stays on your computer in a file only you can read (or your keyring), and is only ever sent to Nexus Mods. It's never in logs, reports, or what AI help sends.
 
-**Does it collect anything?** No. No account of its own, no ads, no tracking, no analytics. It talks to Nexus Mods (with your key), Thunderstore, Steam's image server and GitHub (for LOOT's lists, UE4SS and the update check), and to an AI service only if you set one up and press Send.
+**Does it collect anything?** No. No account of its own, no ads, no tracking, no analytics. It talks to Nexus Mods (with your key), Thunderstore, GameBanana, mod.io and CurseForge (when you browse them), Steam's image server and GitHub (for LOOT's lists, UE4SS and the update check), and to an AI service only if you set one up and press Send.
 
 **Is it free?** Yes, free and open source (MIT), with no paid version.

@@ -4,6 +4,23 @@ description: "What changed in each version of Zom's Modzilla."
 
 # What's new
 
+## 0.0.8
+
+**Browse GameBanana, mod.io and CurseForge too, and search the rebuilt Settings page.**
+
+- **Browse has a switch for every store:** Nexus Mods, Thunderstore, GameBanana, mod.io and CurseForge, and it remembers which one you used last for each game.
+- **Settings is rebuilt:** nine short sections instead of one long page, with a search that opens the right section and lights up the setting you picked (press / to search).
+- **Thunderstore games in Add game:** games Steam has installed that are on Thunderstore (R.E.P.O., Lethal Company and the like) are ready to add in one click, and the search covers Thunderstore too, with no Nexus Mods key needed.
+- **GameBanana needs no account;** mod.io and CurseForge each take a key of your own in Settings › Accounts, kept in a file only you can read.
+- **Mods from every store go into the same library and profiles,** checked against the store's checksum where it gives one, and Get can put them straight into a profile.
+- CurseForge mods whose makers keep them to CurseForge's own site and app show, with a button to open them there.
+- Fixed on the Steam Deck: the D-pad couldn't leave the search box on Thunderstore's Browse, Mod settings and tModLoader.
+- **Check for updates** is in Settings › About and updates, which shows a badge when a new version is out.
+- Request saver and the save snapshots before playing are in Settings too, and each game's folder and Linked or Copied are in one place under Storage.
+- Buttons that send you to Settings, and Ctrl+K, now open the exact setting.
+- Fixed: Ctrl+K didn't find things by related words, like "dark mode" for Theme or a mod by its author.
+- A new Help guide covers the stores.
+
 ## 0.0.7
 
 **Settings shows your version, with Check now and Update now.**

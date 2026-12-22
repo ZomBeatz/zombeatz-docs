@@ -8,7 +8,7 @@ description: "Thunderstore mods in Zom's Modzilla: 340+ games, BepInEx and other
 
 ## Getting mods
 
-For a Thunderstore game, [Browse](./browse) shows Thunderstore's mods. Search, sort, and **Get**: the mod and everything it needs are downloaded (no account or key needed). **Put into** sends them straight into a profile, in the right order.
+Games that are only on Thunderstore are in **Games › Add a game** too, with no Nexus Mods key needed. For a Thunderstore game, [Browse](./browse) shows Thunderstore's mods. Search, sort, and **Get**: the mod and everything it needs are downloaded (no account or key needed). **Put into** sends them straight into a profile, in the right order.
 
 The game's list of mods comes from Thunderstore's CDN and is kept for an hour; the list of games and their install rules is kept for a day.
 

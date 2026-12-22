@@ -29,6 +29,6 @@ description: "Words used in Zom's Modzilla and modding, explained."
 | **Launch options** | Extra text in a Steam game's Properties that Steam adds when starting it, like `WINEDLLOVERRIDES="winmm=n,b" %command%`. |
 | **API key** | Your personal key from Nexus Mods that lets the app use your account. |
 | **nxm link** | The link the website's **Mod manager download** button opens; it carries a short-lived key for one file. |
-| **Thunderstore** | Another mod site, for games like Valheim and Lethal Company. |
+| **Thunderstore** | Another mod site, for games like Valheim and Lethal Company. GameBanana, mod.io and CurseForge are others ([Browse](./browse) has them all). |
 | **Restore point** | A note of a profile's mods each time it went in, to go back to. |
 | **Save snapshot** | A copy of a game's saves, to put back later. |

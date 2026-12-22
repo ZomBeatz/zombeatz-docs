@@ -25,7 +25,7 @@ The Flatpak keeps the config, data and cache folders under `~/.var/app/com.zombe
 
 ## App backups
 
-**Settings › Backup › Save a backup…** saves everything Zom's Modzilla knows in one file: profiles (with their rules, add-ons and notes), your notes and tags on mods, restore points, time played, settings and collections' installer choices. Not the mods themselves, the API key, or the download list.
+**Settings › Storage › Save a backup…** saves everything Zom's Modzilla knows in one file: profiles (with their rules, add-ons and notes), your notes and tags on mods, restore points, time played, settings and collections' installer choices. Not the mods themselves, the API key, or the download list.
 
 **Restore from a backup…** replaces your profiles, notes, tags, restore points and settings with the backup's. The library folder, per-game folders and API key stay as they are, and mods already in games aren't touched: put a profile in again to use it. Save a backup of how things are now first if you might want them back.
 
@@ -33,7 +33,7 @@ Take a backup before reinstalling, or to move to another computer (copy the libr
 
 ## Moving the library
 
-Change **Settings › Storage › Library folder** to move all mods, or **A folder of its own for a game** to move one game's. Moving copies everything first and only then deletes the old copy; downloads wait while it moves.
+Change **Settings › Storage › Library folder** to move all mods, or **Move…** next to a game there to move one game's. Moving copies everything first and only then deletes the old copy; downloads wait while it moves.
 
 ## Game files
 
@@ -41,4 +41,4 @@ Putting mods in never deletes a game file it didn't put there. A game file a mod
 
 ## Uninstalling
 
-Uninstalling the app leaves all of the above. Take every game's mods out first (**Settings › Before uninstalling**). To remove everything, delete the three `com.zombeatz.zoms-modzilla` folders and your library folder.
+Uninstalling the app leaves all of the above. Take every game's mods out first (**Settings › Troubleshooting › Before uninstalling**). To remove everything, delete the three `com.zombeatz.zoms-modzilla` folders and your library folder.
