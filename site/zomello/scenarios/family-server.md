@@ -18,6 +18,8 @@ docker compose up -d
 
 No Docker? Download `zomello-server` for Windows, Linux or macOS from the [latest release](https://github.com/ZomBeatz/Zomello/releases/latest), run it, then run it once more with `install` so it starts with the machine.
 
+No always-on machine? [Run it on Railway](../railway), a paid hosting service, instead. That guide covers the admin account too, so carry on here from step 3.
+
 ## 2. Make the admin account
 
 Open `http://<that-machine's-address>:7311` in a browser and create the admin account (that's you).

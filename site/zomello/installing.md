@@ -52,7 +52,8 @@ Get Zomello free from the [App Store](https://apps.apple.com/app/zomello/id68260
 
 ## Zomello Server
 
-See [Setting up a Zomello Server](./server).
+- **On your own computer or NAS**, with Docker or without: [Setting up a Zomello Server](./server).
+- **On a hosting service**, if you don't have a computer that stays on: [Run it on Railway](./railway). Railway charges for hosting.
 
 ## Try it first
 

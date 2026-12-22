@@ -10,6 +10,7 @@ A shared planning space for a small business, club or project team, on your own 
 
 - **A small cloud server (VPS)** or an always-on office machine.
 - Run it with Docker as in [A family or roommates](./family-server), step 1.
+- **Or on [Railway](../railway)**, a paid hosting service that sets it up for you. It comes with an https address, so you can skip step 2.
 
 ## 2. Reach it securely from anywhere
 

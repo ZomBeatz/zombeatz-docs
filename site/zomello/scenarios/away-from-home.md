@@ -30,3 +30,5 @@ Forwarding the port to the internet makes your computer reachable by anyone. Use
 ## Would a server be better?
 
 If your computer is often off, or several people need access, run a [Zomello Server](../server) on an always-on machine instead. The same VPN reaches it.
+
+No always-on machine? [Run the server on Railway](../railway), a paid hosting service. It gets an https address you can open from anywhere, with no VPN.

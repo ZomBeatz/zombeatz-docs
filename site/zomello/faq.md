@@ -33,7 +33,7 @@ Yes, without a cloud account. Your phone and tablet open the boards on your comp
 
 ## Can several people work on one board?
 
-Yes, with a [Zomello Server](./server): accounts, shared boards and live updates. To just give someone a copy, send a [board file](./board-files).
+Yes, with a [Zomello Server](./server): accounts, shared boards and live updates. It runs on your own computer or NAS, or [on Railway](./railway), a paid hosting service. To just give someone a copy, send a [board file](./board-files).
 
 ## Can I keep some boards private?
 
