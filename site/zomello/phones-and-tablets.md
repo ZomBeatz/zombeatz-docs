@@ -11,6 +11,7 @@ The Android, iPhone and iPad apps have everything the computer has, arranged for
 
 - **The menu:** tap the three lines at the top left. It slides in with Home, My Tasks, your boards and Settings. Tap outside it to close.
 - **Places:** the menu has a heading for each place your boards live: **This phone** (or **This iPad**), **Computer** and any **Zomello Servers**. Tap a heading to fold it. Tap a board under another place to go there.
+- **Narrow menu** (tablets, and phones unfolded or held sideways): tap **«** to shrink the menu to icons. Each place keeps its name under its icon; tap it for a list of its boards. The boards where you are show their initials.
 - **Search** (magnifier) and **Quick add** (**+**) are at the top right.
 - **Back:** the phone's back gesture or button closes windows and menus first, then goes back a page.
 
