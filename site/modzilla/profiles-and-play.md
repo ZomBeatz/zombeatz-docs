@@ -14,6 +14,8 @@ A **profile** is a set of mods for one game, in load order: later mods win when 
 
 When the last check found problems that stop mods working, **Play** lists them first: **Show problems** takes you to them, and **Play anyway** starts the game as it is.
 
+Above the mod list, one line says how many mods are on, how big their files are and how long you've played, and the check's own line says whether it's ready to play. **Show details** on it opens every problem and warning.
+
 ## The rest of a profile
 
 **More** has everything else a profile can do: duplicate it, compare it with another, its history, plugin sorting, save snapshots, mod settings, Find a problem mod, Ask AI, share codes, mod packs and deleting it.

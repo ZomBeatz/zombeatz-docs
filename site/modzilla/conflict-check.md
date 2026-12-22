@@ -4,7 +4,7 @@ description: "Every problem Zom's Modzilla's conflict check reports, what it mea
 
 # The conflict check
 
-Each profile is checked by itself whenever it changes, and the profile's card shows how many problems it found. **Check again** runs it on demand. Most problems come with a button that fixes them.
+Each profile is checked by itself whenever it changes, and the profile shows how many problems it found, on one line above its mods: **Show details** opens them. **Check again** runs it on demand. Most problems come with a button that fixes them.
 
 ## What it looks for
 
