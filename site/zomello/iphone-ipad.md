@@ -24,6 +24,8 @@ Turn the iPad sideways for more room, for example in the Calendar view:
 
 ## iPhone Duo
 
+New in version 0.7.16. App Store updates can come a little later than the other downloads, so check that your app has this version (**Settings > About**).
+
 Zomello fits itself around the Duo's camera and clock, and follows along when you fold, unfold or turn it:
 
 - **Outside screen:** windows stay clear of the camera. **Back** and **Menu** buttons sit under the clock, within reach of your thumb. Turned sideways, they sit on the camera's side, and Zomello shows the time at the top right.
