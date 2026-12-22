@@ -4,6 +4,14 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.16
+
+- **iPhone Duo:** the page fits around the camera and clock, folded or open and held either way, with **Back** and **Menu** buttons within reach of your thumb. See [iPhone and iPad](./iphone-ipad#iphone-duo).
+- **A smaller side menu:** **Settings > Appearance > Side menu spacing** takes out space between rows, or turns Home, My Day and the rest into one row of icons. See [Settings](./settings).
+- **A clearer narrow menu** on phones and tablets: each place keeps its name under its icon, and a tap lists its boards. See [Phones and tablets](./phones-and-tablets).
+- **Open pages follow a server update:** they refresh to the new version by themselves, never while you're typing. It works from the update after 0.7.16. See [Zomello Server](./server).
+- **Fixed:** finished cards in a long bucket are no longer squashed, and the buttons at the top of a board are no longer cut off in smaller windows.
+
 ## 0.7.15
 
 - **Board message:** a few lines at the top of a board that everyone on it sees. Add one from the board's **⋯** menu. See [Boards and sections](./boards#board-message).
