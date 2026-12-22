@@ -60,7 +60,9 @@ Optional: see [AI help](./ai-help).
 
 ## New versions
 
-**Tell me when a newer Zom's Modzilla is out**: a daily check of GitHub's releases. The AppImage then offers **Update now**; nothing is installed until you press it.
+Which version you have, and whether it's the newest. **Check now** asks GitHub straight away; when a new version is out, the AppImage offers **Update now** here (and on the banner at the top), then **Restart now**. Nothing is installed until you press it.
+
+**Tell me when a newer Zom's Modzilla is out**: a daily check of GitHub's releases.
 
 ## Getting started
 

@@ -45,7 +45,7 @@ On a Steam Deck, Protontricks comes from **Discover** in Desktop Mode.
 
 ## Updating
 
-Zom's Modzilla checks GitHub once a day and shows a banner when a newer version is out (you can turn that off in **Settings › New versions**). The **AppImage** updates itself: press **Update now** on the banner, then **Restart now** (or it starts the new version next time). Before 0.0.6, download the new AppImage and replace the old one. For a `.deb` or `.rpm`, download the new file and install it over the old one. Your mods, profiles, settings and download list all stay.
+Zom's Modzilla checks GitHub once a day and shows a banner when a newer version is out (you can turn that off in **Settings › New versions**). The **AppImage** updates itself: press **Update now** on the banner or in **Settings › New versions** (where **Check now** looks straight away), then **Restart now**, or it starts the new version next time. From 0.0.5 and older, download the new AppImage once and replace the old one. For a `.deb` or `.rpm`, download the new file and install it over the old one. Your mods, profiles, settings and download list all stay.
 
 ## Uninstalling
 
