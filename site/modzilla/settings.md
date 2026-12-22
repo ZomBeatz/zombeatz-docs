@@ -60,7 +60,7 @@ Optional: see [AI help](./ai-help).
 
 ## New versions
 
-**Tell me when a newer Zom's Modzilla is out**: a daily check of GitHub's releases (not in the Flatpak, where Flathub updates it).
+**Tell me when a newer Zom's Modzilla is out**: a daily check of GitHub's releases. The AppImage then offers **Update now**; nothing is installed until you press it.
 
 ## Getting started
 
