@@ -8,8 +8,7 @@ description: "Put a Zomello Server online in a few minutes with Railway: deploy 
 
 You'll need a Railway account. New accounts start with a free trial.
 
-<!-- RAILWAY_TEMPLATE_URL: put the template's link here before publishing this page -->
-[![Deploy on Railway](https://railway.com/button.svg)](RAILWAY_TEMPLATE_URL)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/IjMVhC?referralCode=XE5qvD&utm_medium=integration&utm_source=button&utm_campaign=zomello)
 
 ::: info Where your boards are
 On Railway, your boards are stored on Railway's computers, in your own account there. To keep them on hardware you own, [set up a server at home](./server) instead.
@@ -66,6 +65,8 @@ Deleting or wiping the volume on Railway deletes your boards, and wiping it dele
 ## What it costs
 
 Zomello is free. Railway charges for the memory, processor time, storage and traffic your server uses, and its plans include some of that. See [Railway's pricing](https://railway.com/pricing) for current prices.
+
+ZomBeatz Media gets a share of what Railway earns from servers set up with the button on this page. It doesn't add to your price.
 
 On Railway's free plan, the server goes to sleep when nobody is using it. It wakes up when someone opens it, which can take a moment. If your plan's credit runs out, the server stops until the next month or until you upgrade.
 
