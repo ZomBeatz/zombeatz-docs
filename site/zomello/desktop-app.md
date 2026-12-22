@@ -13,7 +13,7 @@ Extra things the computer version of Zomello can do.
 
 ## Keep it running
 
-- **Settings > Desktop app > Keep running in the tray when I close the window.** Closing the window then leaves Zomello in the system tray (near the clock): reminders keep coming and your phones stay connected. Open or quit it from the tray icon.
+- **Settings > Desktop app > Keep running in the tray when I close the window.** Closing the window then leaves Zomello in the system tray (near the clock): reminders keep coming and your phones stay connected. Open or quit it from the tray icon. The first time, a note says Zomello is still running. If a newer Zomello is installed while it runs, it offers **Restart** to switch to it.
 - **Start Zomello when I log in** starts it quietly in the tray.
 - Only one copy runs at a time: opening Zomello again brings the existing window forward.
 

@@ -4,6 +4,14 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.14
+
+- **Updates go in when you quit** (the Windows installer, the AppImage and the Mac download): a new version downloads by itself and is installed when you quit Zomello, or right away with **Restart now**. See [Settings](./settings).
+- **See what's new before updating:** the note and **Settings > About** show the new version's summary and main changes.
+- **Swipe on phones:** in List, swipe a card right to mark it complete or left for its menu, and swipe the month in Calendar. See [Views](./views).
+- **The right file for other copies:** the .deb, .rpm and portable zip get a link straight to their own new file.
+- **Zomello says when it's still running** in the tray, and offers **Restart** when a newer version was installed while it ran.
+
 ## 0.7.13
 
 - **Updates from inside the app** (the Windows installer, the AppImage and the Mac download): when a new version is out, press **Update now**, then **Restart to update**. It works from the version after 0.7.13. See [Settings](./settings).

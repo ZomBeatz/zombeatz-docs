@@ -24,7 +24,7 @@ Every card in a table with its bucket, progress, priority, dates, people, labels
 - Click a column title to sort; click again to reverse.
 - Change bucket, progress or priority right in the row.
 - **Add a task to "To do"…** at the top adds a card quickly.
-- On a phone each card is a row with its bucket, progress, dates and people under the name. Pick the order in **Sort by** above, and the arrow beside it reverses it.
+- On a phone each card is a row with its bucket, progress, dates and people under the name. Pick the order in **Sort by** above, and the arrow beside it reverses it. Swipe a card right to mark it complete (or not), or left for its menu.
 
 ## Calendar
 
@@ -41,7 +41,7 @@ Your cards by date, as a **Month**, a **Week** or a single **Day** (switch at th
 - **Add a card:** the **+** on a day in Month, or double-click an empty time (or the All day row) in Week and Day.
 - **Unscheduled** lists cards without a date: drag one onto a day to give it a date, or drag a card back to clear it.
 - Events from your own calendars (Google, Outlook, Apple) can appear here too: see [Calendar feeds](./calendar-feeds).
-- On a phone, **Month** shows a dot for each card (in its bucket's color); tap a day to see its cards underneath, or **Add card** to add one there. Unscheduled cards are below that.
+- On a phone, **Month** shows a dot for each card (in its bucket's color); tap a day to see its cards underneath, or **Add card** to add one there. Swipe the month sideways for the next or previous one. Unscheduled cards are below that.
 
 Day, Week and card times are new in version 0.5.4.
 
