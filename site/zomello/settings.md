@@ -18,6 +18,7 @@ Everything in **Settings** (bottom of the menu), section by section. The buttons
 | **Week starts on** | Sunday or Monday (calendars and "this week") |
 | **New boards open in** | Board, List, Calendar or Timeline view |
 | **Side menu** | Show or hide the **Focus timer** and the **Archive** in the side menu, to make room. A running countdown still shows, and the Archive is also under **Data & backups**. New in version 0.6.1 |
+| **Side menu spacing** | **Compact** leaves less space between rows and sections. **Smallest** also turns Home, My Day and the rest into one row of icons, so more boards fit |
 
 Each board also has its own look: [Customizing a board](./customize-board).
 

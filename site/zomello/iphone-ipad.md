@@ -27,10 +27,10 @@ Turn the iPad sideways for more room, for example in the Calendar view:
 Zomello fits itself around the Duo's camera and clock, and follows along when you fold, unfold or turn it:
 
 - **Outside screen:** windows stay clear of the camera. **Back** and **Menu** buttons sit under the clock, within reach of your thumb. Turned sideways, they sit beside the camera instead.
-- **Unfolded, upright:** the top bar sits beside the clock. While the menu is open, a round button at the bottom right closes it.
+- **Unfolded, upright:** the top bar sits beside the clock. The **Back** and **Menu** buttons float at the bottom right.
 - **Unfolded, sideways:** the clock and battery stay visible, with **Back** and **Menu** buttons below them. To hide the clock, go to **Settings > Appearance > Status bar**.
 
-To hide **This phone** from the menu while you use boards on your computer, turn off **Other places** in **Settings > Appearance > Side menu**.
+For a smaller menu, pick **Compact** or **Smallest** in **Settings > Appearance > Side menu spacing**. To hide **This phone** from the menu while you use boards on your computer, turn off **Other places** in **Settings > Appearance > Side menu**.
 
 ## Permissions Zomello asks for
 
