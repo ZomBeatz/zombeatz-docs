@@ -71,8 +71,11 @@ When a newer version is out, **Home** and **Settings > About** show **Update now
 | `.deb` or `.rpm` without a desktop | Shows the one command to run, with a **Copy** button. |
 | Docker | Shows `docker compose pull && docker compose up -d`. |
 | The [Linux service](./server) | Shows the commands that bring the folder to the new version and restart the service. |
+| A copy run from its source code (a git folder on Linux) | Points to **Update now** in the [control panel](./desktop-app#updating), which moves the folder to the exact code the release was built from. New in version 0.3.8. |
 
 HaRM is away for about a minute, for phones too, and then you unlock it as usual. Your data, settings and sign-ins are kept, and HaRM first saves its database as `before-update.db` in the `backups` folder. Afterwards, Home says **Zom's HaRM was updated** once, with what's new since the version you had.
+
+On a computer, the [control panel](./desktop-app#updating) has **Check for updates** and **Update now** too, also while HaRM is stopped. New in version 0.3.8.
 
 **Only what ZomBeatz Media released:** HaRM installs a file only when its checksum matches the release's list, and that list is signed with ZomBeatz Media's release key, which only the release build has. If either doesn't match, or the new version doesn't start, HaRM says so and keeps the one you have. To check a download by hand, see [Security and privacy](./security#checking-a-download).
 

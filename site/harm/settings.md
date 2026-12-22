@@ -122,7 +122,7 @@ The keyboard shortcuts, the same as on [Keyboard shortcuts](./keyboard). Phones 
 
 ## The control panel (computer only)
 
-The desktop app's own settings: **Let phones and other devices connect**, **Use HTTPS**, **Port**, **Start HaRM when I log in** and **Keep running in the tray when this window is closed**. See [The desktop app](./desktop-app#settings).
+The desktop app's own settings: **Let phones and other devices connect**, **Use HTTPS**, **Port**, **Start HaRM when I log in**, **Keep running in the tray when this window is closed** and **Tell me when a new version is out**. See [The desktop app](./desktop-app#settings).
 
 ## Related
 
