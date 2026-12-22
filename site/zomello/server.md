@@ -38,6 +38,8 @@ Whoever makes the first account is the admin. A server on a cloud host or with a
 cd ~/zomello && docker compose pull && docker compose up -d
 ```
 
+`latest` only changes when a version is released (since 0.7.13). To try the newest code before a release, use `ghcr.io/zombeatz/zomello-server:edge` instead, on a test server.
+
 Your data lives in the `zomello-data` volume, which updates never touch.
 
 ## Without Docker (Windows, Linux, macOS)

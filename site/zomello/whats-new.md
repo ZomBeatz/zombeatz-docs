@@ -4,6 +4,14 @@ description: What changed in each version of Zomello.
 
 # What's new
 
+## 0.7.13
+
+- **Updates from inside the app** (the Windows installer, the AppImage and the Mac download): when a new version is out, press **Update now**, then **Restart to update**. It works from the version after 0.7.13. See [Settings](./settings).
+- **List and Calendar on phones:** List shows each card as a row, and Month shows a dot for each card with the day you tap underneath. See [Views](./views).
+- **A shorter press-and-hold menu** on phones, with the rest under **More**.
+- **Easier to read and tap:** white text sits on a darker blue, and the complete circle has a bigger tap area.
+- **Docker:** `latest` now changes only when a version is released. See [Zomello Server](./server).
+
 ## 0.7.12
 
 - **An easier card on phones:** Bucket, Progress, Priority and the dates sit right under the title, so setting a due date no longer means scrolling past the description.
