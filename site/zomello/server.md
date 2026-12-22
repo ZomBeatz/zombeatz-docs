@@ -44,6 +44,8 @@ cd ~/zomello && docker compose pull && docker compose up -d
 
 Your data lives in the `zomello-data` volume, which updates never touch.
 
+Open pages and Zomello windows refresh to the new version on their own after an update. If you're in the middle of something, a note with a **Refresh** button shows instead.
+
 ## Without Docker (Windows, Linux, macOS)
 
 Zomello Server is also a single program, like Plex Media Server. Download the one for your computer from the [latest release](https://github.com/ZomBeatz/Zomello/releases/latest):
