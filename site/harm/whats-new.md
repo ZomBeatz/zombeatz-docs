@@ -6,7 +6,7 @@ description: "What changed in each version of Zom's HaRM, newest first."
 
 What changed in each version of HaRM, newest first. It's the same list as [CHANGELOG.md](https://github.com/ZomBeatz/Zoms-HaRM/blob/main/CHANGELOG.md) on GitHub, and each version's [release page](https://github.com/ZomBeatz/Zoms-HaRM/releases) has its files. To update, see [Installing and updating](./installing#updating).
 
-## 0.3.6
+## 0.3.7
 
 **Turn off the parts of HaRM you don't use, and update it from inside HaRM.**
 
@@ -31,6 +31,7 @@ What changed in each version of HaRM, newest first. It's the same list as [CHANG
 - Fixed: the installed Linux app now finds the trusted certificates on Fedora, openSUSE and Arch, which the new-version check needs.
 - **Before an update** HaRM saves a copy of its database as `before-update.db` in the backups folder.
 - **Quiet Windows installs** (winget too) close HaRM first and start it again afterwards if it was running.
+- There's no 0.3.6 release: its build stopped before anything was published, so everything planned for it is here.
 
 ## 0.3.5
 

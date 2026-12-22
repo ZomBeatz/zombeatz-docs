@@ -54,7 +54,7 @@ HaRM is made for your home network. Don't forward its port to the internet. To u
 
 ## Checking a download
 
-Every release's `SHA256SUMS.txt` is signed with ZomBeatz Media's release key. **Update now** checks that signature before it trusts any checksum, so a changed release on GitHub isn't enough to get something else installed. New in version 0.3.6.
+Every release's `SHA256SUMS.txt` is signed with ZomBeatz Media's release key. **Update now** checks that signature before it trusts any checksum, so a changed release on GitHub isn't enough to get something else installed. New in version 0.3.7.
 
 The signature, `SHA256SUMS.txt.minisig`, is in [minisign](https://jedisct1.github.io/minisign/)'s format, so you can check a download by hand. Download `SHA256SUMS.txt`, `SHA256SUMS.txt.minisig` and your file from the [release page](https://github.com/ZomBeatz/Zoms-HaRM/releases), and [`release-key.pub`](https://github.com/ZomBeatz/Zoms-HaRM/blob/main/packaging/release-key.pub). Then:
 

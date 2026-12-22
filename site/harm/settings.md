@@ -10,7 +10,7 @@ Every option under **Settings** in HaRM, in the same order as the app, plus the 
 
 ## Features
 
-Turn whole parts of HaRM on or off, for everyone using this HaRM. New in version 0.3.6.
+Turn whole parts of HaRM on or off, for everyone using this HaRM. New in version 0.3.7.
 
 - **Run your gear**: **Online checks** (Status, the uptime report and alerts), **Services**, **Admin over SSH** (Maintenance, Docker, Actions, Run on machines, and a device's terminal, files and screen), **Virtual machines**, and **Networks and discovery**.
 - **Keep track of your gear**: **Racks and places** (with cables), **Spare parts** (Components), **PC builder** (with the parts library), and **Prices and warranty**.
@@ -115,9 +115,9 @@ The keyboard shortcuts, the same as on [Keyboard shortcuts](./keyboard). Phones 
 ![Settings > About](/img/harm/settings-about.webp)
 
 - The version of HaRM, and its license (MIT, free and open source).
-- **See the code** opens the project on GitHub. **What's new in** your version shows its changes inside HaRM (new in version 0.3.6).
+- **See the code** opens the project on GitHub. **What's new in** your version shows its changes inside HaRM (new in version 0.3.7).
 - **Report a bug or get help**: **Join the Discord**, **Report a bug** and **Request a feature** open the ZomBeatz Discord (bugs and ideas in #harm-feedback, chat in #harm-chat). **Report on GitHub** opens a new issue with your version filled in, and **Email us** starts an email. The card shows your HaRM version and how it runs (Docker, Windows or Linux), with **Copy**. Nothing personal is sent. See [Contact and feedback](./contact).
-- **Check for new versions**: off until you say yes (Home asks once). HaRM then asks GitHub about twice a day, says here whether you have the newest version, and shows a note on **Home** when a newer one is out, with [**Update now**](./installing#updating) and **What's new**. **Check now** asks straight away. Nothing else is sent. New in version 0.3.2; the question on Home and Check now are new in 0.3.6.
+- **Check for new versions**: off until you say yes (Home asks once). HaRM then asks GitHub about twice a day, says here whether you have the newest version, and shows a note on **Home** when a newer one is out, with [**Update now**](./installing#updating) and **What's new**. **Check now** asks straight away. Nothing else is sent. New in version 0.3.2; the question on Home and Check now are new in 0.3.7.
 - **Read the guide** opens this guide, and **Setup guide** runs the first-time guide again.
 
 ## The control panel (computer only)

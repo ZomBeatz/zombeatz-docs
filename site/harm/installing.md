@@ -60,7 +60,7 @@ Older versions ran from a folder (with **Install HaRM.cmd** or `install.sh`) and
 
 ## Updating
 
-The first time you open **Home**, HaRM asks whether to tell you about new versions. You can also tick **Settings > About > Check for new versions** later; **Check now** there asks straight away. HaRM asks GitHub about twice a day, and nothing about you or your gear is sent. New in version 0.3.6.
+The first time you open **Home**, HaRM asks whether to tell you about new versions. You can also tick **Settings > About > Check for new versions** later; **Check now** there asks straight away. HaRM asks GitHub about twice a day, and nothing about you or your gear is sent. New in version 0.3.7.
 
 When a newer version is out, **Home** and **Settings > About** show **Update now**, and **What's new** shows that version's changes inside HaRM.
 
@@ -76,7 +76,7 @@ HaRM is away for about a minute, for phones too, and then you unlock it as usual
 
 **Only what ZomBeatz Media released:** HaRM installs a file only when its checksum matches the release's list, and that list is signed with ZomBeatz Media's release key, which only the release build has. If either doesn't match, or the new version doesn't start, HaRM says so and keeps the one you have. To check a download by hand, see [Security and privacy](./security#checking-a-download).
 
-To update by hand, or from a version before 0.3.6, download the newer installer and open it, the same way you installed HaRM:
+To update by hand, or from a version before 0.3.7, download the newer installer and open it, the same way you installed HaRM:
 
 - **Windows:** the installer closes HaRM first if it's running.
 - **Linux:** open the new `.deb` or `.rpm` the same way. For the AppImage, replace the file. After **Update now** the AppImage keeps its old file name, so shortcuts still work.
