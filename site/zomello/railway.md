@@ -8,7 +8,7 @@ description: "Put a Zomello Server online in a few minutes with Railway: deploy 
 
 You'll need a Railway account. New accounts start with a free trial.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/IjMVhC?referralCode=XE5qvD&utm_medium=integration&utm_source=button&utm_campaign=zomello)
+[![Deploy on Railway](/img/zomello/deploy-on-railway.svg)](https://railway.com/deploy/zomello?referralCode=XE5qvD&utm_medium=integration&utm_source=button&utm_campaign=zomello)
 
 ::: info Where your boards are
 On Railway, your boards are stored on Railway's computers, in your own account there. To keep them on hardware you own, [set up a server at home](./server) instead.
