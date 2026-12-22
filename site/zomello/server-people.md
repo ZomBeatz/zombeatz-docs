@@ -98,7 +98,7 @@ Open boards are listed on everyone's **Home** page, under **Boards on this serve
 
 ## Public link
 
-**Share > Public link** gives the board a read-only page anyone can open, no account needed. It shows the buckets and open cards, with their labels, dates, status and checklists. People, comments, files and the card history are never shown, and search engines are asked not to list it. Only the board's owner (or an admin) can turn it on. Turning it off stops the link; turning it on again makes a new one, so an old link that went too far stops working. New in version 0.7.2.
+**Share > Public link** gives the board a read-only page anyone can open, no account needed. It shows the buckets and open cards, with their labels, dates, status and checklists. People, comments, files, the [board message](./boards#board-message) and the card history are never shown, and search engines are asked not to list it. Only the board's owner (or an admin) can turn it on. Turning it off stops the link; turning it on again makes a new one, so an old link that went too far stops working. New in version 0.7.2.
 
 ## Request form
 

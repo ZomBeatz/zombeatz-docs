@@ -51,6 +51,8 @@ Everything assigned to you, across all boards, whatever the date. For just what 
 
 **Ctrl K** (or the magnifier on a phone, or **Search** in the menu) searches board names, card titles, descriptions, checklists and notes as you type. Tick **Archived** to include archived cards. Use the arrow keys and **Enter**, or click a result.
 
+Search also finds features, even ones that are switched off: type "sprint" or "timer" and pick the result to go to **Settings > Features**. New in version 0.7.15.
+
 ## Quick add
 
 ![Quick add](/img/zomello/quick-add.webp)

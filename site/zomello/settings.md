@@ -44,6 +44,8 @@ Choose how much Zomello shows, so it can start simple and grow with you. Pick a 
 | **Sprints** | Plan work a week or two at a time. Off until you turn it on. See [Sprints](./sprints) |
 | **AI tools** | Work orders and [AI tools](./ai-tools) |
 
+The groups are sorted under **Planning your work**, **Your boards and cards** and **Other people and AI**. If you use a preset, **Did you know?** on Home now and then mentions a group that's switched off, with a button to turn it on.
+
 **Turning a group off never deletes anything.** It hides the buttons and menu items that start it. A card that already uses a hidden feature (a start date, a repeat, a custom field) still shows it, so you can change it or take it off. **Time tracking** goes further: with it off, tracked time is hidden on every card, in My Tasks and in Charts (a timer that's still running stays until you stop it). The time is kept. Turning a group back on brings everything back.
 
 New installs ask in the welcome guide: Standard on computers, Simple on phones and tablets. If you've used Zomello before this setting existed, everything stays on.

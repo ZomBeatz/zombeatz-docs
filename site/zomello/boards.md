@@ -27,6 +27,7 @@ Right-click a board in the menu (press and hold on a phone), or use **⋯** at t
 | **Category…** | Puts it in a section, or makes a new one |
 | **Star** | Pins it under **Starred** at the top of the menu |
 | **Customize…** | Icon, color, background, what cards show and more ([Customizing a board](./customize-board)) |
+| **Add a board message…** | A few lines at the top of the board that everyone on it sees ([below](#board-message)) |
 | **AI tools…** / **Copy work order** | Optional helpers for using an AI assistant ([AI tools](./ai-tools)) |
 | **Paste cards…** | Adds cards you copied ([Copying and pasting cards](./copy-paste-cards)) |
 | **Duplicate** | A copy with all its cards |
@@ -39,6 +40,17 @@ Right-click a board in the menu (press and hold on a phone), or use **⋯** at t
 | **Archive** / **Delete** | Archive hides it (find it under **Archive**); Delete removes it, with **Undo** right after |
 
 ![The board menu](/img/zomello/board-menu.webp)
+
+## Board message
+
+Something everyone on a board should know, like "Office closed on Friday"? Choose **⋯ > Add a board message…**, type it (up to 500 characters) and press **Save**. It stays at the top of the board, in every view, with who wrote it and when. Links and simple formatting work.
+
+- **Who can write it:** anyone who can edit the board. People with **View only** or **Check off** access see it but can't change it.
+- **Change or remove it:** the pencil on the message, or **⋯ > Edit the board message…**.
+- **Hide it:** the crossed-out eye puts it away on your device only, until someone writes a new one. **⋯ > Show the board message** brings it back.
+- It isn't shown on a board's [public link](./server-people#public-link), and copies of the board start without it.
+
+New in version 0.7.15.
 
 ## Sections
 

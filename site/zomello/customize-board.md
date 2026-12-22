@@ -16,6 +16,8 @@ Each board can look and behave its own way. Open a board and click **Customize**
 
 A few lines saying what the board is for: the project, who's involved, where things live. It's included when you use the [AI tools](./ai-tools) or export the board, so you don't have to explain it again.
 
+This text shows on Home. To tell everyone something on the board itself, use a [board message](./boards#board-message).
+
 ## Background
 
 - Choose a **color**, a **gradient**, or **Upload an image** (or drop a picture onto this section).
