@@ -13,6 +13,8 @@ Zomello Server is for a team or family sharing boards. It runs on one always-on 
 
 Two ways to run it: **Docker** (recommended for servers and NAS boxes) or **a single program** on Windows, Linux or macOS.
 
+No computer that stays on? You can [run it on Railway](./railway), a hosting service, instead.
+
 ## With Docker
 
 1. **Install Docker** if the machine doesn't have it. On Debian, Ubuntu or Raspberry Pi OS: `curl -fsSL https://get.docker.com | sh`. Unraid, TrueNAS and Synology have Docker in their app centers.

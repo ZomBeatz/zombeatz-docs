@@ -171,6 +171,7 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: "Setting up a server", link: "/zomello/server" },
+            { text: "Run it on Railway", link: "/zomello/railway" },
             { text: "Turning on https", link: "/zomello/server-https" },
             { text: "People and sharing", link: "/zomello/server-people" },
             { text: "Chat and inbox", link: "/zomello/chat" },
