@@ -34,6 +34,8 @@ Zomello fits itself around the Duo's camera and clock, and follows along when yo
 
 For a smaller menu, pick **Compact** or **Smallest** in **Settings > Appearance > Side menu spacing**. To hide **This phone** from the menu while you use boards on your computer, turn off **Other places** in **Settings > Appearance > Side menu**.
 
+**Using a Zomello Server from the Home Screen icon (added in Safari)?** iOS keeps web apps below the clock, so unfolded upright there's a strip above the page that the App Store app doesn't have. The strip can stay after you turn the phone. The App Store app uses the whole screen and can open the same server: add it in **Settings > Servers**.
+
 ## Permissions Zomello asks for
 
 | Permission | When | Why |
