@@ -99,7 +99,7 @@ Photos go only to the service you pick, and logins are never sent. Without a ser
 
 ## Data & backups
 
-- **Automatic backups**: the newest daily backups, where they're kept, and how many to keep: the last 7, 14, 30 or 90 days (14 at first).
+- **Backups**: every backup, with **Restore…** next to each, where they're kept, and how many to keep: the last 7, 14, 30 or 90 days (14 at first). **Back up now** makes today's again, and **Restore from a file…** takes one you kept somewhere else. See [Restoring a backup](./data-and-backups#restoring-a-backup).
 - **Copy to a second place**: **Choose a folder…** on another disk (a NAS share or USB drive) and how many copies to keep; **Copy now** copies straight away. See [Data and backups](./data-and-backups#copying-backups-to-a-second-place). New in version 0.3.2.
 - **Download backup (.db)**: the whole database in one file. Logins stay encrypted inside.
 - **Export CSV**: a spreadsheet of each list. The logins file has names and usernames only, never passwords.

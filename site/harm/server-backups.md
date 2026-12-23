@@ -20,12 +20,18 @@ HaRM makes the daily backups by itself, and **Settings > Data & backups > Copy t
 
 ## Restoring
 
+Open **Settings > Data & backups** and press **Restore…** next to a backup, or **Restore from a file…**. HaRM asks for the master password the backup was made with, and saves how it is now first. Nothing has to be stopped. The steps are in [Data and backups](./data-and-backups#restoring-a-backup).
+
+On a server you set up again from nothing, open HaRM and choose **Used HaRM before? Restore a backup** on its first screen. HaRM also offers your newest backups there if its database is damaged.
+
+By hand (before version 0.3.9, or when HaRM doesn't open):
+
 1. Stop HaRM: `docker compose stop` (service: `sudo systemctl stop zoms-harm`).
 2. In `data`, rename `harm.db` to `harm-old.db` and delete `harm.db-wal` and `harm.db-shm` if they're there.
 3. Copy the backup you want into `data` as `harm.db`.
 4. Start HaRM: `docker compose start`, and unlock with the master password you had when that backup was made.
 
-A whole lost server? Set HaRM up again on another machine, put your copy of the `data` folder in place before the first start, and start it. Phones keep trusting it if the address is the same; otherwise update `HARM_CERT_NAMES`.
+A whole lost server, and you have a copy of its `data` folder? Set HaRM up again on another machine, put the folder in place before the first start, and start it. Phones keep trusting it if the address is the same; otherwise update `HARM_CERT_NAMES`.
 
 ## A forgotten master password
 

@@ -77,7 +77,7 @@ Open a device's **Logins** tab and add its iDRAC, iLO, router or SSH login. Next
 - **Write it down as you go.** Type a note on the device you're working on ("swapped PSU 2") and press Enter. Next time, the history is there.
 - **Let tasks remind you.** Make a note a **Task** and it shows on **Home** until it's done.
 - **Scan, don't type.** The camera buttons next to serial and model fields read the label for you.
-- **Keep a backup elsewhere.** HaRM backs itself up daily; copy one to another disk now and then ([Data and backups](./data-and-backups)).
+- **Keep a backup elsewhere.** HaRM backs itself up daily. Have each backup copied to a NAS share or USB drive too, in **Settings > Data & backups** ([how](./data-and-backups#copying-backups-to-a-second-place)).
 
 ## Where next?
 

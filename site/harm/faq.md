@@ -50,7 +50,7 @@ Use the recovery code on the unlock screen (**Forgot your password? Use the reco
 
 ## How do I get my data out?
 
-**Export and share** copies devices as text, spreadsheets (CSV), JSON, spec sheets and sell sheets, and **Settings > Data & backups** downloads the whole database. See [Export and share](./export-and-share).
+**Export and share** copies devices as text, spreadsheets (CSV), JSON, spec sheets and sell sheets, and **Settings > Data & backups** downloads the whole database, or restores one. See [Export and share](./export-and-share).
 
 ## Can I bring in a spreadsheet I already have?
 

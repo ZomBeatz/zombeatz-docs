@@ -25,6 +25,8 @@ HaRM can send you a message when a device or service stops answering, and when i
 | **Also problems found by machine checks** | A disk almost full or failing, a degraded pool or array, security updates, a late backup, or a container that stopped or keeps restarting (with the last lines of its log). Once each, when a [machine check](./maintenance) finds it. |
 | **Hold alerts during quiet hours** | With **From** and **Until**: see [Quiet hours](#quiet-hours). |
 
+HaRM also alerts you once when its own [daily backup](./data-and-backups#automatic-backups) doesn't work, or when no copy has reached the second place for two days, and again when it's fixed.
+
 [New devices on the network](./new-devices) send their alerts the same way, when that's turned on.
 
 Alerts only cover devices that are checked (see [Status](./status#how-a-device-is-checked)). To leave one device out, edit it and untick **Send alerts about it**.
