@@ -1,5 +1,5 @@
 ---
-title: "Run Zomello Server on Railway: self-hosted kanban without your own hardware"
+title: "Run Zomello Server on Railway: hosted kanban boards"
 description: "Put a Zomello Server online in a few minutes with Railway: deploy it, make the admin account, add people, keep backups, and what it costs."
 ---
 # Run it on Railway

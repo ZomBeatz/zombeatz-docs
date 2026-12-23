@@ -1,5 +1,5 @@
 ---
-description: "Every setting in Zom's Modzilla, and what it does."
+description: "Every setting in Zom's Modzilla and what it does, from accounts and storage to how the app looks, with a search to find one by name."
 ---
 
 # Settings

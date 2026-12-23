@@ -1,5 +1,5 @@
 ---
-title: "Zomello on one computer: an offline kanban board for Windows and Linux"
+title: "Zomello on one computer: an offline kanban board"
 description: "The simplest setup: Zomello on your Windows or Linux computer, nothing else."
 ---
 # Just me, on one computer

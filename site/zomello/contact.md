@@ -1,5 +1,5 @@
 ---
-description: "Found a problem, or have an idea? We'd like to hear it."
+description: "Report a problem with Zomello or suggest an idea, and see what to include so it can be fixed faster."
 ---
 # Contact and feedback
 

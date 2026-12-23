@@ -1,4 +1,5 @@
 ---
+description: "The ZomBeatz design system: colors, type, icons, writing style and layout shared by every ZomBeatz Media app, website and guide."
 outline: [2, 2]
 ---
 

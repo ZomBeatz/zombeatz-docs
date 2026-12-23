@@ -1,5 +1,5 @@
 ---
-description: "Words used in Zom's Modzilla and modding, explained."
+description: "Modding words explained in plain language: load order, plugins, profiles, conflicts and the other terms used in Zom's Modzilla."
 ---
 
 # Words used in Zom's Modzilla

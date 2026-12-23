@@ -1,5 +1,5 @@
 ---
-description: "Plan work a week or two at a time with sprints."
+description: "Plan work a week or two at a time in Zomello: turn on sprints, add cards, see the days left, and move unfinished cards to the next one."
 ---
 # Sprints
 

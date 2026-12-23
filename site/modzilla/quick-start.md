@@ -1,5 +1,5 @@
 ---
-description: "From download to playing with mods in Zom's Modzilla."
+description: "From download to playing with mods on Linux or the Steam Deck: install Zom's Modzilla, add a game, get mods and press Play."
 ---
 
 # Quick start

@@ -47,7 +47,24 @@ export default defineConfig({
     // apps that show link previews don't read WebP.
     const previews: Record<string, string> = { harm: "img/harm/home.png", modzilla: "img/modzilla/library.png" };
     const image = siteUrl + (previews[pageData.relativePath.split("/")[0]] ?? "img/zomello/board.png");
+    // Where the page belongs ("ZomBeatz Docs > Zomello > Settings"), so search results can show it.
+    const guides: Record<string, string> = { zomello: "Zomello", harm: "Zom's HaRM", modzilla: "Zom's Modzilla", design: "ZomBeatz design" };
+    const [guide, ...rest] = path.split("/").filter(Boolean);
+    const crumbs = [{ name: "ZomBeatz Docs", item: siteUrl }];
+    if (guides[guide]) {
+      crumbs.push({ name: guides[guide], item: `${siteUrl}${guide}/` });
+      if (rest[0] === "scenarios") crumbs.push({ name: "Set-up scenarios", item: `${siteUrl}${guide}/scenarios/` });
+      if (rest.length && rest[rest.length - 1] !== "scenarios") crumbs.push({ name: pageData.title, item: url });
+    }
+    const breadcrumbs = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, ...c })),
+    };
     return [
+      ...(crumbs.length > 1
+        ? [["script", { type: "application/ld+json" }, JSON.stringify(breadcrumbs).replace(/</g, "\\u003c")] as [string, Record<string, string>, string]]
+        : []),
       ["link", { rel: "canonical", href: url }],
       ["meta", { property: "og:type", content: "website" }],
       ["meta", { property: "og:site_name", content: "ZomBeatz Docs" }],
@@ -65,9 +82,14 @@ export default defineConfig({
     const apps: Record<string, string> = { zomello: "Zomello", harm: "Zom's HaRM", modzilla: "Zom's Modzilla", design: "ZomBeatz design" };
     const parts = pageData.relativePath.split("/");
     const app = apps[parts[0]];
-    if (!app || (parts.length === 2 && parts[1] === "index.md") || pageData.frontmatter.titleTemplate !== undefined) return;
-    if ((pageData.title ?? "").toLowerCase().includes(app.replace("Zom's ", "").toLowerCase())) return;
-    pageData.titleTemplate = `:title · ${app} | ZomBeatz Docs`;
+    if (pageData.frontmatter.titleTemplate !== undefined) return;
+    const pageTitle = pageData.title ?? "";
+    const named = !app || (parts.length === 2 && parts[1] === "index.md")
+      || pageTitle.toLowerCase().includes(app.replace("Zom's ", "").toLowerCase());
+    const withApp = named ? ":title" : `:title · ${app}`;
+    // Search results cut titles off at about 60 characters: leave the site's name out of long ones.
+    const full = `${withApp} | ZomBeatz Docs`;
+    pageData.titleTemplate = full.replace(":title", pageTitle).length > 60 ? withApp : full;
   },
   lastUpdated: true,
   head: [

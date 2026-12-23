@@ -1,5 +1,5 @@
 ---
-description: What changed in each version of Zomello.
+description: "What's new in each version of Zomello: new features, changes and fixes, newest first."
 ---
 
 # What's new

@@ -17,7 +17,7 @@ fetch() {
   tmp="$(mktemp)"
   if curl -fsSL "https://raw.githubusercontent.com/ZomBeatz/$repo/$tag/CHANGELOG.md" -o "$tmp"; then
     {
-      printf -- '---\ndescription: What changed in each version of %s.\n---\n\n' "$product"
+      printf -- '---\ndescription: "What'"'"'s new in each version of %s: new features, changes and fixes, newest first."\n---\n\n' "$product"
       sed '1s/^# Changelog$/# What'"'"'s new/' "$tmp"
       printf '\n---\n\nDownloads for every version are on the [releases page](https://github.com/ZomBeatz/%s/releases).\n' "$repo"
     } > "$out"

@@ -1,5 +1,5 @@
 ---
-title: "Zomello on just a phone: offline kanban for Android, iPhone and iPad"
+title: "Zomello on just a phone: offline kanban boards"
 description: "Zomello works fully on its own on an Android phone, iPhone or iPad. No computer, account or internet needed."
 ---
 # Just a phone

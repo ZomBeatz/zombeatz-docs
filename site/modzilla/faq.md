@@ -1,5 +1,5 @@
 ---
-description: "Questions people ask about Zom's Modzilla."
+description: "Answers about Zom's Modzilla: is it free, does it need Nexus Mods Premium, where mods are kept, and what it does to your game files."
 ---
 
 # Questions

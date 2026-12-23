@@ -1,5 +1,5 @@
 ---
-description: "What changed in each version of Zom's Modzilla."
+description: "What's new in each version of Zom's Modzilla: new features, changes and fixes, newest first."
 ---
 
 # What's new

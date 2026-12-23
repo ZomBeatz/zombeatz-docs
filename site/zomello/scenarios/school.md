@@ -1,6 +1,6 @@
 ---
-title: "A kanban board for school: classes, homework and exams"
-description: "Keep track of classes, homework and exams."
+title: "A kanban board for school, homework and exams"
+description: "Keep track of classes, homework and exams in Zomello, with a board for each class, due dates in a calendar, checklists and reminders."
 ---
 # School or studying
 
