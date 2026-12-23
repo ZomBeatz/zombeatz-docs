@@ -16,7 +16,7 @@ A profile's mods are in order: **later mods win** when two have the same file. D
 
 ## Bethesda plugins
 
-Skyrim, Fallout, Oblivion and Starfield also load **plugins** (`.esp`, `.esm`, `.esl` files) in an order of their own, written to the game's `plugins.txt` in its Proton prefix. When a profile goes in, its plugins are switched on there, in the profile's mod order, after the game's own. Plugins that other tools added are kept.
+Skyrim, Fallout, Oblivion and Starfield also load **plugins** (`.esp`, `.esm`, `.esl` files) in an order of their own, written to the game's `plugins.txt` in its Proton prefix. When a profile goes in, its plugins are switched on there, in the profile's mod order, after the game's own. Masters load first, as the game does it. Plugins that other tools added are kept. Oblivion, Fallout 3 and New Vegas go by the files' dates instead, so the plugins' dates are set to match.
 
 ## Sorting with LOOT
 
