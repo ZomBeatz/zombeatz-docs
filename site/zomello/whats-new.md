@@ -4,6 +4,10 @@ description: "What's new in each version of Zomello: new features, changes and f
 
 # What's new
 
+## 0.7.17
+
+- **Fixed:** with a [Zomello Server](./server) on the Home Screen of an iPhone Duo, turning the phone no longer mixes up the folded and unfolded layouts, and the **Back** and **Menu** buttons show when it's unfolded and held upright. Update the server to get this. See [iPhone and iPad](./iphone-ipad#iphone-duo).
+
 ## 0.7.16
 
 - **iPhone Duo:** the page fits around the camera and clock, folded or open and held either way, with **Back** and **Menu** buttons within reach of your thumb. See [iPhone and iPad](./iphone-ipad#iphone-duo).
