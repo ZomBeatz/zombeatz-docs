@@ -20,6 +20,8 @@ A new version of the mod remembers what you picked last time, so updating doesn'
 
 A [collection](./collections) brings its curator's choices, and they're used by themselves: you're not asked.
 
+If some of its mods are still waiting for options (a collection added with an early version of the app, say), the profile's check says how many. **Use the collection's options** sets up every one the collection has options for, and Play does the same by itself. Options you chose yourself stay as they are, and any mod the collection has no options for keeps its **Choose options** button.
+
 ## Mods without an installer
 
 Most mods have none and go straight in. A mod whose files sit a folder too deep is caught by the [conflict check](./conflict-check).

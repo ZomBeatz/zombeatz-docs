@@ -15,7 +15,7 @@ Each profile is checked by itself whenever it changes, and the profile shows how
 | **Plugin missing a master** | A Bethesda plugin (.esp, .esm, .esl) needs another plugin that isn't there. The game crashes at start. | Get the mod with that plugin, or switch off the one that needs it. |
 | **Plugin before its master** | A plugin loads before a plugin it needs. | Move it after, or **Sort plugins (LOOT)**. |
 | **Packed a folder too deep** | The mod's files would land somewhere the game won't look (a mod wrapped in an extra folder). | The app shows where they'd go and where they should go; fix it by reinstalling with the right folder, or ask the author. |
-| **Has an installer, and its options haven't been chosen** | The mod comes with choices to make, and none of its files are where the game looks until you do. | **Choose options**. |
+| **Has an installer, and its options haven't been chosen** | The mod comes with choices to make, and none of its files are where the game looks until you do. | **Choose options**, or **Use the collection's options** in a profile made from a collection. |
 | **Comes in versions or parts to pick from** | The download has several folders to choose between ("00 Core", "Option A"), with no installer. | Its page says which to use. Unpack that folder, and add it with **Add mod** › your own file. |
 | **Has no files, or an empty or damaged file** | The mod was deleted from the library, or its download or unpacking went wrong. | **Get** it again. |
 | **Won't load with your game** | A script extender plugin (.dll) in Skyrim Special Edition, Fallout 4 or Starfield says itself that it's made for another version of the game. | **Get** an update, or switch it off. |
