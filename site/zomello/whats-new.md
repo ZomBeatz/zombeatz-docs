@@ -4,6 +4,12 @@ description: "What's new in each version of Zomello: new features, changes and f
 
 # What's new
 
+## 0.7.18
+
+- **iPhone Duo, unfolded and upright:** **Inbox**, **Search**, **Quick add**, **Back** and **Menu** are in one see-through bar at the bottom, so they no longer cover the right side of the page. See [iPhone and iPad](./iphone-ipad#iphone-duo).
+- **More see-through buttons** in the Duo's other positions.
+- **Fixed:** the Duo's **Back** button works in a [Zomello Server](./server) added to the Home Screen from Safari. Update the server to get this.
+
 ## 0.7.17
 
 - **Fixed:** with a [Zomello Server](./server) on the Home Screen of an iPhone Duo, turning the phone no longer mixes up the folded and unfolded layouts, and the **Back** and **Menu** buttons show when it's unfolded and held upright. Update the server to get this. See [iPhone and iPad](./iphone-ipad#iphone-duo).
