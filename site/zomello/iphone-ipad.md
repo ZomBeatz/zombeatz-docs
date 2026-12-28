@@ -28,9 +28,11 @@ New in version 0.7.16. App Store updates can come a little later than the other 
 
 Zomello fits itself around the Duo's camera and clock, and follows along when you fold, unfold or turn it:
 
-- **Outside screen:** windows stay clear of the camera. **Back** and **Menu** buttons sit under the clock, within reach of your thumb. Turned sideways, they sit on the camera's side, and Zomello shows the time at the top right.
-- **Unfolded, upright:** the top bar sits beside the clock. One floating bar at the bottom center has **Inbox** (on a Zomello Server), **Search**, **Quick add**, **Back** and **Menu**. To leave out any of the first three, go to **Settings > Appearance > Top bar**.
-- **Unfolded, sideways:** the clock and battery stay visible, with **Back** and **Menu** buttons below them. To hide the clock, go to **Settings > Appearance > Status bar**.
+- **One bar for your thumb:** it has the board's views (**Board**, **List**, **Calendar**, **Timeline**, **Charts**, and **Chat** if the board has one), **Inbox** (on a Zomello Server), **Search**, **Quick add**, **Menu** and **Back**. To leave out Inbox, Search or Quick add, go to **Settings > Appearance > Top bar**.
+- **Outside screen:** the bar stands under the clock, beside the page. Turned sideways, it's on the camera's side, the board's views stay at the top, and Zomello shows the time at the top right.
+- **Unfolded, upright:** the bar floats at the bottom center, and buckets end above it.
+- **Unfolded, sideways:** the bar stands under the clock and battery. To hide the clock, go to **Settings > Appearance > Status bar**.
+- **More room for your cards:** the people on a board, its star and the **⋯** menu are beside the board's name. Labels, AI and colors are in the **⋯** menu. The rows at the top slide away while you scroll down, and come back when you scroll up or swipe to another bucket.
 
 For a smaller menu, pick **Compact** or **Smallest** in **Settings > Appearance > Side menu spacing**. To hide **This phone** from the menu while you use boards on your computer, turn off **Other places** in **Settings > Appearance > Side menu**.
 
