@@ -4,6 +4,12 @@ description: "What's new in each version of Zomello: new features, changes and f
 
 # What's new
 
+## 0.7.19
+
+- **iPhone Duo, one bar in every position:** a board's views, **Inbox**, **Search**, **Quick add**, **Menu** and **Back** are together under the clock, or at the bottom when the phone is unfolded upright. See [iPhone and iPad](./iphone-ipad#iphone-duo).
+- **iPhone Duo, more room for your cards:** people, the star and the **⋯** menu sit beside the board's name, and labels, AI and colors are in that menu. The rows at the top slide away while you scroll down.
+- **Request forms take a picture from other apps:** an app that sends requests to a form with **Attach files** on can add one picture. Update the [Zomello Server](./server) to get this. See [Sending requests from another app](./server-people#sending-requests-from-another-app).
+
 ## 0.7.18
 
 - **iPhone Duo, unfolded and upright:** **Inbox**, **Search**, **Quick add**, **Back** and **Menu** are in one see-through bar at the bottom, so they no longer cover the right side of the page. See [iPhone and iPad](./iphone-ipad#iphone-duo).

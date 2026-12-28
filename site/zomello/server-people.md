@@ -120,7 +120,9 @@ If someone leaves out a required answer, the form comes back with what they type
 Another app or web page can send requests to the same form, so it doesn't need its own place to collect them. Any website may use these two addresses; they need no sign-in and show nothing the form page doesn't. New in version 0.7.9.
 
 - **`GET /form/<token>/info`** gives the form's questions as JSON: `title`, `intro`, `name` (`required`, `optional` or `off`), `details` (true or false), `labels`, and `questions`, each with `id`, `label`, `type`, `required` and, for choices and checkboxes, `options`.
-- **`POST /form/<token>/json`** with `Content-Type: application/json` sends one request: `{ "name": "…", "what": "…", "details": "…", "answers": { "<question id>": … } }`. A choice is the option's words (any case) or its number; checkboxes take a list. The answer is `{ "ok": true, "card": "<card id>" }`, or `{ "ok": false, "error": "…" }` with the same checks and the same 30-an-hour limit as the page. Files can only be sent from the page.
+- **`POST /form/<token>/json`** with `Content-Type: application/json` sends one request: `{ "name": "…", "what": "…", "details": "…", "answers": { "<question id>": … } }`. A choice is the option's words (any case) or its number; checkboxes take a list. The answer is `{ "ok": true, "card": "<card id>" }`, or `{ "ok": false, "error": "…" }` with the same checks and the same 30-an-hour limit as the page.
+
+**Sending a picture** (new in version 0.7.19): if the form has **Attach files** on, add `"picture"` to the JSON: one PNG, JPEG or WebP, as base64 text or a `data:` address. It lands on the card as a file, and counts toward the form's hourly limits. `/info` says whether the form takes one (`picture`, true or false) and how big it may be in MB (`pictureMb`, usually 2). If the form doesn't take pictures, or the picture is too big or another kind of file, the answer is an error and no card is made. Other files can only be sent from the page.
 
 If the form is off or the link is wrong, both answer 404.
 
