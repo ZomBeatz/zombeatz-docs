@@ -24,7 +24,7 @@ Turn the iPad sideways for more room, for example in the Calendar view:
 
 ## iPhone Duo
 
-New in version 0.7.16. App Store updates can come a little later than the other downloads, so check that your app has this version (**Settings > About**).
+The Duo layout came in version 0.7.16, and the bar described here needs version 0.7.19. App Store updates can come a little later than the other downloads, so check which version your app has (**Settings > About**). In 0.7.16 and 0.7.17 there are only **Back** and **Menu** buttons, and 0.7.18 has a shorter bar when unfolded upright.
 
 Zomello fits itself around the Duo's camera and clock, and follows along when you fold, unfold or turn it:
 
