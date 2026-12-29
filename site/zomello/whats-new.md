@@ -4,6 +4,10 @@ description: "What's new in each version of Zomello: new features, changes and f
 
 # What's new
 
+## 0.7.20
+
+- **Fixed:** on the iPhone Duo's outside screen, the bar of buttons no longer runs into the battery and signal, and it lines up with the clock. With a [Zomello Server](./server) on the Home Screen, update the server to get this. See [iPhone and iPad](./iphone-ipad#iphone-duo).
+
 ## 0.7.19
 
 - **iPhone Duo, one bar in every position:** a board's views, **Inbox**, **Search**, **Quick add**, **Menu** and **Back** are together under the clock, or at the bottom when the phone is unfolded upright. See [iPhone and iPad](./iphone-ipad#iphone-duo).
