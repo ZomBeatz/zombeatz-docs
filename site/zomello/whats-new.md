@@ -4,6 +4,11 @@ description: "What's new in each version of Zomello: new features, changes and f
 
 # What's new
 
+## 0.7.21
+
+- **Fixed:** on phones, a long board or bucket name no longer pushes **Quick add** off the side of the screen, and its buttons fit beside each other.
+- **Fixed:** on a folded iPhone Duo held sideways, the clock no longer covers a window's close button. With a [Zomello Server](./server) on the Home Screen, update the server to get this.
+
 ## 0.7.20
 
 - **Fixed:** on the iPhone Duo's outside screen, the bar of buttons no longer runs into the battery and signal, and it lines up with the clock. With a [Zomello Server](./server) on the Home Screen, update the server to get this. See [iPhone and iPad](./iphone-ipad#iphone-duo).
